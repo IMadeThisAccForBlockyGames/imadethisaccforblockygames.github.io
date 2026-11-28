@@ -14,6 +14,7 @@ import html
 import json
 import os
 import pathlib
+import hashlib
 import shutil
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -22,6 +23,18 @@ DATA = DOCS / "data"
 SITE_NAME = os.environ.get("SITE_NAME", "每日好康懶人包")
 SITE_URL = os.environ.get("SITE_URL", "").rstrip("/")
 WEEK = "一二三四五六日"
+
+
+def _ver() -> str:
+    h = hashlib.md5()
+    for f in ("style.css", "app.js"):
+        p = DOCS / f
+        if p.exists():
+            h.update(p.read_bytes())
+    return h.hexdigest()[:8]
+
+
+V = _ver()
 SECTIONS = [
     ("picks", "💥", "今日超值精選", "推文最熱烈的好康"),
     ("coupons", "🧧", "優惠券情報", "折價券、優惠碼、點數回饋"),
@@ -64,7 +77,7 @@ def head(title: str, rel: str, desc: str = "") -> str:
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc or SITE_NAME)}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{rel}style.css">
+<link rel="stylesheet" href="{rel}style.css?v={V}">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐷</text></svg>">
 <link rel="alternate" type="application/rss+xml" title="{e(SITE_NAME)}" href="{rel}feed.xml">
 </head><body>
@@ -82,7 +95,7 @@ def foot(rel: str) -> str:
 <p>價格、數量與活動條款隨時可能變動，請以各店家官方公告為準。本站與各品牌、PTT、新聞媒體皆無關聯。</p>
 <p class="fl"><a href="{rel or './'}">最新一期</a><a href="{rel}calendar/">月曆總覽</a><a href="{rel}feed.xml">RSS 訂閱</a></p>
 </div></footer>
-<script src="{rel}app.js"></script>
+<script src="{rel}app.js?v={V}"></script>
 </body></html>"""
 
 

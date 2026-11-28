@@ -277,6 +277,8 @@ def run(day: dt.date) -> dict:
     items += news
 
     picks = sorted([i for i in items if i["push"] > 0], key=lambda i: -i["push"])[:n]
+    if len(picks) < 4:  # PTT 熱門不夠時，用有標價的賣場活動補
+        picks += [i for i in news if i.get("price")][: 4 - len(picks)]
     pick_ids = {id(i) for i in picks}
     rest = [i for i in items if id(i) not in pick_ids]
     sections = {
