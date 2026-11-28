@@ -67,3 +67,47 @@
     }).join('') || '<p class="empty">請貼上蝦皮連結</p>';
   });
 })();
+
+// 旅行 Pass 試算
+(function () {
+  var D = window.PASS_DATA; if (!D) return;
+  var ps = document.getElementById('ps'), fx = document.getElementById('fx'), tr = document.getElementById('tr'),
+      trw = document.getElementById('trw'), att = document.getElementById('att'), res = document.getElementById('pres'),
+      note = document.getElementById('pnote');
+  function cur() { return D.passes.filter(function (p) { return p.id === ps.value; })[0]; }
+  function list(p) { return typeof p.attractions === 'string' ? D.sets[p.attractions] : p.attractions; }
+  function sym(p) { return p.currency === 'JPY' ? '¥' : '₩'; }
+  function n(v) { return Math.round(v).toLocaleString('zh-TW'); }
+  function draw() {
+    var p = cur(); fx.value = p.rate; note.textContent = p.note;
+    trw.style.display = p.transport ? '' : 'none';
+    att.innerHTML = list(p).map(function (a, i) {
+      return '<label class="ai"><input type="checkbox" data-i="' + i + '"><span>' + a.n +
+        (a.z ? ' <em class="z z' + a.z + '">' + a.z + ' 區</em>' : '') + '</span><b>' + sym(p) + n(a.p) + '</b></label>';
+    }).join('');
+    calc();
+  }
+  function calc() {
+    var p = cur(), L = list(p), rate = +fx.value || 0, picked = [];
+    [].forEach.call(att.querySelectorAll('input:checked'), function (c) { picked.push(L[+c.dataset.i]); });
+    var used = picked;
+    if (p.type === 'pick') {
+      var A = picked.filter(function (a) { return a.z === 'A'; }).sort(function (x, y) { return y.p - x.p; }).slice(0, p.pickA);
+      var B = picked.filter(function (a) { return a.z === 'B'; }).sort(function (x, y) { return y.p - x.p; }).slice(0, p.pickB);
+      used = A.concat(B);
+    }
+    var total = used.reduce(function (s, a) { return s + a.p; }, 0) + (p.transport ? (+tr.value || 0) : 0);
+    var diff = total - p.price, s = sym(p);
+    var verdict = diff > 0 ? '<span class="good">省下 ' + s + n(diff) + '（約 NT$' + n(diff * rate) + '）</span>'
+                : diff < 0 ? '<span class="bad">多花 ' + s + n(-diff) + '（約 NT$' + n(-diff * rate) + '），不如單買</span>'
+                : '<span>剛好打平</span>';
+    var extra = (p.type === 'pick' && picked.length > used.length) ?
+      '<small>已勾選 ' + picked.length + ' 個，這張票只能用 ' + (p.pickA + p.pickB) + ' 個（A 區 ' + p.pickA + '、B 區 ' + p.pickB + '），只計原價最高的組合。</small>' : '';
+    res.innerHTML = '<div class="prow"><span>原價合計' + (p.transport ? '（含交通）' : '') + '</span><b>' + s + n(total) + '</b></div>' +
+      '<div class="prow"><span>票券價格</span><b>' + s + n(p.price) + '</b></div>' +
+      '<div class="verdict">' + (picked.length ? verdict : '勾選你要去的景點') + '</div>' + extra;
+  }
+  ps.addEventListener('change', draw); att.addEventListener('change', calc);
+  [fx, tr].forEach(function (el) { el.addEventListener('input', calc); });
+  draw();
+})();

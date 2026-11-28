@@ -84,9 +84,34 @@ def shopee_page(head, foot, T) -> str:
 <script src="{rel}tools.js"></script>""" + foot(rel)
 
 
+def pass_page(head, foot, T) -> str:
+    rel = "../../"
+    data = json.loads((DATA / "pass.json").read_text(encoding="utf-8"))
+    opts = "".join(f'<option value="{x["id"]}">{e(x["city"])}｜{e(x["name"])}</option>' for x in data["passes"])
+    return head("旅行 Pass 試算｜省錢工具", rel, "大阪周遊卡、釜山 Pass 划不划算？勾選景點馬上算") + f"""
+<nav class="pager"><a class="pg" href="../">‹ {T("省錢工具", "Money Tools")}</a><span></span><span></span></nav>
+<section class="page-h"><span class="ttag">旅行算帳</span><h1>{T("旅行 Pass，買了真的有省嗎？", "Is the city pass worth it?")}</h1>
+<p>{T("選票券、勾選你真的會去的景點，跟原價門票加總比一比。", "Pick a pass and tick the attractions you will actually visit.")}</p></section>
+<div class="calc">
+<label>{T("票券", "Pass")}<select id="ps">{opts}</select></label>
+<label>{T("匯率（1 外幣＝台幣）", "FX rate to NT$")}<input id="fx" type="number" step="0.001" min="0"></label>
+<label id="trw" class="full">{T("不買卡的話，當天交通費（外幣）", "Transport cost without the pass")}<input id="tr" type="number" min="0" step="10" value="800"></label>
+</div>
+<p id="pnote" class="note"></p>
+<div id="att" class="att"></div>
+<div id="pres" class="pres"></div>
+<div class="fine"><h3>{T("說明", "Notes")}</h3><ul>
+<li>景點原價依官方與旅遊平台公告整理（整理日 {e(data["updated"])}），票價、免費條件與營業時間可能調整，出發前請以官方網站為準。</li>
+<li>只列出常見熱門景點，不是完整清單。匯率可自行修改。</li></ul></div>
+<script>window.PASS_DATA = {json.dumps(data, ensure_ascii=False)};</script>
+<script src="{rel}tools.js"></script>""" + foot(rel)
+
+
 def build(write, docs: pathlib.Path, head, foot, T):
     write(docs / "tools" / "index.html", hub_page(head, foot, T))
     if (DATA / "card.json").exists():
         write(docs / "tools" / "card" / "index.html", card_page(head, foot, T))
+    if (DATA / "pass.json").exists():
+        write(docs / "tools" / "pass" / "index.html", pass_page(head, foot, T))
     if (DATA / "shopee.json").exists():
         write(docs / "tools" / "shopee" / "index.html", shopee_page(head, foot, T))
