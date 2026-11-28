@@ -133,7 +133,7 @@ def card(it: dict, big: bool = False) -> str:
 </div></article>"""
 
 
-def edition_page(ed: dict, prev: str | None, nxt: str | None, rel: str) -> str:
+def edition_page(ed: dict, prev: str | None, nxt: str | None, rel: str, topics: list | None = None) -> str:
     d = dt.date.fromisoformat(ed["date"])
     secs = ed["sections"]
     tabs = "".join(
@@ -159,6 +159,7 @@ def edition_page(ed: dict, prev: str | None, nxt: str | None, rel: str) -> str:
 <p class="stat">掃描 PTT {ed['scanned']} 篇 · 本期收錄 <b>{ed['count']}</b> 則（PTT {ed.get('ptt_count', ed['count'])}・賣場 {ed.get('news_count', 0)}）</p>
 </div>{PIG}
 </section>
+{topics_strip(topics or [], rel)}
 <div class="tabs-wrap"><nav class="tabs">{tabs}</nav>
 <div class="tools"><input id="q" type="search" placeholder="🔍 搜尋店家或商品…">
 <label><input type="checkbox" id="hideEnded"> 隱藏已結束</label></div></div>
@@ -196,6 +197,87 @@ def calendar_page(eds: list[dict]) -> str:
         ("".join(out) or '<p class="empty">還沒有任何一期。</p>') + foot(rel)
 
 
+# ---------------------------------------------------------------- 熱門專題
+TOPICS = DOCS / "topics"
+
+
+def load_topics() -> list[dict]:
+    out = []
+    for p in sorted(TOPICS.glob("*.json")):
+        d = json.loads(p.read_text(encoding="utf-8"))
+        items = list(d.get("items", {}).values())
+        d["list"] = items
+        d["live_n"] = sum(1 for i in items if i.get("live", True))
+        if items:
+            out.append(d)
+    return sorted(out, key=lambda d: -d["live_n"])
+
+
+def money(v) -> str:
+    return f"${v:,}" if v is not None else ""
+
+
+def topics_strip(topics: list[dict], rel: str) -> str:
+    if not topics:
+        return ""
+    cards = []
+    for tp in topics:
+        top = sorted([i for i in tp["list"] if i.get("live", True) and i.get("img")],
+                     key=lambda i: -(i.get("pct") or 0))[:3]
+        thumbs = "".join(f'<img src="{e(i["img"])}" alt="" loading="lazy">' for i in top)
+        cards.append(f"""<a class="topic" href="{rel}topics/{tp['slug']}/">
+<div class="th">{thumbs}</div><div class="tt"><b>{e(tp['title'])}</b>
+<span>{tp['live_n']} 項特價中・最高省 {max((i.get('pct') or 0) for i in tp['list'])}%</span></div></a>""")
+    return f'<section class="hot"><h2 class="hot-h">🔥 熱門專題</h2><div class="topics">{"".join(cards)}</div></section>'
+
+
+def pcard(i: dict) -> str:
+    end = (i.get("end") or "")[:10]
+    endtxt = f"{int(end[5:7])}/{int(end[8:10])} 止" if end else ""
+    start = (i.get("start") or "")[:10]
+    img = (f'<img src="{e(i["img"])}" alt="{e(i["name"])}" loading="lazy" referrerpolicy="no-referrer">'
+           if i.get("img") else '<div class="noimg">🛒</div>')
+    base = f'<s>{money(i.get("base"))}</s>' if i.get("base") else ""
+    save = f'<span class="save">省 {money(i.get("save"))}（{i.get("pct")}%）</span>' if i.get("save") else ""
+    lim = f'<span class="lim">每卡限 {i["limit"]}</span>' if i.get("limit") else ""
+    q = e((i["name"] + " " + i["code"]).lower())
+    return f"""<a class="pc{'' if i.get('live', True) else ' gone'}" href="{e(i['url'])}" target="_blank" rel="noopener nofollow"
+ data-q="{q}" data-start="{start}" data-end="{end}" data-price="{i['price']}" data-pct="{i.get('pct') or 0}" data-save="{i.get('save') or 0}">
+<div class="pi">{img}{f'<span class="badge">-{i["pct"]}%</span>' if i.get('pct') else ''}</div>
+<div class="pb"><div class="pn">{e(i['name'])}<small>#{e(i['code'])}</small></div>
+<div class="pp"><b>{money(i['price'])}</b>{base}</div>
+<div class="pm">{save}{lim}<span class="pe">{endtxt}</span></div></div></a>"""
+
+
+def topic_page(tp: dict, all_topics: list[dict]) -> str:
+    rel = "../../"
+    items = sorted(tp["list"], key=lambda i: (not i.get("live", True), -(i.get("pct") or 0)))
+    starts = sorted({(i.get("start") or "")[:10] for i in items if i.get("start")})
+    def lab(s):
+        d = dt.date.fromisoformat(s)
+        return f"{d.month}/{d.day}（{WEEK[d.weekday()]}）起"
+    day_tabs = "".join(
+        f'<button class="dt" data-day="{s}">{lab(s)}<b>{sum(1 for i in items if (i.get("start") or "")[:10] == s)}</b></button>'
+        for s in starts)
+    upd = (tp.get("updated") or "")[:16].replace("T", " ")
+    others = "".join(f'<a href="{rel}topics/{o["slug"]}/">{e(o["title"])}</a>'
+                     for o in all_topics if o["slug"] != tp["slug"])
+    return head(f"{tp['title']}｜{SITE_NAME}", rel, tp.get("desc", "")) + f"""
+<nav class="pager"><a class="pg" href="{rel}">‹ 回今日好康</a><a class="cal-btn" href="{rel}calendar/">📅 月曆總覽</a><span class="pg off"></span></nav>
+<section class="hero small"><div class="ht"><p class="kicker">HOT TOPIC ／ 熱門專題</p><h1>{e(tp['title'])}</h1>
+<p class="line"><span class="issue">{tp['live_n']} 項特價中</span>最後更新 {e(upd)}・資料來源：好市多官網</p>
+<p class="stat">{e(tp.get('desc', ''))}</p></div>{PIG}</section>
+<div class="tabs-wrap topic-tools">
+<div class="dtabs"><button class="dt on" data-day="">全部<b>{len(items)}</b></button>{day_tabs}</div>
+<div class="tools"><input id="pq" type="search" placeholder="🔍 搜尋品名或商品編號，例如：衛生紙、152535">
+<select id="sort"><option value="pct">折扣最多</option><option value="save">省最多錢</option><option value="low">價格低→高</option><option value="high">價格高→低</option></select>
+<label><input type="checkbox" id="hideGone" checked> 隱藏已結束</label></div></div>
+<p class="note">價格為好市多官網標示，賣場價格與數量以現場為準；點商品會開啟官網頁面。<span id="shown"></span></p>
+<div class="pgrid" id="pgrid">{''.join(pcard(i) for i in items)}</div>
+{f'<p class="others">其他專題：{others}</p>' if others else ''}
+""" + foot(rel)
+
+
 def rss(eds: list[dict]) -> str:
     items = []
     for ed in reversed(eds[-30:]):
@@ -216,15 +298,18 @@ def write(path: pathlib.Path, text: str):
 
 def main():
     eds = load_all()
+    topics = load_topics()
+    for tp in topics:
+        write(DOCS / "topics" / tp["slug"] / "index.html", topic_page(tp, topics))
     dates = [ed["date"] for ed in eds]
     for old in DOCS.glob("20??-??-??.html"):  # 舊版平面網址
         old.unlink()
     for i, ed in enumerate(eds):
         prev = dates[i - 1] if i else None
         nxt = dates[i + 1] if i + 1 < len(dates) else None
-        write(DOCS / ed["date"] / "index.html", edition_page(ed, prev, nxt, "../"))
+        write(DOCS / ed["date"] / "index.html", edition_page(ed, prev, nxt, "../", topics))
     if eds:
-        write(DOCS / "index.html", edition_page(eds[-1], dates[-2] if len(dates) > 1 else None, None, ""))
+        write(DOCS / "index.html", edition_page(eds[-1], dates[-2] if len(dates) > 1 else None, None, "", topics))
     else:
         write(DOCS / "index.html", head(SITE_NAME, "") +
               f'<section class="hero"><div class="ht"><h1>準備中</h1><p>第一期會在下次排程後出現。</p></div>{PIG}</section>' + foot(""))
@@ -233,7 +318,7 @@ def main():
     (DOCS / "archive.html").unlink(missing_ok=True)
     write(DOCS / "feed.xml", rss(eds))
     write(DOCS / ".nojekyll", "")
-    print(f"產生 {len(eds)} 期頁面")
+    print(f"產生 {len(eds)} 期頁面、{len(topics)} 個專題")
 
 
 if __name__ == "__main__":

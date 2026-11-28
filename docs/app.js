@@ -55,3 +55,40 @@
     [].forEach.call(document.querySelectorAll('.sec'), function (s) { io.observe(s); });
   }
 })();
+
+// 熱門專題頁：日期頁籤、搜尋、排序、隱藏已結束
+(function () {
+  var grid = document.getElementById('pgrid');
+  if (!grid) return;
+  var cards = [].slice.call(grid.children);
+  var q = document.getElementById('pq'), sort = document.getElementById('sort'),
+      hide = document.getElementById('hideGone'), shown = document.getElementById('shown');
+  var day = '';
+  var today = new Date().toISOString().slice(0, 10);
+  cards.forEach(function (c) { if (c.dataset.end && c.dataset.end < today) c.classList.add('gone'); });
+  function apply() {
+    var kw = q.value.trim().toLowerCase(), n = 0;
+    cards.forEach(function (c) {
+      var off = (kw && c.dataset.q.indexOf(kw) < 0) || (day && c.dataset.start !== day) ||
+                (hide.checked && c.classList.contains('gone'));
+      c.classList.toggle('hide', !!off); if (!off) n++;
+    });
+    var k = sort.value;
+    cards.slice().sort(function (a, b) {
+      var A = a.dataset, B = b.dataset;
+      if (k === 'low') return A.price - B.price;
+      if (k === 'high') return B.price - A.price;
+      if (k === 'save') return B.save - A.save;
+      return B.pct - A.pct;
+    }).forEach(function (c) { grid.appendChild(c); });
+    shown.textContent = '　目前顯示 ' + n + ' 項';
+  }
+  [].forEach.call(document.querySelectorAll('.dt'), function (b) {
+    b.addEventListener('click', function () {
+      [].forEach.call(document.querySelectorAll('.dt'), function (x) { x.classList.remove('on'); });
+      b.classList.add('on'); day = b.dataset.day; apply();
+    });
+  });
+  q.addEventListener('input', apply); sort.addEventListener('change', apply); hide.addEventListener('change', apply);
+  apply();
+})();
