@@ -20,7 +20,7 @@ from bs4 import BeautifulSoup
 
 TZ = dt.timezone(dt.timedelta(hours=8))
 BASE = "https://www.ptt.cc"
-BOARD = os.environ.get("PTT_BOARD", "Lifeismoney")
+BOARDS = [b.strip() for b in os.environ.get("PTT_BOARDS", "Lifeismoney,e-coupon,CVS,MobilePay").split(",") if b.strip()]
 ROOT = pathlib.Path(__file__).resolve().parent
 DATA = ROOT / "docs" / "data"
 MAX_PAGES = 40          # 最多往回翻幾頁列表
@@ -59,11 +59,18 @@ def parse_push(txt: str) -> int:
     return int(txt) if txt.isdigit() else 0
 
 
-def list_posts(start: dt.datetime, end: dt.datetime) -> list[dict]:
-    url = f"{BASE}/bbs/{BOARD}/index.html"
+def list_posts(board: str, start: dt.datetime, end: dt.datetime) -> list[dict]:
+    url = f"{BASE}/bbs/{board}/index.html"
     seen, posts = set(), []
     for _ in range(MAX_PAGES):
-        soup = BeautifulSoup(get(url), "html.parser")
+        try:
+            page = get(url)
+        except RuntimeError as err:
+            print(err, file=sys.stderr)
+            break
+        if not page:
+            break  # 看板不存在
+        soup = BeautifulSoup(page, "html.parser")
         oldest = None
         for row in soup.select("div.r-ent"):
             if row.find_previous_sibling("div", class_="r-list-sep"):
@@ -85,6 +92,7 @@ def list_posts(start: dt.datetime, end: dt.datetime) -> list[dict]:
                     "url": BASE + href,
                     "ts": ts,
                     "push": parse_push(nrec.get_text() if nrec else ""),
+                    "board": board,
                 })
         if oldest is not None and oldest < start.timestamp():
             break
@@ -217,6 +225,7 @@ def build_item(p: dict) -> dict | None:
         "link": link,
         "ptt": p["url"],
         "push": p["push"],
+        "board": p.get("board", ""),
         "posted": t.strftime("%m/%d %H:%M"),
     }
 
@@ -232,7 +241,11 @@ def edition_date(arg: str | None) -> dt.date:
 def run(day: dt.date) -> dict:
     end = dt.datetime(day.year, day.month, day.day, 17, tzinfo=TZ)
     start = end - dt.timedelta(days=1)
-    posts = list_posts(start, end)
+    posts = []
+    for b in BOARDS:
+        got = list_posts(b, start, end)
+        print(f"{b}: {len(got)} 篇", file=sys.stderr)
+        posts += got
     items = []
     for p in sorted(posts, key=lambda x: x["ts"]):
         try:
@@ -243,7 +256,9 @@ def run(day: dt.date) -> dict:
         if it:
             items.append(it)
 
-    picks = sorted([i for i in items if i["push"] > 0], key=lambda i: -i["push"])[:PICKS_N]
+    # 精選最多拿 1/3，避免其他區塊被掏空
+    n = min(PICKS_N, max(1, len(items) // 3)) if items else 0
+    picks = sorted([i for i in items if i["push"] > 0], key=lambda i: -i["push"])[:n]
     pick_ids = {id(i) for i in picks}
     rest = [i for i in items if id(i) not in pick_ids]
     sections = {
@@ -259,7 +274,7 @@ def run(day: dt.date) -> dict:
         "scanned": len(posts),
         "count": len(items),
         "sections": sections,
-        "source": f"{BASE}/bbs/{BOARD}/index.html",
+        "boards": BOARDS,
         "generated_at": dt.datetime.now(TZ).isoformat(timespec="seconds"),
     }
 

@@ -47,7 +47,7 @@ def head(title: str) -> str:
 
 
 FOOT = """</main>
-<footer><p>資料自動整理自 PTT 省錢版（Lifeismoney）網友分享，每日台北時間 17:00 更新。
+<footer><p>資料自動整理自 PTT 省錢、電子優惠券、超商、行動支付等看板的網友分享，每日台北時間 17:00 更新。
 價格與活動以各店家官方公告為準，購買前請再次確認。本站與各品牌、PTT 無關。</p>
 <p><a href="archive.html">月曆總覽</a> · <a href="feed.xml">RSS</a></p></footer>
 </body></html>"""
@@ -59,7 +59,7 @@ def card(it: dict) -> str:
     links = []
     if it.get("link"):
         links.append(f'<a href="{e(it["link"])}" target="_blank" rel="noopener nofollow">原連結 ↗</a>')
-    links.append(f'<a href="{e(it["ptt"])}" target="_blank" rel="noopener">PTT 原文 ↗</a>')
+    links.append(f'<a href="{e(it["ptt"])}" target="_blank" rel="noopener">PTT {e(it.get("board", ""))} 原文 ↗</a>')
     price = f'<span class="price">{e(it["price"])}</span>' if it.get("price") else ""
     push = f'<span class="push">推 {it["push"]}</span>' if it.get("push", 0) > 0 else ""
     return f"""<article class="card">

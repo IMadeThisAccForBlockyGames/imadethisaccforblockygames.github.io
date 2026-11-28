@@ -53,6 +53,7 @@ def fake_get(url, tries=3):
 
 def main():
     scraper.get = fake_get
+    scraper.BOARDS = ["Lifeismoney"]
     data = scraper.run(END.date())
     s = data["sections"]
     assert data["scanned"] == 6, data["scanned"]          # 太舊的、置底的不算
