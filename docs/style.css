@@ -21,7 +21,7 @@ a{color:var(--accent);text-decoration:none}
 /* header */
 header.site{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:2px solid var(--line);position:sticky;top:0;z-index:20}
 header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:1.3rem;font-weight:700;letter-spacing:.5px}
+.brand{display:flex;white-space:nowrap;align-items:center;gap:8px;color:var(--ink);font-size:1.3rem;font-weight:700;letter-spacing:.5px}
 .brand .pig{width:44px;height:38px}
 header nav a{color:var(--ink);margin-left:22px;font-size:.95rem;padding:6px 2px;border-bottom:2px solid transparent}
 header nav a:hover{border-color:var(--accent)}
@@ -118,7 +118,9 @@ footer.site{margin-top:50px;border-top:2px solid var(--line);background:var(--pa
 footer .fl a{margin-right:18px;font-weight:700}
 
 @media (max-width:760px){
-  header nav a{margin-left:12px;font-size:.85rem}.brand span{font-size:1.05rem}
+  header.site .wrap{height:56px}.brand{white-space:nowrap;gap:4px}.brand .pig{width:34px;height:30px}.brand span{font-size:1rem}
+  header nav{white-space:nowrap}header nav a{margin-left:10px;font-size:.82rem}header nav a:last-child{display:none}
+  .tabs-wrap{top:56px}
   .hero{flex-wrap:wrap;padding:20px;gap:16px}.hero .pig{position:absolute;right:12px;top:10px;width:80px;height:68px}
   .tear{width:118px}.tear .td{font-size:2.1rem}.hero h1{font-size:1.9rem}
   .tabs{gap:6px}.tab{font-size:.82rem;padding:8px 2px;flex-direction:column;gap:0}
