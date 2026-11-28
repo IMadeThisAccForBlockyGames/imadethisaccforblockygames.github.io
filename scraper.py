@@ -294,6 +294,8 @@ def run(day: dt.date) -> dict:
         picks += [i for i in news if i.get("price")][: 4 - len(picks)]
     pick_ids = {id(i) for i in picks}
     rest = [i for i in items if id(i) not in pick_ids]
+    # 有說明的排前面
+    rest.sort(key=lambda i: (not i.get("notes"), -i.get("push", 0)))
     sections = {
         "picks": picks,
         "coupons": [i for i in rest if i["category"] == "coupons"],

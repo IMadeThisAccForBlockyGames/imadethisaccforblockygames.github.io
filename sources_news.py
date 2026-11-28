@@ -7,7 +7,10 @@ import os
 import re
 import sys
 import urllib.parse
+import difflib
 import xml.etree.ElementTree as ET
+
+import feeds
 
 # (顯示名稱, 搜尋關鍵字)
 RETAILERS = [
@@ -90,6 +93,44 @@ def _item(r: dict, name: str, cat: str, helpers) -> dict:
     }
 
 
+def snippet(desc: str, limit: int = 80) -> str:
+    """取摘要前一兩句，約 80 字內。"""
+    desc = (desc or "").strip()
+    if len(desc) <= limit:
+        return desc
+    cut = max(desc.rfind(p, 0, limit) for p in "。！？；")
+    return desc[: cut + 1] if cut >= 20 else desc[:limit] + "…"
+
+
+def _norm(t: str) -> str:
+    return re.sub(r"\W", "", t or "")
+
+
+def enrich(items: list[dict], feed_rows: list[dict]) -> int:
+    """用媒體 RSS 幫新聞卡片補上說明，並把連結換成原文網址。"""
+    n = 0
+    normed = [(_norm(f["title"]), f) for f in feed_rows]
+    for it in items:
+        if it.get("notes"):
+            continue
+        t = _norm(it["title"])
+        best, score = None, 0.0
+        for ft, f in normed:
+            if t[:14] and (t[:14] == ft[:14]):
+                best, score = f, 1.0
+                break
+            r = difflib.SequenceMatcher(None, t, ft).quick_ratio()
+            if r > 0.8:
+                r = difflib.SequenceMatcher(None, t, ft).ratio()
+                if r > score:
+                    best, score = f, r
+        if best and score >= 0.75 and best.get("desc"):
+            it["notes"] = [snippet(best["desc"])]
+            it["link"] = best["link"]
+            n += 1
+    return n
+
+
 def classify(t: str, helpers, hint: str | None = None) -> str:
     if re.search(helpers.DRAW_RE, t):
         return "draws"
@@ -138,4 +179,27 @@ def collect(get, start: dt.datetime, end: dt.datetime, helpers) -> list[dict]:
             n += 1
             if n >= PER_TOPIC:
                 break
+
+    # 媒體 RSS：補說明＋收錄更多優惠新聞
+    try:
+        feed_rows = feeds.window(start, end)
+    except Exception as err:
+        print(f"feeds: {err}", file=sys.stderr)
+        feed_rows = []
+    matched = enrich(items, feed_rows)
+    added = 0
+    for f in sorted(feed_rows, key=lambda r: r["when"], reverse=True):
+        key = re.sub(r"\W", "", f["title"])[:30]
+        if key in seen or not DEAL_RE.search(f["title"]):
+            continue
+        store = helpers.find_store(f["title"], None)
+        if store == "其他":
+            continue  # 認不出店家的多半不是優惠情報
+        seen.add(key)
+        it = _item({"title": f["title"], "link": f["link"], "source": f["source"], "when": f["when"]},
+                   store, classify(f["title"], helpers), helpers)
+        it["notes"] = [snippet(f["desc"])] if f.get("desc") else []
+        items.append(it)
+        added += 1
+    print(f"媒體 RSS：{len(feed_rows)} 則，補說明 {matched} 則，新增 {added} 則", file=sys.stderr)
     return items

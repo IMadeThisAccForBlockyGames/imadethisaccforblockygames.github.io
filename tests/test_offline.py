@@ -113,6 +113,11 @@ def main():
         assert "2026-11-27/" in (render.DOCS / "calendar" / "index.html").read_text(encoding="utf-8")
         (pathlib.Path(__file__).parent / "preview.html").write_text(
             page, encoding="utf-8")
+    import sources_news
+    its = [{"title": "頂呱呱炸雞、呱呱包黑五下殺！66折現省232元", "notes": [], "link": "g"}]
+    rows = [{"title": "頂呱呱炸雞、呱呱包黑五下殺！66折現省232元 人氣單點51折起", "link": "https://ctee/1",
+             "desc": "頂呱呱推出黑五下殺限時優惠，自11月26日至11月30日登場。此次集結經典炸雞。"}]
+    assert sources_news.enrich(its, rows) == 1 and its[0]["link"] == "https://ctee/1", its
     print("全部測試通過")
 
 

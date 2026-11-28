@@ -13,6 +13,11 @@
 
 每則會整理：店家、效期、價格、內文重點、優惠碼、原連結、PTT 原文連結、推文數。
 
+## 📰 媒體 RSS（新聞卡片的說明）
+`feeds.py` 由 `.github/workflows/feeds.yml` 每小時收集自由時報（生活、財經）、ETtoday（即時、財經）的官方 RSS 摘要，
+存在 `cache/feeds.json`（保留 3 天）。每日懶人包用它幫新聞卡片補上說明與原文連結，也從中挑出提到店家的優惠新聞。
+要加媒體，改 `feeds.py` 的 `FEEDS`。
+
 ## 🔥 熱門專題
 `costco.py` 每天讀取好市多官網「黑色購物週」與「優惠商品」分類，產生含商品圖、特價、原價、省多少、限購的專題頁
 （`/topics/costco-black-friday/`、`/topics/costco-hot-buys/`），可依活動起日切換、搜尋、排序。
