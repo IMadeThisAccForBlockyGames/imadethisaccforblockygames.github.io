@@ -2,8 +2,10 @@
  "date": "2026-11-27",
  "start": "11/26 17:00",
  "end": "11/27 17:00",
- "scanned": 9,
- "count": 6,
+ "scanned": 12,
+ "count": 28,
+ "ptt_count": 6,
+ "news_count": 22,
  "sections": {
   "picks": [
    {
@@ -21,6 +23,7 @@
     "link": null,
     "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1795755779.A.E29.html",
     "push": 99,
+    "board": "Lifeismoney",
     "posted": "11/27 13:02"
    },
    {
@@ -40,8 +43,67 @@
     "link": null,
     "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1795756955.A.48F.html",
     "push": 34,
+    "board": "Lifeismoney",
     "posted": "11/27 13:22"
+   }
+  ],
+  "coupons": [
+   {
+    "title": "迎歲末備禮潮PChome 24h購物1212年終盛典登場電視、冰箱搜尋量週增雙位數聚焦「旗艦3C、家事救星、居家紓壓」三大尾牙選購提案超值優惠18折起領神券最高折1,212元、單筆滿12元登記送12% 聯名卡享最高9,500 P幣回饋- 消費新聞- PChome Online 新聞",
+    "tag": "賣場",
+    "category": "coupons",
+    "store": "PChome",
+    "icon": "📱",
+    "price": "$1212",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：PChome Online 新聞"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNnZ3Qmh4Wnk5TURmaWg2WjZFbkhObVNnZ2RLSjhwY3VPdzc5OWtPcmVMYUJGeHJKdnNKYWM5V3ZZMk9zaTBtNTlheFlOdS1tNjI4TTRZZkM4MWJKUlEyekRDRGltTks2Qlk4WV91M201dUdFR293SVZrSVQzaDZTS2p0VDN6dnJkUkljXy1n?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:40"
    },
+   {
+    "title": "2026蝦皮刷卡攻略》15張信用卡推薦，購物最高享10%回饋！",
+    "tag": "賣場",
+    "category": "coupons",
+    "store": "蝦皮",
+    "icon": "💳",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：卡優新聞網"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvNFFJNlBUQm1aUGRtN3VIdGlNNEoweUpuUGVBcmNlSGU1LUdLT2xvNndyZ3VXN2s2MF9rZnNSd1hkM0ZzN1BwMF9XeWxLOU1EV1hiUEFYeUZpSkFaOWc?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:21"
+   },
+   {
+    "title": "蝦皮購物「12.12 狂歡生日慶」暖身開跑！「生日賓果」天天領號碼連線拿 999 元優惠券",
+    "tag": "賣場",
+    "category": "coupons",
+    "store": "蝦皮",
+    "icon": "🧧",
+    "price": "$999",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：T客邦"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSnJMSVF0NUdYNllVenpxUXZNWkRVWk1zUXR3VWNkTEN5a2tFekU5S3BaaVB2NGliUmlYUW5fNllzS0xHQ3B3RHpZNklQaEo1MFdjTFZndXZXYXEydjZYTThMVnVwMXAyT0lwX21EbnpiUjZ2dkxtRnEwUi1qVk1lNUlvWQ?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:45"
+   }
+  ],
+  "sales": [
    {
     "title": "大樹藥局免費拿2027桌曆、月曆",
     "tag": "情報",
@@ -59,6 +121,7 @@
     "link": null,
     "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1795684925.A.43C.html",
     "push": 19,
+    "board": "Lifeismoney",
     "posted": "11/26 17:22"
    },
    {
@@ -78,6 +141,7 @@
     "link": null,
     "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1795738799.A.546.html",
     "push": 17,
+    "board": "Lifeismoney",
     "posted": "11/27 08:19"
    },
    {
@@ -97,6 +161,7 @@
     "link": null,
     "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1795745413.A.178.html",
     "push": 14,
+    "board": "Lifeismoney",
     "posted": "11/27 10:10"
    },
    {
@@ -116,13 +181,359 @@
     "link": null,
     "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1795755596.A.135.html",
     "push": 9,
+    "board": "Lifeismoney",
     "posted": "11/27 12:59"
+   },
+   {
+    "title": "王品集團外送火鍋季登場！Uber Eats、全聯聯手 指定鍋物買一送一、8折優惠",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "全聯",
+    "icon": "🥩",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：LIFE 生活網"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNZWJlNERiY1hjckx5S0ctQmtJRmpieUdOcWdKWUZwUWFrVmRfeXdxMXpydGVLMXhnNW5fdk52VW9qVEpfdVphZ0tPdXZCX0Qzem54elI4QnQ2dzkxYmRYNzJveVVEcHlzNmhabEhhRnlEOE1fUjltSmdIaUNUem5SUy1jRnJSc1l6QTlLWXZ1MjJEWW1ubVM4T0NucUFaakpsMS1GLW9pU2JkclFTYWY1RXhUU1FQa29GQnYzY3VKaDd5bVJfOUVBVmZJUUlROXZpNjR3TzE1amNMbi1IOFdsX2dDaDhtcXpKa1doZjU2T1RQQTBudkp3MVlWaFI1dTE3b29MQnItellFVWE0N2NCejIwQ1NRZnFReDJYMHA4WkU5ZGxrOTB2bGFxZUE4QmM?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:07"
+   },
+   {
+    "title": "不出門也能吃火鍋！王品買一送一、石二鍋８折，全聯指定湯底也免費多１份",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "全聯",
+    "icon": "🥩",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：食尚玩家"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EeEh3Vml1dW5odmFMVzRNa3pERkNlMTBDRkJVOThYazZzUVBmNXBZc2ZyVnVhMWJJcmFDX09HekQxbE9JX3dkdnRrMTBwQThZSkpJMg?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 12:01"
+   },
+   {
+    "title": "好市多黑五首個周末最高省3萬！LG除濕機折3400元優惠清單一次看- 生活",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "好市多",
+    "icon": "🛍️",
+    "price": "$3400",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：中時新聞網"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DY2NCRmtWdzBQWFJWa0pIQm0wMW1HWjdqemRwX19qR3dyQUppNWJNWFo2aTlabHJDU3ZRdEZqc01UU3BaYkhZNFVraVZPam16OGVTVnY5aTQ0c3pQbGlpS3FnZFZIQlhCVXgxaEV3?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:50"
+   },
+   {
+    "title": "好市多黑五第六波優惠出爐！金條現省3萬 除濕機、空氣清淨機都下殺",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "好市多",
+    "icon": "🛍️",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：知新聞"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DWEhCVlE5OFQwS3N2NEdjZ0xuMHAtTW8teWVycGpIS3NVUGRwV2RMTTFoMGdySVdYaVNMYm1GTHlYZTVfeUhYcWZBbllOS0k0UzJIbF9jMDJxS1djWHN0aEZUYmRMWEtNLUZEaEFCcw?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:50"
+   },
+   {
+    "title": "【快訊／好市多黑五第6波優惠搶先看 金條省3萬、除濕機省3400元】 想去逛逛ㄌ！！！！ （#豬頭皮）",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "好市多",
+    "icon": "🛍️",
+    "price": "$3400",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：Facebook"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxNbUZoOWpNSTdlejVhWWZnRkN3UmhDMzNjdmRQTDllVHBkRVN0Y0dtVjZXMHVfc2s4MHFmdFRkRWpzMXdzc2hhNnVhT0FUTFVrTVVlejJ5b1RIYWctNG9TeWl0Z29RTi1Tc09vM2tpWHlZY3duRVlaX09MM1V3cDZyVFZlQWhIV3BETEhOQzkyRTV5Z1JibEcxZHVldHdOVDRtZE9IU3l4S1lzQThGWDNlR1BRcXpkbFZvT1hZb3RUb3VqaThEWEZLZ2QtMlc1TVh5bXBJV2kwb0FiYVpmUnpNakxab3RaaVVicHF6aUI3Ny1USC1kUVhkaGtGbnJVWUZ0YXg4NEdZY3hpc1JXYllhOUtGSmRUQUNxbEM1N0F0STkwQnhsSlNXNmVXNmVUMWRabDlVV05xQWE5Rm9OX2w2OWFONWhMVEtZZEJpdzM1eGZlWF85LU9GYWRtSm5YbmtmemRYSl9saWJIN3RVOUdaLWdldFNqel81aHI1Z2Y5QnNWY2ZtZERoNGswRk9yQ25xZm1VRWktY1RYSzJGN1ZmWU1LQ2I2Y0ZsZHlBUmw5VDY3Q2tOakdlVV9tZUxXdjlpNXlyX2FsYndHdEFJaXJuUHRSbENfWngxcDFqbkluUWpOYUY0NDZqbw?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:32"
+   },
+   {
+    "title": "1蚊掃貨咁抵？IKEA黑五激減低至4折",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "IKEA",
+    "icon": "🛍️",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：香港文匯報"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlRWZIT2g2ZTdKcDNLeERWUVpWSy1zRXhGNzVhWDZ5VnJYaElEQy1Bc28taE5DdDZ5b00tUGNaRkJ2TThqOXpWZEM3NFJUQkEzNC10cEcxMFVjU0R6T2t0YlFWNWpKS1NmVTd4OXlqczFJZXFqbWJz?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:53"
+   },
+   {
+    "title": "IKEA優惠︱IKEA限時5日Black Friday優惠！ 1蚊1隻碗傢俬/家品/易潔鑊低至4折",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "IKEA",
+    "icon": "🛍️",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：香港經濟日報HKET"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxNN0Y5VzJaQV91dWpJS1VzcHhidzhhdlFFV3lURHd0b1gwdVVBZDU0OHc5QkZsUnpBM01ERjhPLVgzTmtnT3RnUHBMOWdqbkE3SXVnWFk5bS02NHE1ZVIzcjNxZXhSUXdTcWpQQUprdXlCaS1sQTk1ZDUxZjBZRjY0MHc0THNiRW0wSlQ0YlBEVnFielNLcWpYUWxxaUFhNnp1UXRubFVEZEtjS21iOEJBWnExQTJEOHRqMkRnSWZ3SDZYb1VEWDFkVG05RTR2Q2NYWnVpRGJEdWFVckFaZW12VlNoY21xYmNXSldielVsV3N0MkJYSGcxQ1JPOWhPTDJoSFhwdXJCZmUxQ083N2VhendvOVhQbm82aU1OSmRHSDZoSmZidHVQUVFwSVpycTZwcy1mT0t4NGViUVRDNUthZzMzY1BuOE4tYjU4SWZKUXZJUDZQQl9yWndRTDVjQlktYTBZNjE3dXN4VGVvMDJWNDlnTzUyYkpTSng4VFZwbXQzM3lya0RtMS12cW0tQ05QX25sNmU1OEE?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 14:30"
+   },
+   {
+    "title": "４大超商週末優惠！咖啡買11送11、霜淇淋第２支６元，7-11推潮牌聯名",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "7-ELEVEN",
+    "icon": "☕",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：食尚玩家"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KUjlWbV9PMC1YTENKdFdpaFNNZnRkSFF0QzJ4b0VPNHdwa0h2VncxWVc3UldHZjNQSUFrV2pzYzJrSVh3T0ltdUMzNnN3RU54LWR5Qg?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:33"
+   },
+   {
+    "title": "7-Eleven x Sanrio「Re-Play經典回憶」懷舊復古系列第2彈率先開箱全系列公開+換購方法| 著數優惠",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "7-ELEVEN",
+    "icon": "🛍️",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：Oh!爸媽"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLWtYSXNqT0ZVMEtXYjFZZG9sVzQ0eDgyOXhGMTN0YUotSnRIcnNpM1AzZ281WHl1Qlcxak5PLU1iUk9tb1hPNjNGa1QyZG9rRTF4b05rVTI3czdDZFpiRTluZ2FyYl9penlUMWUyRlFLbU5kQmE3LWVkc3RLVGlRal9fdjBLWUNGNnZfYkE2X1RZUjhaZ3ByUUMwMGctdTlKeVBHRHVCY0NfdTVBc1ROR2Y5cWNaTkJ0X1hTTTdUMnMxcHNEU1ktWTZSMDF0TVJIcnF4ck12S3dhV1JuWUJhQ1hVTWVNeE9D?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 13:06"
+   },
+   {
+    "title": "投票日咖啡優惠！全家特大拿鐵39元、一杯就特價　7-11寄杯買7送7",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "7-ELEVEN",
+    "icon": "☕",
+    "price": "$39",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：NOWnews今日新聞"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1EQVY1Vm9CMzRmNDJCUGlRM1c2d0lEdXUyOGFCODhXelNyYnFnZU5wQTRkWmlSYnRSb1hJT3lJTzFHNDZGQmpkWktkLWbSAVJBVV95cUxOMDFJRVVkTURROXg5a09ObjVCbjRtVU1KaU5BdFVONEk3WE91amNSUkRUdEpSZUJISnljRHdDREJlSzNVTjlKZ0lTeHFSQ2c0b2xR?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 10:43"
+   },
+   {
+    "title": "OKmart年終購物節 指定商品第2件6折",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "OK超商",
+    "icon": "🛍️",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：卡優新聞網"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jV1FsaU5jUHhVUFZteERHM1VvWFhBd2txMVNCSVNvX1V6Z2kwRkduRmJpZW9GWXlTRVV5bWRjeWRXd1NrZ3VJSkM4T3Q0ZlNHd3dqb3U1SXZVRkFK?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:04"
+   },
+   {
+    "title": "麥當勞霸牛堡169元回歸！藍莓雙餡派50元變色杯限時開賣- 生活新聞",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "麥當勞",
+    "icon": "🍔",
+    "price": "$169",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：PChome Online 新聞"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNHNPZ0hrTkZNNmo2bHZ0SzhENHU5eEJFVUFmWUxSRjBVOXlBY2tsYWZTUjdJUTctdm5xOFJZbncwSTZsOEoxT1owaUxnZmRaN2w5WF9SM0hQQTZuX3RQd21EUUItTlpIZ1VzeFllblA4dGNyYl9NVHFiMGZZcHZpMWJiVjNPRFlt?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:22"
+   },
+   {
+    "title": "麥當勞霸牛堡、藍莓雙餡派限時回歸！攜手台灣藝術家推4款限定變色杯",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "麥當勞",
+    "icon": "🍔",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：CNMA新聞聯合網"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02ZzZoUDRCdU5aMHJCMU9jeThKZXhrcUZOU3VWLWtvTkZpYnpHT0FfZ0pSRGZDMkxkVVZTNzN6NjQzUU53Vzl4MDVJa0NGUThZSUVOOXFiMG55MTRkcUZINi1TajhOdHczelFQZDln?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 13:49"
+   },
+   {
+    "title": "週末優惠TOP17！三商炸雞買５送５、小人國299元玩樂園，麥當勞買一送一",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "麥當勞",
+    "icon": "🍔",
+    "price": "$299",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：食尚玩家"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KdlJYYXc1YmkzWF9IYVNFWEc1ZTJxY3JxSDJGS1B3UDE3aWs0akMxbE9GX2V6N3FYSlJwR2ttN09ydURtYWlEOFpNYXROczFrbUxoVQ?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 13:17"
+   },
+   {
+    "title": "不用買肯德基！量販店15元平價蛋撻熱銷 60公分新品只要168元",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "肯德基",
+    "icon": "🍔",
+    "price": "$15",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：www.twjinmedia.com"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOUVpXTkE0Q2dTdUdMLUFpVEV5a3BYT3Z5blBla3QxR01IRXZ4V1JPZ3pNU3NGVWl1bVhzUkFBenAzc1FRWXN4WlVTUWJDaEtDa0FmQVkxd0ZMNnluZWtjTXVkZnZPTldyU0hOaGZKQldQX2k0YTFiV3RwMWpZT3JLOC1RSkZkUElKMEhzdXN2S0liLThtaDg1bDVLM3l0UDVQbXJkSkVyejROdzROdTNYV2tkMTJtZHBlNm8xbTkxeEhHcWpYWUg1bWJXcFg4cFl4REtUUDB4RjZaSXpIbmVQb3hfRmJSNGdrdG0zT3pSOWNSTWNEM0dRVGd6Z3ctNWsyZm1YdlhKSVAwUUI3MHhoM0NFZWRCaTdVb1BJQUVDYVpCMUVGUWZQdUVJekc5emllTkhzX0ZvSnY5ZjV4Z05jdEdlcXcxYU9zQk1wTEVIVXBMejVRLXc?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:33"
+   },
+   {
+    "title": "KFC12月「肯！抵DEAL」時間表！炸雞餐買一送一/$50六件雞/$52分享桶",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "肯德基",
+    "icon": "🍔",
+    "price": "$50",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：U Food"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQdVdHMUktRmlrZFJGd3h0OGpuT25FUGxkb3ZwWUEzZHNHMnZ0NHlCNmNUWnFnU0NHaDVReFZZbnExWVFHUG9GaXJUMGwzX1VxdHhvVFlFeGhFR0lBOXNuQ0lMRnZsWk42WkgwbHlqSVQ0S1hrT3dYNEl4SmF4U1dpUVF4ZmhrUFhONU1meDFfaU1LZ3lfN1VuRzhpR21yeFlfMF9sWEs1RjBraTJDS0xBOFF3RzU4RlFsQ2VVa2l6aWVHZHE3M0w4N2F4SjFvNTY4eWYzRzItZ1VOQ0l1bkZicWtLY0UwLWFvdjBIUm5QUy1JdDB0eWJEc0FjaWszMEFrc2l4b0pzZzU0aWttLU9vVkhxSDhLWHFiRVZseEg4b3Q5NUVjcVM4NnhwallFaUJrX1E4Sk9DWnN0ZVJoMWVDbmZuOGtYNTdiS01CZU1GOVpaVTE5aTRvWXRR?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 14:36"
+   },
+   {
+    "title": "「星巴克買1送1」11/30今天快閃1天，週一好友分享日星巴克大杯飲料免費多一杯",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "星巴克",
+    "icon": "☕",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：Cosmopolitan"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbHVHcU01N3c5TU83NmNYcXpWb21jSmVWY0gwMi1SR1A3dnoyM3pSN1pqa2I5a0dPMjZJd182Y29FQm5UVzRyOHNaUXZ6RDEwSllPeGFmay0xX3I2SGZMQ3E0TWx5YkpDZG1MdFJnelhyMVRFRnktSDNsQ19PVVdoS2lnd0g4TjJaa0s4S3hNSGJVazA5?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:29"
+   },
+   {
+    "title": "綠緞帶造型萌度炸裂！星巴克 X Hello Kitty 第2波聖誕聯名12月2日甜美開搶，限量玩偶、托特包與多款隨行杯引爆粉絲暴動！",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "星巴克",
+    "icon": "☕",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：oneone宇宙"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pX3JobHZrbzhpU2FpRjVvSHBUMEg1YWVaX1UtdmtUS1FFOUdkbFdHdVpRYm5DaGxmdl91OEQ1T1BLX0h0MzQyUXFGZzhBUi1aQ2Jz?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 14:58"
+   },
+   {
+    "title": "必勝客創辦人逝世享壽95歲！當年靠600元起家 1招打造全球披薩帝國",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "必勝客",
+    "icon": "🍕",
+    "price": "$600",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：鏡新聞"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrU1BSRGpJdF9LSU9UVjhSaHF3bVAtMTNZb01MVVJHcHpVRTZvbm5VV1JkQXR5Z0E1aTg3R042ckI5R3VXdk40Y2oyWUJtNmdOR1QzaXRQemVHeEk?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 12:01"
    }
   ],
-  "coupons": [],
-  "sales": [],
   "draws": []
  },
- "source": "https://www.ptt.cc/bbs/Lifeismoney/index.html",
- "generated_at": "2026-11-28T10:08:01+08:00"
+ "boards": [
+  "Lifeismoney",
+  "e-coupon",
+  "CVS",
+  "MobilePay"
+ ],
+ "generated_at": "2026-11-28T10:12:38+08:00"
 }
