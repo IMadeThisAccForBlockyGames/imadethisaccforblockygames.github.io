@@ -200,7 +200,7 @@ def edition_page(ed: dict, prev: str | None, nxt: str | None, rel: str, topics: 
     d = dt.date.fromisoformat(ed["date"])
     secs = ed["sections"]
     tabs = "".join(
-        f'<a class="tab t-{k}" href="#{k}">{ic} {T(TAB_NAMES[k], EN[k][0])}<b>{len(secs.get(k, []))}</b></a>'
+        f'<a class="tab t-{k}" href="#{k}">{ic} {T(TAB_NAMES[k], EN[k][0])}<b class="notranslate">{len(secs.get(k, []))}</b></a>'
         for k, ic, _, _ in SECTIONS)
     body = []
     for n, (k, ic, name, sub) in enumerate(SECTIONS, 1):
@@ -322,7 +322,7 @@ def topic_page(tp: dict, all_topics: list[dict]) -> str:
         d = dt.date.fromisoformat(s)
         return f"{d.month}/{d.day}（{WEEK[d.weekday()]}）起"
     day_tabs = "".join(
-        f'<button class="dt" data-day="{s}">{lab(s)}<b>{sum(1 for i in items if (i.get("start") or "")[:10] == s)}</b></button>'
+        f'<button class="dt" data-day="{s}">{lab(s)}<b class="notranslate">{sum(1 for i in items if (i.get("start") or "")[:10] == s)}</b></button>'
         for s in starts)
     upd = (tp.get("updated") or "")[:16].replace("T", " ")
     others = "".join(f'<a href="{rel}topics/{o["slug"]}/">{e(o["title"])}</a>'
@@ -333,7 +333,7 @@ def topic_page(tp: dict, all_topics: list[dict]) -> str:
 <p class="line"><span class="issue">{tp['live_n']} 項特價中</span>最後更新 {e(upd)}・資料來源：好市多官網</p>
 <p class="stat">{e(tp.get('desc', ''))}</p></div>{PIG}</section>
 <div class="tabs-wrap topic-tools">
-<div class="dtabs"><button class="dt on" data-day="">{T("全部", "All")}<b>{len(items)}</b></button>{day_tabs}</div>
+<div class="dtabs"><button class="dt on" data-day="">{T("全部", "All")}<b class="notranslate">{len(items)}</b></button>{day_tabs}</div>
 <div class="tools"><input id="pq" type="search" placeholder="🔍 搜尋品名或商品編號，例如：衛生紙、152535" data-en-ph="🔍 Search name or item no., e.g. 152535">
 <select id="sort"><option value="pct" data-en="Biggest discount">折扣最多</option><option value="save" data-en="Most saved">省最多錢</option><option value="low" data-en="Price: low to high">價格低→高</option><option value="high" data-en="Price: high to low">價格高→低</option></select>
 <label><input type="checkbox" id="hideGone" checked> {T("隱藏已結束", "Hide ended")}</label></div></div>
