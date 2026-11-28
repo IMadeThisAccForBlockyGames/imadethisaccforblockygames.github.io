@@ -1,36 +1,128 @@
-:root{--bg:#fff8f0;--card:#fff;--ink:#2b2420;--sub:#8a7a6e;--accent:#e8590c;--line:#f0e2d4;--chip:#fff1e3}
-@media (prefers-color-scheme:dark){:root{--bg:#1c1917;--card:#292524;--ink:#f5f0eb;--sub:#a8a29e;--accent:#ff8a3d;--line:#3a3430;--chip:#3a2a1e}}
+/* 每日好康懶人包 — 優惠券剪角風 */
+:root{
+  --bg:#fffaf2;--paper:#fff;--ink:#3f2a22;--sub:#8b7366;--line:#ecdccd;--line2:#e2cdb9;
+  --accent:#e4572e;--accent2:#ff8f5a;--pink:#ffb4c1;--gold:#ffd43b;
+  --c-picks:#e4572e;--c-coupons:#d6336c;--c-sales:#1c7ed6;--c-draws:#7048e8;
+  --t-picks:#fff1e8;--t-coupons:#fff0f5;--t-sales:#edf5ff;--t-draws:#f3f0ff;
+  --radius:16px;--shadow:0 2px 0 var(--line2),0 8px 24px -14px rgba(90,50,30,.25);
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#1d1714;--paper:#2a221e;--ink:#f6ece4;--sub:#b9a597;--line:#3c312b;--line2:#4a3c34;
+  --t-picks:#3a2620;--t-coupons:#3a2029;--t-sales:#1f2b3a;--t-draws:#2a2440;
+  --shadow:0 2px 0 #120e0c,0 8px 24px -14px #000;
+}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
-a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:12px 20px;background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
-.logo{font-weight:800;font-size:1.15rem;color:var(--ink)}
-.top nav a{margin-left:16px;color:var(--sub)}
-main{max-width:1100px;margin:0 auto;padding:16px}
-.banner{background:linear-gradient(135deg,#ff922b,#e8590c);color:#fff;border-radius:16px;padding:22px 24px;margin:8px 0 16px}
-.banner h1{margin:0 0 4px;font-size:1.8rem}.banner p{margin:0;opacity:.95}
-.jump{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
-.jump a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;color:var(--ink)}
-.jump b{color:var(--accent);margin-left:4px}
-section{margin-top:28px;scroll-margin-top:70px}
-h2{font-size:1.3rem;border-left:5px solid var(--accent);padding-left:10px}
-h2 small{font-weight:400;color:var(--sub);font-size:.85rem;margin-left:8px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column}
-.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:.8rem;color:var(--sub)}
-.icon{font-size:1.4rem}
-.store{background:var(--chip);color:var(--accent);border-radius:6px;padding:1px 8px;font-weight:700}
-.push{margin-left:auto;color:#2f9e44;font-weight:700}
-.card h3{font-size:1.02rem;margin:8px 0 4px;line-height:1.45}
-.price{font-size:1.25rem;font-weight:800;color:var(--accent)}
-.card ul{margin:6px 0;padding-left:18px;font-size:.88rem;color:var(--sub)}
-.codes code{background:var(--chip);padding:1px 6px;border-radius:4px;font-size:.85rem}
-.links{margin:auto 0 0;padding-top:8px;font-size:.85rem;display:flex;gap:6px;align-items:center}
-.posted{margin-left:auto;color:var(--sub);font-size:.75rem}
-.empty{color:var(--sub)}
-.pager{display:flex;justify-content:space-between;margin:32px 0 8px;font-weight:700}
-.cal{border-collapse:collapse;width:100%;max-width:560px;background:var(--card)}
-.cal th,.cal td{border:1px solid var(--line);text-align:center;padding:8px 4px;width:14.28%}
-.cal td{color:var(--sub)}.cal td.on a{display:block;font-weight:700}
-.cal small{display:block;font-size:.7rem;font-weight:400}
-footer{max-width:1100px;margin:24px auto;padding:16px;color:var(--sub);font-size:.82rem;border-top:1px solid var(--line)}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Huninn","PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;
+  background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:22px 22px}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+
+/* header */
+header.site{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:2px solid var(--line);position:sticky;top:0;z-index:20}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:1.3rem;font-weight:700;letter-spacing:.5px}
+.brand .pig{width:44px;height:38px}
+header nav a{color:var(--ink);margin-left:22px;font-size:.95rem;padding:6px 2px;border-bottom:2px solid transparent}
+header nav a:hover{border-color:var(--accent)}
+
+/* pager */
+.pager{display:flex;align-items:center;justify-content:space-between;margin:22px 0}
+.pg{color:var(--sub);font-size:.95rem}.pg small{opacity:.8}.pg.off{opacity:.35}
+a.pg:hover{color:var(--accent)}
+.cal-btn{border:2px solid var(--ink);color:var(--ink);background:var(--paper);border-radius:12px;padding:6px 16px;font-weight:700;box-shadow:3px 3px 0 var(--ink);transition:.15s}
+.cal-btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+
+/* hero */
+.hero{position:relative;display:flex;align-items:center;gap:28px;background:var(--paper);border:2px solid var(--line2);border-radius:24px;padding:28px 30px;box-shadow:var(--shadow);overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:var(--t-picks);z-index:0}
+.hero>*{position:relative;z-index:1}
+.hero .pig{width:130px;height:110px;margin-left:auto;flex-shrink:0;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px) rotate(-3deg)}}
+.tear{flex-shrink:0;background:var(--paper);border:2px solid var(--ink);border-radius:14px;width:150px;text-align:center;transform:rotate(-4deg);box-shadow:4px 4px 0 var(--ink);overflow:hidden}
+.tear .ty{background:var(--accent);color:#fff;font-size:.82rem;padding:6px 0;border-bottom:2px dashed var(--ink)}
+.tear .td{font-size:2.8rem;font-weight:700;padding:6px 0 10px;letter-spacing:1px}
+.kicker{margin:0;color:var(--accent);font-size:.78rem;letter-spacing:2px;font-weight:700}
+.hero h1{margin:2px 0 8px;font-size:2.6rem;line-height:1.15}
+.line{margin:0;color:var(--sub);font-size:.92rem;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.issue{background:var(--gold);color:#3f2a22;border:2px solid var(--ink);border-radius:8px;padding:0 10px;font-weight:700}
+.stat{margin:6px 0 0;color:var(--sub);font-size:.85rem}.stat b{color:var(--accent);font-size:1.05rem}
+.hero.small{padding:22px 28px}.hero.small h1{font-size:2rem}
+
+/* tabs */
+.tabs-wrap{position:sticky;top:64px;z-index:10;background:var(--bg);padding:14px 0 10px;margin-top:10px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.tab{display:flex;align-items:center;justify-content:center;gap:6px;padding:10px 6px;border-radius:14px 14px 6px 6px;border:2px solid var(--line2);border-bottom-width:4px;background:var(--paper);color:var(--ink);font-weight:700;transition:.15s;white-space:nowrap}
+.tab b{font-size:.75rem;background:var(--line);border-radius:999px;padding:0 8px;color:var(--sub)}
+.tab:hover{transform:translateY(-2px)}
+.t-picks.on,.t-picks:hover{background:var(--t-picks);border-color:var(--c-picks)}
+.t-coupons.on,.t-coupons:hover{background:var(--t-coupons);border-color:var(--c-coupons)}
+.t-sales.on,.t-sales:hover{background:var(--t-sales);border-color:var(--c-sales)}
+.t-draws.on,.t-draws:hover{background:var(--t-draws);border-color:var(--c-draws)}
+.tools{display:flex;gap:14px;align-items:center;margin-top:10px;font-size:.88rem;color:var(--sub)}
+.tools input[type=search]{flex:1;max-width:360px;border:2px solid var(--line2);border-radius:12px;padding:7px 12px;background:var(--paper);color:var(--ink);font:inherit}
+.tools input[type=search]:focus{outline:none;border-color:var(--accent)}
+
+/* sections */
+.sec{margin:30px 0 10px;scroll-margin-top:190px;--c:var(--c-picks);--t:var(--t-picks)}
+.s-coupons{--c:var(--c-coupons);--t:var(--t-coupons)}.s-sales{--c:var(--c-sales);--t:var(--t-sales)}.s-draws{--c:var(--c-draws);--t:var(--t-draws)}
+.sec h2{display:flex;align-items:baseline;flex-wrap:wrap;gap:10px;font-size:1.45rem;margin:0 0 14px;padding-bottom:10px;border-bottom:2px dashed var(--line2)}
+.sec h2 .no{font-size:.95rem;color:#fff;background:var(--c);border-radius:8px;padding:0 8px;align-self:center}
+.sec h2 small{font-size:.82rem;color:var(--sub);font-weight:400}
+.sec h2 em{margin-left:auto;font-style:normal;font-size:.85rem;color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+
+/* card — 剪角優惠券 */
+.card{position:relative;display:flex;gap:14px;padding:16px 18px;background:var(--paper);border:2px solid var(--line2);border-radius:var(--radius);box-shadow:var(--shadow);transition:.15s;
+  -webkit-mask:radial-gradient(circle 9px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 9px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat;
+          mask:radial-gradient(circle 9px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 9px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat}
+.card:hover{transform:translateY(-3px);border-color:var(--c)}
+.card.big{grid-column:1/-1;background:var(--t);border-color:var(--c)}
+.card.big h3{font-size:1.3rem}
+.ic{flex-shrink:0;width:46px;height:46px;border-radius:12px;background:var(--t);display:grid;place-items:center;font-size:1.5rem;border:2px solid var(--line)}
+.card.big .ic{background:var(--paper)}
+.bd{flex:1;min-width:0;display:flex;flex-direction:column}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.78rem;color:var(--sub)}
+.store{color:var(--c);font-weight:700}
+.ended{display:none;border:1.5px solid var(--sub);border-radius:6px;padding:0 6px;font-size:.72rem}
+.card.is-ended{opacity:.55}.card.is-ended .ended{display:inline}
+.heat{margin-left:auto;color:var(--accent);font-weight:700}
+.card h3{margin:4px 0 2px;font-size:1.08rem;line-height:1.45;word-break:break-word}
+.price{margin:2px 0;font-size:1.35rem;font-weight:700;color:var(--c)}
+.card ul{margin:4px 0;padding-left:18px;font-size:.86rem;color:var(--sub)}
+.card li{margin:2px 0}
+.codes{font-size:.8rem;color:var(--sub);margin:4px 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.code{font:600 .85rem ui-monospace,Menlo,monospace;border:2px dashed var(--c);background:var(--t);color:var(--ink);border-radius:8px;padding:2px 10px;cursor:pointer}
+.code.ok{border-style:solid;background:var(--c);color:#fff}
+.links{margin:auto 0 0;padding-top:10px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:.86rem;border-top:1px dashed var(--line2)}
+.links a{font-weight:700}.links a:hover{text-decoration:underline}
+.nolink{color:var(--sub);font-size:.8rem}
+.links time{margin-left:auto;color:var(--sub);font-size:.75rem}
+.card.hide{display:none}
+.empty{color:var(--sub);padding:20px;text-align:center;border:2px dashed var(--line2);border-radius:var(--radius);grid-column:1/-1}
+
+/* calendar */
+.month{margin:30px 0}
+.month h2{font-size:1.4rem;display:flex;align-items:baseline;gap:10px}.month h2 small{color:var(--sub);font-size:.85rem;font-weight:400}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.wd{text-align:center;color:var(--sub);font-size:.85rem}
+.day{min-height:84px;border-radius:12px;padding:8px;background:color-mix(in srgb,var(--paper) 55%,transparent);border:2px solid var(--line);color:var(--sub);display:flex;flex-direction:column}
+.day.blank{background:none;border:none}
+.day.on{background:var(--paper);border-color:var(--line2);color:var(--ink);box-shadow:var(--shadow);transition:.15s}
+.day.on:hover{border-color:var(--accent);transform:translateY(-2px)}
+.day .cnt{font-size:.75rem;color:#fff;background:var(--accent);border-radius:6px;padding:0 6px;align-self:flex-start;margin-top:2px}
+.day .hint{font-size:.7rem;color:var(--sub);line-height:1.3;margin-top:4px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+
+/* footer */
+footer.site{margin-top:50px;border-top:2px solid var(--line);background:var(--paper);color:var(--sub);font-size:.83rem;padding:20px 0}
+footer .fl a{margin-right:18px;font-weight:700}
+
+@media (max-width:760px){
+  header nav a{margin-left:12px;font-size:.85rem}.brand span{font-size:1.05rem}
+  .hero{flex-wrap:wrap;padding:20px;gap:16px}.hero .pig{position:absolute;right:12px;top:10px;width:80px;height:68px}
+  .tear{width:118px}.tear .td{font-size:2.1rem}.hero h1{font-size:1.9rem}
+  .tabs{gap:6px}.tab{font-size:.82rem;padding:8px 2px;flex-direction:column;gap:0}
+  .grid{grid-template-columns:1fr}
+  .day{min-height:58px;padding:4px}.day .hint{display:none}
+  .sec{scroll-margin-top:200px}
+}

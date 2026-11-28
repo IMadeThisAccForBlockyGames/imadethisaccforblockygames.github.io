@@ -1,4 +1,11 @@
-"""把 docs/data/*.json 產生成靜態網頁：每日一頁、首頁(最新一期)、月曆總覽、RSS。"""
+"""把 docs/data/*.json 產生成靜態網頁。
+
+網址結構（GitHub Pages /docs）：
+    /                    最新一期
+    /2026-11-27/         指定日期
+    /calendar/           月曆總覽
+    /feed.xml            RSS
+"""
 from __future__ import annotations
 
 import calendar
@@ -7,20 +14,35 @@ import html
 import json
 import os
 import pathlib
+import shutil
 
 ROOT = pathlib.Path(__file__).resolve().parent
 DOCS = ROOT / "docs"
 DATA = DOCS / "data"
 SITE_NAME = os.environ.get("SITE_NAME", "每日好康懶人包")
-SITE_URL = os.environ.get("SITE_URL", "").rstrip("/")  # 例：https://m1isty.github.io/deals
+SITE_URL = os.environ.get("SITE_URL", "").rstrip("/")
 WEEK = "一二三四五六日"
 SECTIONS = [
-    ("picks", "💥", "今日超值精選"),
-    ("coupons", "🧧", "優惠券情報"),
-    ("sales", "🛍️", "限時特價"),
-    ("draws", "🎟️", "每日抽獎區"),
+    ("picks", "💥", "今日超值精選", "推文最熱烈的好康"),
+    ("coupons", "🧧", "優惠券情報", "折價券、優惠碼、點數回饋"),
+    ("sales", "🛍️", "限時特價", "網購、賣場、餐飲特價"),
+    ("draws", "🎟️", "每日抽獎區", "抽獎、轉盤、填問卷送"),
 ]
+TAB_NAMES = {"picks": "精選", "coupons": "優惠券", "sales": "限時特價", "draws": "每日抽獎"}
 e = html.escape
+
+PIG = """<svg class="pig" viewBox="0 0 120 100" aria-hidden="true">
+<ellipse cx="60" cy="58" rx="44" ry="34" fill="#ffb4c1" stroke="#7a3b2e" stroke-width="3"/>
+<path d="M30 30 L26 12 L44 24 Z" fill="#ff9fb1" stroke="#7a3b2e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M70 26 L84 12 L86 32 Z" fill="#ff9fb1" stroke="#7a3b2e" stroke-width="3" stroke-linejoin="round"/>
+<rect x="48" y="26" width="24" height="5" rx="2.5" fill="#7a3b2e"/>
+<ellipse cx="92" cy="62" rx="12" ry="10" fill="#ff9fb1" stroke="#7a3b2e" stroke-width="3"/>
+<circle cx="88" cy="62" r="2" fill="#7a3b2e"/><circle cx="96" cy="62" r="2" fill="#7a3b2e"/>
+<circle cx="72" cy="48" r="3.2" fill="#7a3b2e"/>
+<path d="M36 88 v8 M56 90 v8 M74 90 v8" stroke="#7a3b2e" stroke-width="5" stroke-linecap="round"/>
+<circle cx="60" cy="8" r="7" fill="#ffd43b" stroke="#7a3b2e" stroke-width="2.5"/>
+<text x="60" y="11.5" font-size="9" text-anchor="middle" fill="#7a3b2e" font-weight="700">$</text>
+</svg>"""
 
 
 def load_all() -> list[dict]:
@@ -28,104 +50,145 @@ def load_all() -> list[dict]:
     return sorted(eds, key=lambda d: d["date"])
 
 
-def label(d: str) -> str:
+def md(d: str) -> str:
     x = dt.date.fromisoformat(d)
     return f"{x.month}/{x.day}"
 
 
-def head(title: str) -> str:
+def head(title: str, rel: str, desc: str = "") -> str:
     return f"""<!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
-<link rel="stylesheet" href="style.css">
-<link rel="alternate" type="application/rss+xml" title="{e(SITE_NAME)}" href="feed.xml">
+<meta name="description" content="{e(desc or SITE_NAME)}">
+<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc or SITE_NAME)}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{rel}style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐷</text></svg>">
+<link rel="alternate" type="application/rss+xml" title="{e(SITE_NAME)}" href="{rel}feed.xml">
 </head><body>
-<header class="top"><a class="logo" href="index.html">🐱 {e(SITE_NAME)}</a>
-<nav><a href="index.html">最新一期</a><a href="archive.html">月曆總覽</a><a href="feed.xml">RSS</a></nav></header>
-<main>"""
+<header class="site"><div class="wrap">
+<a class="brand" href="{rel or './'}">{PIG}<span>{e(SITE_NAME)}</span></a>
+<nav><a href="{rel or './'}">每日好康</a><a href="{rel}calendar/">月曆總覽</a><a href="{rel}feed.xml">RSS</a></nav>
+</div></header>
+<main class="wrap">"""
 
 
-FOOT = """</main>
-<footer><p>資料自動整理自 PTT 省錢、電子優惠券、超商、行動支付等看板的網友分享，以及各大賣場／通路的活動新聞（Google 新聞），每日台北時間 17:00 更新。
-價格與活動以各店家官方公告為準，購買前請再次確認。本站與各品牌、PTT 無關。</p>
-<p><a href="archive.html">月曆總覽</a> · <a href="feed.xml">RSS</a></p></footer>
+def foot(rel: str) -> str:
+    return f"""</main>
+<footer class="site"><div class="wrap">
+<p>🐷 資料每天台北時間 17:00 自動整理自 PTT 省錢、電子優惠券、超商、行動支付等看板的網友分享，以及各大賣場／通路的活動新聞。</p>
+<p>價格、數量與活動條款隨時可能變動，請以各店家官方公告為準。本站與各品牌、PTT、新聞媒體皆無關聯。</p>
+<p class="fl"><a href="{rel or './'}">最新一期</a><a href="{rel}calendar/">月曆總覽</a><a href="{rel}feed.xml">RSS 訂閱</a></p>
+</div></footer>
+<script src="{rel}app.js"></script>
 </body></html>"""
 
 
-def card(it: dict) -> str:
+def pager(prev: str | None, nxt: str | None, rel: str, cur: str) -> str:
+    p = (f'<a class="pg" href="{rel}{prev}/">‹ 前一期 <small>{md(prev)}</small></a>' if prev
+         else '<span class="pg off">‹ 前一期</span>')
+    n = (f'<a class="pg" href="{rel}{nxt}/">下一期 <small>{md(nxt)}</small> ›</a>' if nxt
+         else '<span class="pg off">下一期 ›</span>')
+    return f'<nav class="pager">{p}<a class="cal-btn" href="{rel}calendar/#m{cur[:7]}">📅 月曆總覽</a>{n}</nav>'
+
+
+def card(it: dict, big: bool = False) -> str:
     notes = "".join(f"<li>{e(n)}</li>" for n in it.get("notes", []))
-    codes = " ".join(f"<code>{e(c)}</code>" for c in it.get("codes", []))
+    codes = "".join(f'<button class="code" data-code="{e(c)}" title="點一下複製">{e(c)}</button>'
+                    for c in it.get("codes", []))
     links = []
     if it.get("link"):
-        lab = "原連結 ↗" if it.get("ptt") else "活動新聞 ↗"
-        links.append(f'<a href="{e(it["link"])}" target="_blank" rel="noopener nofollow">{lab}</a>')
+        lab = "原連結" if it.get("ptt") else "活動新聞"
+        links.append(f'<a href="{e(it["link"])}" target="_blank" rel="noopener nofollow">{lab} ↗</a>')
     if it.get("ptt"):
-        links.append(f'<a href="{e(it["ptt"])}" target="_blank" rel="noopener">PTT {e(it.get("board", ""))} 原文 ↗</a>')
-    price = f'<span class="price">{e(it["price"])}</span>' if it.get("price") else ""
-    push = f'<span class="push">推 {it["push"]}</span>' if it.get("push", 0) > 0 else ""
-    return f"""<article class="card">
-<div class="meta"><span class="icon">{it['icon']}</span><span class="store">{e(it['store'])}</span>
-<span class="valid">{e(it['valid'])}</span>{push}</div>
+        links.append(f'<a href="{e(it["ptt"])}" target="_blank" rel="noopener">PTT {e(it.get("board", ""))} ↗</a>')
+    if not links:
+        links.append('<span class="nolink">現場／App 活動，無網址</span>')
+    price = f'<p class="price">{e(it["price"])}</p>' if it.get("price") else ""
+    heat = f'<span class="heat">🔥 {it["push"] if it["push"] < 100 else "爆"}</span>' if it.get("push", 0) >= 10 else ""
+    src = "ptt" if it.get("ptt") else "news"
+    search = e((it["title"] + " " + it["store"] + " " + " ".join(it.get("notes", []))).lower())
+    return f"""<article class="card{' big' if big else ''}" data-valid="{e(it['valid'])}" data-src="{src}" data-q="{search}">
+<div class="ic">{it['icon']}</div>
+<div class="bd">
+<div class="meta"><b class="store">{e(it['store'])}</b><span class="valid">{e(it['valid'])}</span><span class="ended">已結束</span>{heat}</div>
 <h3>{e(it['title'])}</h3>{price}
-{f'<ul>{notes}</ul>' if notes else ''}{f'<p class="codes">代碼：{codes}</p>' if codes else ''}
-<p class="links">{' · '.join(links)}<span class="posted">{e(it['posted'])}</span></p>
-</article>"""
+{f'<ul>{notes}</ul>' if notes else ''}{f'<div class="codes">代碼 {codes}</div>' if codes else ''}
+<p class="links">{''.join(links)}<time>{e(it['posted'])}</time></p>
+</div></article>"""
 
 
-def edition_page(ed: dict, prev: str | None, nxt: str | None) -> str:
+def edition_page(ed: dict, prev: str | None, nxt: str | None, rel: str) -> str:
     d = dt.date.fromisoformat(ed["date"])
-    title = f"{d.month}/{d.day} 好康懶人包"
     secs = ed["sections"]
-    jump = "".join(
-        f'<a href="#{k}">{ic} {name} <b>{len(secs.get(k, []))}</b></a>' for k, ic, name in SECTIONS)
+    tabs = "".join(
+        f'<a class="tab t-{k}" href="#{k}">{ic} {TAB_NAMES[k]}<b>{len(secs.get(k, []))}</b></a>'
+        for k, ic, _, _ in SECTIONS)
     body = []
-    for k, ic, name in SECTIONS:
+    for n, (k, ic, name, sub) in enumerate(SECTIONS, 1):
         items = secs.get(k, [])
-        cards = "".join(card(i) for i in items) or '<p class="empty">今天這區沒有新情報</p>'
-        body.append(f'<section id="{k}"><h2>{ic} {name}<small>{len(items)} 則</small></h2>'
-                    f'<div class="grid">{cards}</div></section>')
-    nav = (f'<a href="{prev}.html">‹ {label(prev)}</a>' if prev else "<span></span>") + \
-          '<a href="archive.html">月曆</a>' + \
-          (f'<a href="{nxt}.html">{label(nxt)} ›</a>' if nxt else "<span></span>")
-    return head(f"{title}｜{SITE_NAME}") + f"""
-<div class="banner"><h1>{e(title)}</h1>
-<p>{d.year}/{d.month:02d}/{d.day:02d}（{WEEK[d.weekday()]}）· 涵蓋 {e(ed['start'])} ~ {e(ed['end'])}
-· 掃描 PTT {ed['scanned']} 篇 · 收錄 {ed['count']} 則（PTT {ed.get('ptt_count', ed['count'])}、賣場 {ed.get('news_count', 0)}）</p></div>
-<nav class="jump">{jump}</nav>
+        cards = "".join(card(i, big=(k == "picks" and j == 0)) for j, i in enumerate(items)) \
+            or '<p class="empty">這一區今天沒有新情報，明天再來看看 🐷</p>'
+        body.append(f"""<section id="{k}" class="sec s-{k}">
+<h2><span class="no">{n:02d}</span><span class="t">{ic} {name}</span><small>{sub}</small><em>{len(items)} 則</em></h2>
+<div class="grid">{cards}</div></section>""")
+    title = f"{d.month}/{d.day} 好康懶人包"
+    desc = "、".join(i["title"] for i in secs.get("picks", [])[:4])
+    return head(f"{title}｜{SITE_NAME}", rel, desc) + pager(prev, nxt, rel, ed["date"]) + f"""
+<section class="hero">
+<div class="tear"><div class="ty">{d.year} ／ 星期{WEEK[d.weekday()]}</div><div class="td">{d.month}.{d.day:02d}</div></div>
+<div class="ht">
+<p class="kicker">DAILY DEALS ／ 每日省錢情報</p>
+<h1>好康懶人包</h1>
+<p class="line"><span class="issue">{d.month}/{d.day} 刊</span>資料區間 {e(ed['start'])} ～ {e(ed['end'])}</p>
+<p class="stat">掃描 PTT {ed['scanned']} 篇 · 本期收錄 <b>{ed['count']}</b> 則（PTT {ed.get('ptt_count', ed['count'])}・賣場 {ed.get('news_count', 0)}）</p>
+</div>{PIG}
+</section>
+<div class="tabs-wrap"><nav class="tabs">{tabs}</nav>
+<div class="tools"><input id="q" type="search" placeholder="🔍 搜尋店家或商品…">
+<label><input type="checkbox" id="hideEnded"> 隱藏已結束</label></div></div>
 {''.join(body)}
-<nav class="pager">{nav}</nav>""" + FOOT
+""" + pager(prev, nxt, rel, ed["date"]) + foot(rel)
 
 
-def archive_page(eds: list[dict]) -> str:
-    have = {ed["date"]: ed["count"] for ed in eds}
+def calendar_page(eds: list[dict]) -> str:
+    rel = "../"
+    have = {ed["date"]: ed for ed in eds}
     months = sorted({d[:7] for d in have}, reverse=True)
     out = []
     for ym in months:
         y, m = map(int, ym.split("-"))
-        rows = ["<tr>" + "".join(f"<th>{w}</th>" for w in WEEK) + "</tr>"]
+        cells = "".join(f'<div class="wd">{w}</div>' for w in WEEK)
         for wk in calendar.Calendar().monthdayscalendar(y, m):
-            cells = []
             for day in wk:
                 key = f"{y:04d}-{m:02d}-{day:02d}"
                 if not day:
-                    cells.append("<td></td>")
+                    cells += '<div class="day blank"></div>'
                 elif key in have:
-                    cells.append(f'<td class="on"><a href="{key}.html">{day}<small>{have[key]} 則</small></a></td>')
+                    ed = have[key]
+                    top = ed["sections"].get("picks", [])
+                    hint = e(top[0]["title"][:18]) if top else ""
+                    cells += (f'<a class="day on" href="{rel}{key}/"><b>{day}</b>'
+                              f'<span class="cnt">{ed["count"]} 則</span><span class="hint">{hint}</span></a>')
                 else:
-                    cells.append(f"<td>{day}</td>")
-            rows.append("<tr>" + "".join(cells) + "</tr>")
-        out.append(f'<h2>{y} 年 {m} 月</h2><table class="cal">{"".join(rows)}</table>')
-    return head(f"月曆總覽｜{SITE_NAME}") + '<div class="banner"><h1>月曆總覽</h1></div>' + \
-        ("".join(out) or '<p class="empty">還沒有任何一期。</p>') + FOOT
+                    cells += f'<div class="day"><b>{day}</b></div>'
+        total = sum(have[k]["count"] for k in have if k.startswith(ym))
+        out.append(f'<section class="month" id="m{ym}"><h2>{y} 年 {m} 月<small>{total} 則好康</small></h2>'
+                   f'<div class="cal">{cells}</div></section>')
+    return head(f"月曆總覽｜{SITE_NAME}", rel) + """
+<section class="hero small"><div class="ht"><p class="kicker">ARCHIVE ／ 歷史期數</p><h1>月曆總覽</h1>
+<p class="line">點日期看當天的好康懶人包</p></div>""" + PIG + "</section>" + \
+        ("".join(out) or '<p class="empty">還沒有任何一期。</p>') + foot(rel)
 
 
 def rss(eds: list[dict]) -> str:
     items = []
     for ed in reversed(eds[-30:]):
-        url = f"{SITE_URL}/{ed['date']}.html" if SITE_URL else f"{ed['date']}.html"
+        url = f"{SITE_URL}/{ed['date']}/" if SITE_URL else f"{ed['date']}/"
         titles = "、".join(i["title"] for i in ed["sections"].get("picks", [])[:5])
-        items.append(f"<item><title>{e(label(ed['date']))} 好康懶人包（{ed['count']} 則）</title>"
+        items.append(f"<item><title>{e(md(ed['date']))} 好康懶人包（{ed['count']} 則）</title>"
                      f"<link>{e(url)}</link><guid>{e(url)}</guid>"
                      f"<description>{e(titles)}</description></item>")
     return ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>'
@@ -133,22 +196,30 @@ def rss(eds: list[dict]) -> str:
             f"<description>每日好康懶人包</description>{''.join(items)}</channel></rss>")
 
 
+def write(path: pathlib.Path, text: str):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8")
+
+
 def main():
     eds = load_all()
     dates = [ed["date"] for ed in eds]
+    for old in DOCS.glob("20??-??-??.html"):  # 舊版平面網址
+        old.unlink()
     for i, ed in enumerate(eds):
-        page = edition_page(ed, dates[i - 1] if i else None, dates[i + 1] if i + 1 < len(dates) else None)
-        (DOCS / f"{ed['date']}.html").write_text(page, encoding="utf-8")
+        prev = dates[i - 1] if i else None
+        nxt = dates[i + 1] if i + 1 < len(dates) else None
+        write(DOCS / ed["date"] / "index.html", edition_page(ed, prev, nxt, "../"))
     if eds:
-        (DOCS / "index.html").write_text(
-            edition_page(eds[-1], dates[-2] if len(dates) > 1 else None, None), encoding="utf-8")
+        write(DOCS / "index.html", edition_page(eds[-1], dates[-2] if len(dates) > 1 else None, None, ""))
     else:
-        (DOCS / "index.html").write_text(
-            head(SITE_NAME) + '<div class="banner"><h1>準備中</h1><p>第一期會在下次排程執行後出現。</p></div>' + FOOT,
-            encoding="utf-8")
-    (DOCS / "archive.html").write_text(archive_page(eds), encoding="utf-8")
-    (DOCS / "feed.xml").write_text(rss(eds), encoding="utf-8")
-    (DOCS / ".nojekyll").write_text("")
+        write(DOCS / "index.html", head(SITE_NAME, "") +
+              f'<section class="hero"><div class="ht"><h1>準備中</h1><p>第一期會在下次排程後出現。</p></div>{PIG}</section>' + foot(""))
+    shutil.rmtree(DOCS / "calendar", ignore_errors=True)
+    write(DOCS / "calendar" / "index.html", calendar_page(eds))
+    (DOCS / "archive.html").unlink(missing_ok=True)
+    write(DOCS / "feed.xml", rss(eds))
+    write(DOCS / ".nojekyll", "")
     print(f"產生 {len(eds)} 期頁面")
 
 

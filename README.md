@@ -15,8 +15,8 @@
 
 ## 網址
 - 最新一期：`https://<帳號>.github.io/deals/`
-- 指定日期：`https://<帳號>.github.io/deals/2026-11-27.html`
-- 月曆總覽：`/archive.html`，RSS：`/feed.xml`
+- 指定日期：`https://<帳號>.github.io/deals/2026-11-27/`
+- 月曆總覽：`/calendar/`，RSS：`/feed.xml`
 
 ## 第一次設定
 1. Settings → Pages → Source 選 **Deploy from a branch**，Branch 選 `main`、資料夾選 `/docs`。

@@ -105,9 +105,9 @@ def main():
         render.main()
         page = (render.DOCS / "index.html").read_text(encoding="utf-8")
         assert "11/27 好康懶人包" in page and "BF2026TW" in page and "活動新聞" in page
-        assert "2026-11-27.html" in (render.DOCS / "archive.html").read_text(encoding="utf-8")
+        assert "2026-11-27/" in (render.DOCS / "calendar" / "index.html").read_text(encoding="utf-8")
         (pathlib.Path(__file__).parent / "preview.html").write_text(
-            page.replace('href="style.css"', 'href="../docs/style.css"'), encoding="utf-8")
+            page, encoding="utf-8")
     print("全部測試通過")
 
 
