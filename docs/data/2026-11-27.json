@@ -56,9 +56,7 @@
     "icon": "🛍️",
     "price": "$65",
     "valid": "效期未標示",
-    "notes": [
-     "來源：NOWnews今日新聞"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNRDcxYVowVWJBbkp6ZUUwbkZHNU9zSXJCMF9oY295UUtBWVlHMnlzUC1tVERWRFlSQlF2dUt4VFp2NjR3Y09BWUJQREvSAVJBVV95cUxOSnlvdkp5WnJ2c3ozRFdaTFNpNEZHVjd6YUNPSWNUVnhUV2IxNS16ZVMwLWxMdEZyLWF1RjJRdDFEcmoybjh4bno1cXJTY3pFc3ln?oc=5",
     "ptt": null,
@@ -74,9 +72,7 @@
     "icon": "🥩",
     "price": "$39",
     "valid": "效期未標示",
-    "notes": [
-     "來源：ETtoday新聞雲"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SbkZPYk9xM3BKS2VLM3N1RHp2bDJNOGtMT19DTjhyLW5NSFpMQjBSV3E3V1RFMzQ2OUpjQWNhRjZ0eG1OQzhicWRtbEx0Z01PNzN1Q3NMbGR6RFczSlHSAUtBVV95cUxNOHE4SkZja2R4M2tWd1NCZmRwcmhjbUxWb2FxNWxQbkdORmdod3V2S25Wc3JNQlQ4a1I0YkFSeXFJTGI1MWdhR3RzQk0?oc=5",
     "ptt": null,
@@ -94,9 +90,7 @@
     "icon": "📱",
     "price": "$1212",
     "valid": "效期未標示",
-    "notes": [
-     "來源：PChome Online 新聞"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNnZ3Qmh4Wnk5TURmaWg2WjZFbkhObVNnZ2RLSjhwY3VPdzc5OWtPcmVMYUJGeHJKdnNKYWM5V3ZZMk9zaTBtNTlheFlOdS1tNjI4TTRZZkM4MWJKUlEyekRDRGltTks2Qlk4WV91M201dUdFR293SVZrSVQzaDZTS2p0VDN6dnJkUkljXy1n?oc=5",
     "ptt": null,
@@ -112,33 +106,13 @@
     "icon": "💳",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：卡優新聞網"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvNFFJNlBUQm1aUGRtN3VIdGlNNEoweUpuUGVBcmNlSGU1LUdLT2xvNndyZ3VXN2s2MF9rZnNSd1hkM0ZzN1BwMF9XeWxLOU1EV1hiUEFYeUZpSkFaOWc?oc=5",
     "ptt": null,
     "push": 0,
     "board": "",
     "posted": "11/27 16:21"
-   },
-   {
-    "title": "蝦皮購物「12.12 狂歡生日慶」暖身開跑！「生日賓果」天天領號碼連線拿 999 元優惠券",
-    "tag": "新聞",
-    "category": "coupons",
-    "store": "蝦皮",
-    "icon": "🧧",
-    "price": "$999",
-    "valid": "效期未標示",
-    "notes": [
-     "來源：T客邦"
-    ],
-    "codes": [],
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSnJMSVF0NUdYNllVenpxUXZNWkRVWk1zUXR3VWNkTEN5a2tFekU5S3BaaVB2NGliUmlYUW5fNllzS0xHQ3B3RHpZNklQaEo1MFdjTFZndXZXYXEydjZYTThMVnVwMXAyT0lwX21EbnpiUjZ2dkxtRnEwUi1qVk1lNUlvWQ?oc=5",
-    "ptt": null,
-    "push": 0,
-    "board": "",
-    "posted": "11/27 15:45"
    },
    {
     "title": "LINE Pay全支付輸了！台灣人最愛電子支付是它「738萬人都在用」：通路多好操作、 回饋很省錢",
@@ -148,15 +122,29 @@
     "icon": "💳",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：Storm.mg"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YVV9mQTFUbTZINEJRSzNnay14TVZTY0lUOUwtenIzTkFjMTM2UW9jd1RzcjZVcVIzcExGaTM2bllZdml2V2o0T2F2U2NJa0U5?oc=5",
     "ptt": null,
     "push": 0,
     "board": "",
     "posted": "11/27 12:58"
+   },
+   {
+    "title": "一卡通力助高雄商圈 iPASS MONEY APP5天發出４萬張數位券",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "信用卡",
+    "icon": "🧧",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByaDlLRkJYUXhBeEJhUEFMaXZKRUN1ZWhueTJjU2RBS1dvRmg4bFFza3hZRnBXQXJTVGNRWWxnN3NDNDctaXFUTWJoMjc1NnlSM2xNOGZVUUY?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:19"
    },
    {
     "title": "好市多黑五700項優惠開搶！85吋電視、日本A4和牛輪番特價，黑鑽會員早1小時入場、新會員再領500元",
@@ -166,9 +154,7 @@
     "icon": "🥩",
     "price": "$500",
     "valid": "效期未標示",
-    "notes": [
-     "來源：WalkerLand 窩客島"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OZGdPQnB4VmtIeldtVkRpY3g5T0Y5dWVrdGpfZTNvSWpIdmhZbHhvZFROQnNXMTB3czZBWUFkekZUWk44a2NRbC1FR3c0WUFUSDZnLUFGbks4WnF5WGc?oc=5",
     "ptt": null,
@@ -184,9 +170,7 @@
     "icon": "🧧",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：PChome Online 新聞"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbW1QUFhBa2JGVm1PTHZLcmE2VFZjUlFyNlExd21mTDNfUUlaQjJxOWZ4Mk05YWxiVW5ra01odnZuY2I2cVdkMGVWY2JpampxbVBkbU8yQWVvN0lpTXVJV2x1RWJEV1E2czF6eWVzM09RblBXbjRhc3llaThWdjJ4djlCdUY?oc=5",
     "ptt": null,
@@ -202,9 +186,7 @@
     "icon": "💳",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：卡優新聞網"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HUklRb2JMVC1JdDFUZW5JRjl5Z1BDOEJJNDg3LVdYSUVlREZKUnNxalg0N0JyWjItd2N3OU9rbFVwcDBKeDdoUkcybVpheWZTWVQxSjFHeFozRUN4dmc?oc=5",
     "ptt": null,
@@ -220,9 +202,7 @@
     "icon": "🧧",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：人民网－安徽频道"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pcEVOaFJXZVdlZ2p1NGRua3oyQ01ZR29mV3NYd1Rkd0NuTHdkaHJ2LURwc2ZpMnAxZHp1eUYtekdpbjNESUJVRzAtaEF3SkI0UWFhVFB6M09nXzBWWWtqQlNUdkg3OE1WSlRkR3RpaW0?oc=5",
     "ptt": null,
@@ -238,9 +218,7 @@
     "icon": "🧧",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：中天新聞網"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90X0lRVVI5dXk5TDRsUG1Yb3Byd1FsMW5KUkdTTE5mZi1QdURybHpUMjJVWGg3VVpwZGY0Y1hxaEo5ZnF2QS1zYVRLRm50MmcyUHU4?oc=5",
     "ptt": null,
@@ -256,9 +234,7 @@
     "icon": "🧧",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：世界新聞網"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00VFJxSWJqZ2QzQS03Tl93WmN4ZnUtam5xdHpuQ0ZWT2d3YXc3MjZiY2V2SUU3c3VGcDRHNjh3anFNenhBT21LcF9iek5vUHJSZEkzdFQzZW1KS2g5RjJadS1n0gFnQVVfeXFMTm42WnJWVXFiWXo2TVU4ODl6UzF2Y3BQOWQ1RHVyUTVsSkhYeUttWmhkQWc4Q1JEMkV1aVB4akVMM3Y2emtXdXdNRVl1U2M2c2VNRDhOYXpmbjY1WEZZNDVwOHpNQjYxdw?oc=5",
     "ptt": null,
@@ -274,9 +250,7 @@
     "icon": "🧧",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：東森新聞"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fTndac3pUQnV0eVRzUW5kbnR0M3ZkdkMwbnJMSHFfTFV1NUhna1FQUEVNbklxWU03WG5Ga0xNTmt1cnVmeFdUSjJvYmZteWFFZ1VFNQ?oc=5",
     "ptt": null,
@@ -292,9 +266,7 @@
     "icon": "✈️",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：卡優新聞網"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wYnlZYS16NXZld2VCbmZFNm9LaVFMSFRxRDdaZjhHQkFMNE9rS2VTSlhrWGgtaVM2MzA5aG0yY3lQQ3dxaXB2QkkzMWxtUU1VT0x5ZS10TENKSGVn?oc=5",
     "ptt": null,
@@ -310,9 +282,7 @@
     "icon": "✈️",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：卡優新聞網"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00emtMSS12Z1JKRWZldExfNDE4eWpEQlFsZEMzOHFNU1Rkak1yVERvaEtfS19vVW5nUW5WUWNTektnLUJITW1NdGZNQVpvcENxNko1V0NVdTMwbVZ0MFE?oc=5",
     "ptt": null,
@@ -328,9 +298,7 @@
     "icon": "✈️",
     "price": "$1050",
     "valid": "效期未標示",
-    "notes": [
-     "來源：卡優新聞網"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2aWtlWXpVSkIwRzRjMFpVSngwUEJUVEdsY2RyZDdkclpsZklnMEVnX2NVY1FvRERMV2dWN2NzOUhFWWthVk9HTndIcE1IS1lqWG1ZZWV6eFhKV3luUlE?oc=5",
     "ptt": null,
@@ -346,9 +314,7 @@
     "icon": "🧧",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：ETtoday新聞雲"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Hbi1iVndFcjdFY0EtWnlKSl9KZXNVazBHSDRrcDFyMWtWRFlhWlpsbEZLdThUX0ptNWFZc09EazkzNm5FZWRQM0E5eVYzbXBORkhDN1h2RWM4TktDQnfSAUtBVV95cUxOekNiMVVsRVluUkg1ajdJaTVOckZTckxVYmk5bHBnV25wQWhmMDFQTVRxUTh2WXNBQmxPWDNlVi1iU2xrZjUyWXBhOEE?oc=5",
     "ptt": null,
@@ -364,9 +330,7 @@
     "icon": "🧧",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：NOWnews今日新聞"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Ydi02M1JCd0NUX2E2WXZHOVNydk1TX0dSTE9fQTJuLTFMaHp3UXNJNlBMM0owSzRzX0V0bXZQUl9aYVNJYThzSFdRannSAVJBVV95cUxPNUpBQUxqUGk5THRHNl85TlVpaTdqU0c0OUJxYUVyYWc0aWMxMVlBSWdRVUpTVTdlMUNnaUYydkRxSHU5SXpDcmNLZ01KRENmWjhR?oc=5",
     "ptt": null,
@@ -382,9 +346,7 @@
     "icon": "🧧",
     "price": "$3400",
     "valid": "效期未標示",
-    "notes": [
-     "來源：NOWnews今日新聞"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01N2RINGlpRDFUQ2kwSEZpbGZ2YWljTTlUN3V1WUNDYUF0dTMyQTVjTzFoVU1CZnZUYnlWZHVqMTVtTHNrWmhoMTN1UmPSAVJBVV95cUxOSFVydjRTTVdjOU50WUZsTk12dlVrcUtFN2V3MFVhbUhERVI4X25XT2xDNDYtYzlQZUxhNXgzTVZoNEsyLVNrUGg2S3E4dHhxcDRB?oc=5",
     "ptt": null,
@@ -400,9 +362,7 @@
     "icon": "☕",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：Yahoo新聞"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNc1FyX1NjYzFSQlBIM19oeklaU0pTS0VUNWtDcE9FbXlwSGlrSDBOQ1E4cTZnT1NZTVdwVHNtVEoxSlJvMkI0c1VyQ2FhenBMNXZ2MmxOWnRNM1VEaHZ4NE5VOTBSd1NJLUI4Zzl4V09rcV9QbzNhLTVNNk1qZ2VVUmp1c3BNRC1hSmUwZjlJalNhMElfWTk2eEV6VFJubzVZUE5zbFI0ZWVZNUV3VHZmYkRyOW44QzRVX2FySDlrdTY5S2FfcU8zczA5MlRyVWhmV2J2eE91SGtpdTFrZkdfY3ZvNmhqLXVoVFZCSGhZeER0THIyb0xXUGV5NE03NTJqM1VnTUhqeXpyVXRQNXFHU0c5UzJwUnUyZVVhMWRUNm9qNjFFTzFROTVkR1ZWa0ltc3oySWpsTkR1SnpJVjEyRzBock1FZHBxYXRnNi1ja2NFMS1lcjM0RVpZejNEYXY2LXpaSWZtU2hNd2EzVFRpbQ?oc=5",
     "ptt": null,
@@ -418,9 +378,7 @@
     "icon": "☕",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：食尚玩家"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EX0tqY2djLV96NkxwejhmYkplMWYwbnMzb003UDJoalpxRGw5TEl0M0s0UWprckxBMmhmb29FUkVxNkN1NHY4N202NFdFSFZzSUJCdg?oc=5",
     "ptt": null,
@@ -436,9 +394,7 @@
     "icon": "✈️",
     "price": "$2500",
     "valid": "效期未標示",
-    "notes": [
-     "來源：PChome Online 新聞"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3hSTlFJWXFrTjUyM1hOYXVKRUlCZzNZd3JTazRxQlRtTEFSUWlyY3dpRmFYN0ljN2lrbzQ1RzJESnh1MkhMYnY1UlFXdFUwYTN0cllFRTRWX0l6cWJsdWNJb3hlWmI3cGM4cjc0NW11NTltWEZQYkQ3M1J5MG82M1liUl9ZNld2?oc=5",
     "ptt": null,
@@ -454,9 +410,7 @@
     "icon": "📱",
     "price": "$500",
     "valid": "效期未標示",
-    "notes": [
-     "來源：ETtoday新聞雲"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tdEFtSjFZeExfN1FKXzRtN2FZcmZoOXFUdjB3S2I2QnUzeFk5WUJTb0FKa3VINFF3eE00SHlIRi1IVWtMdFVVX3BkVdIBS0FVX3lxTE9tdEFtSjFZeExfN1FKXzRtN2FZcmZoOXFUdjB3S2I2QnUzeFk5WUJTb0FKa3VINFF3eE00SHlIRi1IVWtMdFVVX3BkVQ?oc=5",
     "ptt": null,
@@ -558,9 +512,7 @@
     "icon": "🥩",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：LIFE 生活網"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNZWJlNERiY1hjckx5S0ctQmtJRmpieUdOcWdKWUZwUWFrVmRfeXdxMXpydGVLMXhnNW5fdk52VW9qVEpfdVphZ0tPdXZCX0Qzem54elI4QnQ2dzkxYmRYNzJveVVEcHlzNmhabEhhRnlEOE1fUjltSmdIaUNUem5SUy1jRnJSc1l6QTlLWXZ1MjJEWW1ubVM4T0NucUFaakpsMS1GLW9pU2JkclFTYWY1RXhUU1FQa29GQnYzY3VKaDd5bVJfOUVBVmZJUUlROXZpNjR3TzE1amNMbi1IOFdsX2dDaDhtcXpKa1doZjU2T1RQQTBudkp3MVlWaFI1dTE3b29MQnItellFVWE0N2NCejIwQ1NRZnFReDJYMHA4WkU5ZGxrOTB2bGFxZUE4QmM?oc=5",
     "ptt": null,
@@ -576,9 +528,7 @@
     "icon": "🛍️",
     "price": "$3400",
     "valid": "效期未標示",
-    "notes": [
-     "來源：中時新聞網"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DY2NCRmtWdzBQWFJWa0pIQm0wMW1HWjdqemRwX19qR3dyQUppNWJNWFo2aTlabHJDU3ZRdEZqc01UU3BaYkhZNFVraVZPam16OGVTVnY5aTQ0c3pQbGlpS3FnZFZIQlhCVXgxaEV3?oc=5",
     "ptt": null,
@@ -594,9 +544,7 @@
     "icon": "🛍️",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：知新聞"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DWEhCVlE5OFQwS3N2NEdjZ0xuMHAtTW8teWVycGpIS3NVUGRwV2RMTTFoMGdySVdYaVNMYm1GTHlYZTVfeUhYcWZBbllOS0k0UzJIbF9jMDJxS1djWHN0aEZUYmRMWEtNLUZEaEFCcw?oc=5",
     "ptt": null,
@@ -612,9 +560,7 @@
     "icon": "🛍️",
     "price": "$3400",
     "valid": "效期未標示",
-    "notes": [
-     "來源：Facebook"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxNbUZoOWpNSTdlejVhWWZnRkN3UmhDMzNjdmRQTDllVHBkRVN0Y0dtVjZXMHVfc2s4MHFmdFRkRWpzMXdzc2hhNnVhT0FUTFVrTVVlejJ5b1RIYWctNG9TeWl0Z29RTi1Tc09vM2tpWHlZY3duRVlaX09MM1V3cDZyVFZlQWhIV3BETEhOQzkyRTV5Z1JibEcxZHVldHdOVDRtZE9IU3l4S1lzQThGWDNlR1BRcXpkbFZvT1hZb3RUb3VqaThEWEZLZ2QtMlc1TVh5bXBJV2kwb0FiYVpmUnpNakxab3RaaVVicHF6aUI3Ny1USC1kUVhkaGtGbnJVWUZ0YXg4NEdZY3hpc1JXYllhOUtGSmRUQUNxbEM1N0F0STkwQnhsSlNXNmVXNmVUMWRabDlVV05xQWE5Rm9OX2w2OWFONWhMVEtZZEJpdzM1eGZlWF85LU9GYWRtSm5YbmtmemRYSl9saWJIN3RVOUdaLWdldFNqel81aHI1Z2Y5QnNWY2ZtZERoNGswRk9yQ25xZm1VRWktY1RYSzJGN1ZmWU1LQ2I2Y0ZsZHlBUmw5VDY3Q2tOakdlVV9tZUxXdjlpNXlyX2FsYndHdEFJaXJuUHRSbENfWngxcDFqbkluUWpOYUY0NDZqbw?oc=5",
     "ptt": null,
@@ -630,9 +576,7 @@
     "icon": "🛍️",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：香港文匯報"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlRWZIT2g2ZTdKcDNLeERWUVpWSy1zRXhGNzVhWDZ5VnJYaElEQy1Bc28taE5DdDZ5b00tUGNaRkJ2TThqOXpWZEM3NFJUQkEzNC10cEcxMFVjU0R6T2t0YlFWNWpKS1NmVTd4OXlqczFJZXFqbWJz?oc=5",
     "ptt": null,
@@ -648,9 +592,7 @@
     "icon": "🛍️",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：香港經濟日報HKET"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOdmFjeU4yZkpfTmZBenZPUlpicndqUWFxRkhMbDF4VWpFallPdmJfV0tkZWJvNXFBa0U5a0VtY2xKdFE5X0txYTZNclkzUGI1bXRzUUkta1QtVGxCQU8xZ1NIVlljRjBCeTY0SkdGTTZ3dEJFUjd0LW9WRExCWDJqVFJtMzdJbktYbmxoNlRqM2YzSHBITkt4dVRsb2pDdENkZlVCY2FsWlpTbXoxTE1rOGtOUEhyZURrbGdKU2FXX1MtcGVVSWY1eUQ4cENwUDFObnFURzFwYWpYRWJfWmZWUWJIUW0wQ2hiZTI4TjE1ajFuYVVxTS1KQTl2MXV4Ny04dFJjNDQtT0VYOER3X3hEbk5rcVdjZGI5b1FfRTN6ekFMME14QlRsbmpzdmhsc1lqUDJEUUFfUFZzY2FjZlZ3U3BsLVVUT1RoRXF1a1R5eXk5d2JMNHJqTmtVSkhxZmdYVkthbXdSajVqMklKSjZiMmx0TFNaek5RLVlZOUR6amRRamtXMWdveDVydw?oc=5",
     "ptt": null,
@@ -666,9 +608,7 @@
     "icon": "☕",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：食尚玩家"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KUjlWbV9PMC1YTENKdFdpaFNNZnRkSFF0QzJ4b0VPNHdwa0h2VncxWVc3UldHZjNQSUFrV2pzYzJrSVh3T0ltdUMzNnN3RU54LWR5Qg?oc=5",
     "ptt": null,
@@ -684,9 +624,7 @@
     "icon": "🛍️",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：Oh!爸媽"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLWtYSXNqT0ZVMEtXYjFZZG9sVzQ0eDgyOXhGMTN0YUotSnRIcnNpM1AzZ281WHl1Qlcxak5PLU1iUk9tb1hPNjNGa1QyZG9rRTF4b05rVTI3czdDZFpiRTluZ2FyYl9penlUMWUyRlFLbU5kQmE3LWVkc3RLVGlRal9fdjBLWUNGNnZfYkE2X1RZUjhaZ3ByUUMwMGctdTlKeVBHRHVCY0NfdTVBc1ROR2Y5cWNaTkJ0X1hTTTdUMnMxcHNEU1ktWTZSMDF0TVJIcnF4ck12S3dhV1JuWUJhQ1hVTWVNeE9D?oc=5",
     "ptt": null,
@@ -702,9 +640,7 @@
     "icon": "🛍️",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：卡優新聞網"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jV1FsaU5jUHhVUFZteERHM1VvWFhBd2txMVNCSVNvX1V6Z2kwRkduRmJpZW9GWXlTRVV5bWRjeWRXd1NrZ3VJSkM4T3Q0ZlNHd3dqb3U1SXZVRkFK?oc=5",
     "ptt": null,
@@ -720,9 +656,7 @@
     "icon": "🍔",
     "price": "$169",
     "valid": "效期未標示",
-    "notes": [
-     "來源：PChome Online 新聞"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNHNPZ0hrTkZNNmo2bHZ0SzhENHU5eEJFVUFmWUxSRjBVOXlBY2tsYWZTUjdJUTctdm5xOFJZbncwSTZsOEoxT1owaUxnZmRaN2w5WF9SM0hQQTZuX3RQd21EUUItTlpIZ1VzeFllblA4dGNyYl9NVHFiMGZZcHZpMWJiVjNPRFlt?oc=5",
     "ptt": null,
@@ -738,11 +672,9 @@
     "icon": "🍔",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：CNMA新聞聯合網"
-    ],
+    "notes": [],
     "codes": [],
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02ZzZoUDRCdU5aMHJCMU9jeThKZXhrcUZOU3VWLWtvTkZpYnpHT0FfZ0pSRGZDMkxkVVZTNzN6NjQzUU53Vzl4MDVJa0NGUThZSUVOOXFiMG55MTRkcUZINi1TajhOdHczelFQZDln?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hZk55TlFjR1pHVEhYV1dpaTRaQVZqeWltckw5S1IwbHhtaG5aU2VXWHJIcTUyVEJuMm03UWswcDRqc3VUREJzdUdPaGpRYzdab1kyZ3BQVjgzYzJFM3ByOUFCa3lBSUR0WlNiblZB?oc=5",
     "ptt": null,
     "push": 0,
     "board": "",
@@ -756,9 +688,7 @@
     "icon": "🍔",
     "price": "$299",
     "valid": "效期未標示",
-    "notes": [
-     "來源：食尚玩家"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KdlJYYXc1YmkzWF9IYVNFWEc1ZTJxY3JxSDJGS1B3UDE3aWs0akMxbE9GX2V6N3FYSlJwR2ttN09ydURtYWlEOFpNYXROczFrbUxoVQ?oc=5",
     "ptt": null,
@@ -774,9 +704,7 @@
     "icon": "🍔",
     "price": "$15",
     "valid": "效期未標示",
-    "notes": [
-     "來源：www.twjinmedia.com"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOUVpXTkE0Q2dTdUdMLUFpVEV5a3BYT3Z5blBla3QxR01IRXZ4V1JPZ3pNU3NGVWl1bVhzUkFBenAzc1FRWXN4WlVTUWJDaEtDa0FmQVkxd0ZMNnluZWtjTXVkZnZPTldyU0hOaGZKQldQX2k0YTFiV3RwMWpZT3JLOC1RSkZkUElKMEhzdXN2S0liLThtaDg1bDVLM3l0UDVQbXJkSkVyejROdzROdTNYV2tkMTJtZHBlNm8xbTkxeEhHcWpYWUg1bWJXcFg4cFl4REtUUDB4RjZaSXpIbmVQb3hfRmJSNGdrdG0zT3pSOWNSTWNEM0dRVGd6Z3ctNWsyZm1YdlhKSVAwUUI3MHhoM0NFZWRCaTdVb1BJQUVDYVpCMUVGUWZQdUVJekc5emllTkhzX0ZvSnY5ZjV4Z05jdEdlcXcxYU9zQk1wTEVIVXBMejVRLXc?oc=5",
     "ptt": null,
@@ -792,9 +720,7 @@
     "icon": "🍔",
     "price": "$50",
     "valid": "效期未標示",
-    "notes": [
-     "來源：U Food"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQdVdHMUktRmlrZFJGd3h0OGpuT25FUGxkb3ZwWUEzZHNHMnZ0NHlCNmNUWnFnU0NHaDVReFZZbnExWVFHUG9GaXJUMGwzX1VxdHhvVFlFeGhFR0lBOXNuQ0lMRnZsWk42WkgwbHlqSVQ0S1hrT3dYNEl4SmF4U1dpUVF4ZmhrUFhONU1meDFfaU1LZ3lfN1VuRzhpR21yeFlfMF9sWEs1RjBraTJDS0xBOFF3RzU4RlFsQ2VVa2l6aWVHZHE3M0w4N2F4SjFvNTY4eWYzRzItZ1VOQ0l1bkZicWtLY0UwLWFvdjBIUm5QUy1JdDB0eWJEc0FjaWszMEFrc2l4b0pzZzU0aWttLU9vVkhxSDhLWHFiRVZseEg4b3Q5NUVjcVM4NnhwallFaUJrX1E4Sk9DWnN0ZVJoMWVDbmZuOGtYNTdiS01CZU1GOVpaVTE5aTRvWXRR?oc=5",
     "ptt": null,
@@ -810,9 +736,7 @@
     "icon": "☕",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：Cosmopolitan"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbHVHcU01N3c5TU83NmNYcXpWb21jSmVWY0gwMi1SR1A3dnoyM3pSN1pqa2I5a0dPMjZJd182Y29FQm5UVzRyOHNaUXZ6RDEwSllPeGFmay0xX3I2SGZMQ3E0TWx5YkpDZG1MdFJnelhyMVRFRnktSDNsQ19PVVdoS2lnd0g4TjJaa0s4S3hNSGJVazA5?oc=5",
     "ptt": null,
@@ -828,9 +752,7 @@
     "icon": "☕",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：oneone宇宙"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pX3JobHZrbzhpU2FpRjVvSHBUMEg1YWVaX1UtdmtUS1FFOUdkbFdHdVpRYm5DaGxmdl91OEQ1T1BLX0h0MzQyUXFGZzhBUi1aQ2Jz?oc=5",
     "ptt": null,
@@ -846,9 +768,7 @@
     "icon": "🥩",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：BEAUTY美人圈"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sbzhfY0tTTEstMU1fLVBIeEVLcmZDQnRWZF93aFJBemtTcGZrTWxxQUdjN0xXcDF1YzZ2NFVLcWMxOGU0Q05sYmlzd2VNc2VFV3fSAVJBVV95cUxNbG84X2NLU0xLLTFNXy1QSHhFS3JmQ0J0VmRfd2hSQXprU3Bma01scUFHYzdMV3AxdWM2djRVS3FjMThlNENObGJpc3dlTXNlRVd3?oc=5",
     "ptt": null,
@@ -864,9 +784,7 @@
     "icon": "🥩",
     "price": "$199",
     "valid": "效期未標示",
-    "notes": [
-     "來源：U Food"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQNm1JSEk3RmlGMHJvcUdEcXFVVUNHOTV3cTBwaDAyaXRjWEJDUkt1MzZLRW5Vb1Ffd1dYNXlHOExzMEs4SmhWRVl5WXh4MkpRbkI5QzhVSm1rVkU4Ylh2Qk8ydHpuMEJZbkViY0lQd045TTRyQW1icEFLYUo2RFhBM3lKUDd1azFTZ2w3U2x5ckMzQzVfNWlKVDdydnJFTzdYSDRCRG03VXB4SWpvbGhrekRaOXU1T0puUXdTamZsbFhrWXp5ZnlpODRjd2tMNEJ1RWJoVU5jRUFlVG0xZndORnByWXFGY0poYVhrQmVfTHdGZXM0eEJCYmh6bXVmd0dRaWJQb3U5aFAyMld3bGVLTzJmQTEtT1BJbFBENWhHWVdoSUJRZDJNYUZBVU9XdUZ6ckIyU21sbmF5cVVOODhITHQ1MVJQNTFKeHpkcDdVTDZHLXFrcWJ1WVFqUG56WHFBSnRfbmRDdkFBaHExdVNXRlA1NzhjSzlFZFRBLTRTNUptYV9RNlFOV0NVbGp6WkpFWUVidWpHMnZzRnlZZXR5OWNyWUFNeGZSODFaR1hHSWpVbk5tWWtpYzdDNnVxVTF4U0FUNmIyWWtfYzBTTjRldmxDRVV3NEl6bGhNMFFVaGE1bTNzYUxESmhScTFoLXlwRURxcDBydw?oc=5",
     "ptt": null,
@@ -882,9 +800,7 @@
     "icon": "🛍️",
     "price": "$39",
     "valid": "效期未標示",
-    "notes": [
-     "來源：KONGGOK"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lQ0FSU1hqeVcyVXg3Y1hkZWtFdmV6M01mNWNtbXFuMGJUOXhDbUlVN21sa1h1Mm9jdHdwNzktbXlrUF9JYUVmZ01oWUhaXzZMTXpJR3hDd1Fld2pfcjUyUkk4ajZKdU1LTzV5NGJZUQ?oc=5",
     "ptt": null,
@@ -900,9 +816,7 @@
     "icon": "📱",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：鏡週刊Mirror Media"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYNDI5RDRZckY4NXBZX0RzUngwcXEyUjJtRHZmMmV4MG1NZ0FvWlgxMlJfdXBVdGoyN0lFcHVNWmotZ092UGhGTVV5bnBZOWZBbHk1NFdVUzluTmpD?oc=5",
     "ptt": null,
@@ -918,9 +832,7 @@
     "icon": "🛍️",
     "price": "$455",
     "valid": "效期未標示",
-    "notes": [
-     "來源：Yahoo"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQVDBFNlhfV0dPUTNuMUdCTDEyY3UyTGRQdWIzb1JrWmFWNXE5UEl6RDZFVk96MmptNU4wWjhBUXlpaWVXOC02bWo4ZUtXS2JZRXAxUkM3MDZqcGJBODV3N3M3dnlfRXBVQzZRLUVJWFNtQ3l1b1F3S3pKWTVTc095WW1NWm5IWXZEb1BHa2p3NmdNMTM5OVJvb0VaR1NyY19ZMmQtTU1XaHdja3FsYVVDV1BpMTI0U0xIa0R2eklmcjNlUGtzYlZLS1gteFdZWnRwbnFxOXp4TWRZVTFmbVFVWHlKQzRsb0JuTnNGT1BLWUlxZktpc1N6M0hnb2NEY2RlSTVNV2xXSEpzaFNVb29vTkJlX1VicjZxYktlWUxjd3lhX0hQV2pvb0ptTWdTaGZHc29rem9Wd3FVbWhiVTRXZi1KRnhvR0lqbmYwV05RVjRBcGZvRDkzWlBuVElSMXZmLTlWbHh6a3c2UTNZTGxyNnZRNXRPd2IyTWtpTXQtMkk4dDVwVHBXNHlMcURYODNncHdnOHB6MUxaSG92ZFR4QjYyWjJlRlJLeHB1U29jR3pUcjZ3a2lRS25VNFJ2bGRTSWd1QldSX0tnSzdzSzZieUtUWkx0NnNDNVVZSA?oc=5",
     "ptt": null,
@@ -936,9 +848,7 @@
     "icon": "🛍️",
     "price": "$88",
     "valid": "效期未標示",
-    "notes": [
-     "來源：Yahoo"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxOQWd1d2xFQ2dQOHQzbkxjMURua3JySWM5ZllRTlJ3cGR3OGk3dXpkVVdWMVdWQzA0NjNYVUFudnVUdkx6MXNfTHlsUWNPSHlCQXFDaGNkSGJ4N0RYOTl6ay00ZDA0MTJGcEoyMDUweEM4MnotM1JsTGFZclp1VEJhOEZZbjhDdi1FSWRhUGpUVW1ReFVoMUJjczhrZlpLcjVrWVdRUHRPd0FWbEpuUllhcmRQYTByaEcyRGVZSjZFM0pTZWZDaHVtN0plckZ0SFVNb0lKX1ZVTGR6dlBWWnhMaHpZamFpaUJqUlpQeHdvSFNObHR0ck1GSkM2MFktakxHdTNITEVDTG1rUzV1NWkzbjdHWERZUUJ4bGNqZXhMamV4azJ5UHRCNHcwbzJib3QyWnZfdjdFUmFpejVOajJtTDBjVlBsdmJ2VDgzTkxuZWpoSlhoQ3E5N3NzSGxrVHhrSmh3eGtnNWV6UkFaWlVXUjV1WVdhOFpyUF9oVHJnZXFVdTk1Y3JPRkNvWG9iN1FYS0FTbXlZQ0tqeUdxckg1MHAyeTExRHh2WFJmal9sZDJaR0VmR0tFSkd4MFA1Zw?oc=5",
     "ptt": null,
@@ -954,9 +864,7 @@
     "icon": "🛍️",
     "price": "$3795",
     "valid": "效期未標示",
-    "notes": [
-     "來源：LIFE 生活網"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNekU2Nk5ka1VDc1VyNm1GTDNRV3ZMUDdnYk52RHVsZVhKYk1mTUZMX3ZYLWVjWUxBTkFDWFdPWTVvV3h6eXlGWXdOSHh6d1lSOEExRWowbVN6LU9qQ0t5T1BGTnVCaGZ1UEFjNkFQOEx1VzVyS1hId3RZWUFJZFJSVUt2Mk9kODJMWlFPeXE2UHhfSHhiWm1CN2gtUERKdnd5cEhBdHZUR3RQN2dhZTFadGRaaE50YjFsOGZkTWNfV2VEeURNN08xcnlHQm5ZNlZXOEpsUTRLMXJOZWFvVDBzMWpJRUhidzFfM1lKbFExcUFTS29qNkpYenpJR2FBN3FUaUVHYXhtYXkxXzRvQmpycGZjcm1udkFhQ0p5cTBSc2Z2aTFLb1FIV0NjdGswU2NSTVJ2SkNnenZkRWcxWFN0S3VKRVJ2Q2U2eG5XdWtndC1nT2pwenhXS1I4WjFWLVFuR0xJam9UWGUxNkVkcU5ZTl9jZVFFdG40SkV4c3ZSMmd0dHVp?oc=5",
     "ptt": null,
@@ -972,9 +880,7 @@
     "icon": "🥩",
     "price": "$699",
     "valid": "效期未標示",
-    "notes": [
-     "來源：食尚玩家"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hTWcyZnJqSWdWdkUwb2FWTEhGUFVpQldKSG02YkhmbE9vOTJCQ2tvd1Y5SE5Ud2F1a2V1YTlNcFJVdTJRWXh5aUJTa2FGNVh6U0R3Nw?oc=5",
     "ptt": null,
@@ -990,9 +896,7 @@
     "icon": "🥩",
     "price": "$394",
     "valid": "效期未標示",
-    "notes": [
-     "來源：etnet 經濟通"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxQcDZMZTJ3Ym9HTWMyUUsyVGxBdnFsMUxadU5Lbk5sUU9yYlFyQTJlVllNUjlITmdHclh1WGVnV3Jwcjc3ME1iQ044MTNXYVZVUzU2RFU5TFUyUWsxRnN1MDlWUVBsYkZQdzNPRF9SQ2F5RXlhWGZic2hOcWsxZkRaZWw4WTN6c1VxdU9wbUpBR25JTHJsY1pQdU5wNnZsTEI3T1BMNUZuaXU0ZTZMbENzNzZhbnBKZGJEanptaTZqMHVnczlQU0pvM3JBd1R0Sko0bTlvU0pSZFNqUWhxUG1GbVRKb3k0TmZheFVWN2Rlbkp3RF9pbm9FZHFSSV80R3B1R2tMNDd5QktOUmtSalgtXzhTMnAxOEJDSFlUZ3dzdXA0UGZEQkxsR0lRMDdVOGlwcWdzWVNmMTd6ci05WFlaaUFkdy1KeTJqTGJnazlUaU5GRnl0U0l6T2JPcVU1aFljX2NwdkVUaW0zREJ3bzhmc0swdEgxVjR2V3RqcmtGTmZhRkNGdW9OT2d0ZFJUSDl0Q3Q1V2t1NHdDN3FsUHNuMWhYNzkyMlBUR3ptLWQzbDlHR2RYcER0WV9Yd09RRElTRzdqeGtYb2lQYUFQb1BsUHEyS2pXNVJ5c3habTRGT1ZqaThPQThsM2tJVjljc2N5ZGZ4ZF80blRmdlJHUU0ydnBHcC11LVU4aDJwSjQ2RnFPblNTQXEwY3k0NWVraXpsdXd2QUdRVng4TnNxVTZPS05ibGtNVjVzY1VNdFZxd3Y4MV95SnBKSmtZY092NFlrTWhJdy1mS3YwakRwTmVXejRB?oc=5",
     "ptt": null,
@@ -1008,9 +912,7 @@
     "icon": "🛍️",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：ePrice.TW"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xUEo4TkxESlloTFRFdUlINkh3c3NrbG1PZGRwaE42TVE2eHZucEJjeUxxU1JtemREcXNuUUxOcFE2YUhIWHFVQWkyU256SWRjcVRBZG1UMGlHRFpsMFRrVDJ3?oc=5",
     "ptt": null,
@@ -1026,9 +928,7 @@
     "icon": "🥩",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：U Food"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxNbUtTV3lTTl9GSl83cVM5MDN1bVpUV042ci1ONW9SbkJLSFdIODg2VnVrMTBPU3ZiT2hWQXo0b2lsQTdnLTR4QzZxcDNjeUJjQjRYY0JGUkJnQjR6eFFINS11Z05taVJlWkRIUUlZUDU0NDZaa0VybnBKRkt1VXJWdWhZeVJXNHI5ZzcxSndid2l0TUttdzdnaVloUzY4Y0FGd2Z1ZHpGN1NqMlFYTDdsYXNQVFJZU09BOENOMndoZGxmVGtDcHZ5UVI1RFRsSUdPaE1mY1lrcHBvck82d1hOVmU4V0t6cGxFWjN2T3lDT3lTWGVQVWtHSXVPazlLSUdzdWZvTHYtcDM4U1FRR2xGeXdoY01LZDNRNm4wbzR4dlJRTGxBXzhZSnR2eXRZcHBGcXlrZUNRYzU2R18tc01HZnFqZ3loNW1vd252Y2tpTVJraWlTVVBfdHdVNnF5VzZiQ211VWU4WlZCQVYwSXozU1lHVFJwLUt3c0M4TVRVeDIzZnJqS3hpY1VzdENRbkxialQyb29mT3RReS00WUdRMEhXNldRbDQyT1NMS2xmbXM4M2lqQVRfTjZGQW9BTEg0SHRQZjA5alc0cWdDdnRzOFNkeloxME9zZlE?oc=5",
     "ptt": null,
@@ -1046,9 +946,7 @@
     "icon": "✈️",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：Storm.mg"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1URGtMSlFONFpJWmpMQ1ljSDF4S1RzZDhJemlzcEp5TTg4LUdsU1R6WklpWHVady1Mc3NFTW0wUkl4NF9LZHBva013R2hqUQ?oc=5",
     "ptt": null,
@@ -1064,9 +962,7 @@
     "icon": "🎟️",
     "price": null,
     "valid": "效期未標示",
-    "notes": [
-     "來源：台灣好新聞"
-    ],
+    "notes": [],
     "codes": [],
     "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPN2NWaVNpSWtDb2FTV2dQaHJrNDgwVURNR3NqMUNPbkxDaUpXYU50Z2wwcUZzX1FVU3NCYnEyZklMV2dyR3dCdzJhdzRjTjROdnB0X1R5NkJQczhudFVDdE93QmFMUlh2TWQteVBWOGM0aVBvQkEzc2gxSmIzcDZtUEprc0ZoTDVLQXFQOTRqSHE0YzZrNG5Ibl9CZU9xVTRUUmR3aUdLbUpma0RyRWVCMWRXUkZtQ1JnQUI1OW1CY0NvZ0s0ZDBNQ3FKcGFaMGRPRXdoWjl2eHZZSjlFZmNPdGE4ajRJRldfR2lPenpHVWVpMGZYd1gxSDcyRHU3NWNHa3ctY0Y0UGRHU1pVaEowSUJ1VHo3b2JWVnM5VHpkcDV6N0JRd29iOUszblBPVWNDdXJBMTZn?oc=5",
     "ptt": null,
@@ -1084,5 +980,5 @@
   "creditcard",
   "fastfood"
  ],
- "generated_at": "2026-11-28T12:22:31+08:00"
+ "generated_at": "2026-11-28T12:26:15+08:00"
 }
