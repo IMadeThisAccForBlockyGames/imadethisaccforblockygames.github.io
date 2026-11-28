@@ -3,9 +3,9 @@
  "start": "11/26 17:00",
  "end": "11/27 17:00",
  "scanned": 14,
- "count": 58,
+ "count": 57,
  "ptt_count": 6,
- "news_count": 52,
+ "news_count": 51,
  "sections": {
   "picks": [
    {
@@ -49,22 +49,6 @@
     "posted": "11/27 13:22"
    },
    {
-    "title": "大全聯投票日撒優惠！高麗菜65元、青江菜39元　羊肉爐特價209元",
-    "tag": "新聞",
-    "category": "sales",
-    "store": "全聯",
-    "icon": "🛍️",
-    "price": "$65",
-    "valid": "效期未標示",
-    "notes": [],
-    "codes": [],
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNRDcxYVowVWJBbkp6ZUUwbkZHNU9zSXJCMF9oY295UUtBWVlHMnlzUC1tVERWRFlSQlF2dUt4VFp2NjR3Y09BWUJQREvSAVJBVV95cUxOSnlvdkp5WnJ2c3ozRFdaTFNpNEZHVjd6YUNPSWNUVnhUV2IxNS16ZVMwLWxMdEZyLWF1RjJRdDFEcmoybjh4bno1cXJTY3pFc3ln?oc=5",
-    "ptt": null,
-    "push": 0,
-    "board": "",
-    "posted": "11/27 15:59"
-   },
-   {
     "title": "大全聯「青江菜、小白菜」特價39元　鍋底、火鍋料新品優惠",
     "tag": "新聞",
     "category": "sales",
@@ -79,6 +63,22 @@
     "push": 0,
     "board": "",
     "posted": "11/27 15:10"
+   },
+   {
+    "title": "好市多黑五首個周末最高省3萬！LG除濕機折3400元優惠清單一次看- 生活",
+    "tag": "新聞",
+    "category": "sales",
+    "store": "好市多",
+    "icon": "🛍️",
+    "price": "$3400",
+    "valid": "效期未標示",
+    "notes": [],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DY2NCRmtWdzBQWFJWa0pIQm0wMW1HWjdqemRwX19qR3dyQUppNWJNWFo2aTlabHJDU3ZRdEZqc01UU3BaYkhZNFVraVZPam16OGVTVnY5aTQ0c3pQbGlpS3FnZFZIQlhCVXgxaEV3?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:50"
    }
   ],
   "coupons": [
@@ -339,6 +339,22 @@
     "posted": "11/27 16:18"
    },
    {
+    "title": "大全聯投票日撒優惠！高麗菜65元、青江菜39元　羊肉爐特價209元",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "全聯",
+    "icon": "🧧",
+    "price": "$65",
+    "valid": "效期未標示",
+    "notes": [],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNRDcxYVowVWJBbkp6ZUUwbkZHNU9zSXJCMF9oY295UUtBWVlHMnlzUC1tVERWRFlSQlF2dUt4VFp2NjR3Y09BWUJQREvSAVJBVV95cUxOSnlvdkp5WnJ2c3ozRFdaTFNpNEZHVjd6YUNPSWNUVnhUV2IxNS16ZVMwLWxMdEZyLWF1RjJRdDFEcmoybjh4bno1cXJTY3pFc3ln?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:59"
+   },
+   {
     "title": "好市多黑五11/27優惠！LG空氣清淨機省3400元、洗地機現折1800元",
     "tag": "新聞",
     "category": "coupons",
@@ -353,22 +369,6 @@
     "push": 0,
     "board": "",
     "posted": "11/27 14:48"
-   },
-   {
-    "title": "4大超商「咖啡買1送1」陪你返鄉投票！ 飯糰、茶葉蛋備貨量翻倍",
-    "tag": "新聞",
-    "category": "coupons",
-    "store": "電影",
-    "icon": "☕",
-    "price": null,
-    "valid": "效期未標示",
-    "notes": [],
-    "codes": [],
-    "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNc1FyX1NjYzFSQlBIM19oeklaU0pTS0VUNWtDcE9FbXlwSGlrSDBOQ1E4cTZnT1NZTVdwVHNtVEoxSlJvMkI0c1VyQ2FhenBMNXZ2MmxOWnRNM1VEaHZ4NE5VOTBSd1NJLUI4Zzl4V09rcV9QbzNhLTVNNk1qZ2VVUmp1c3BNRC1hSmUwZjlJalNhMElfWTk2eEV6VFJubzVZUE5zbFI0ZWVZNUV3VHZmYkRyOW44QzRVX2FySDlrdTY5S2FfcU8zczA5MlRyVWhmV2J2eE91SGtpdTFrZkdfY3ZvNmhqLXVoVFZCSGhZeER0THIyb0xXUGV5NE03NTJqM1VnTUhqeXpyVXRQNXFHU0c5UzJwUnUyZVVhMWRUNm9qNjFFTzFROTVkR1ZWa0ltc3oySWpsTkR1SnpJVjEyRzBock1FZHBxYXRnNi1ja2NFMS1lcjM0RVpZejNEYXY2LXpaSWZtU2hNd2EzVFRpbQ?oc=5",
-    "ptt": null,
-    "push": 0,
-    "board": "",
-    "posted": "11/27 14:23"
    },
    {
     "title": "老賴茶棧、紅茶老爹、成真咖啡買一送一！食尚玩家12月優惠18家，再抽住宿券",
@@ -519,22 +519,6 @@
     "push": 0,
     "board": "",
     "posted": "11/27 16:07"
-   },
-   {
-    "title": "好市多黑五首個周末最高省3萬！LG除濕機折3400元優惠清單一次看- 生活",
-    "tag": "新聞",
-    "category": "sales",
-    "store": "好市多",
-    "icon": "🛍️",
-    "price": "$3400",
-    "valid": "效期未標示",
-    "notes": [],
-    "codes": [],
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DY2NCRmtWdzBQWFJWa0pIQm0wMW1HWjdqemRwX19qR3dyQUppNWJNWFo2aTlabHJDU3ZRdEZqc01UU3BaYkhZNFVraVZPam16OGVTVnY5aTQ0c3pQbGlpS3FnZFZIQlhCVXgxaEV3?oc=5",
-    "ptt": null,
-    "push": 0,
-    "board": "",
-    "posted": "11/27 16:50"
    },
    {
     "title": "好市多黑五第六波優惠出爐！金條現省3萬 除濕機、空氣清淨機都下殺",
@@ -889,20 +873,20 @@
     "posted": "11/27 16:00"
    },
    {
-    "title": "聖誕自助餐2026｜港島香格里拉cafe TOO快閃優惠低至買二送二！$394起歎魚子醬、大拖羅、鴨肝、龍蝦、和牛",
+    "title": "高雄冬季旅展開跑！麗星郵輪探索星號2027唯一高雄出發優惠登場",
     "tag": "新聞",
     "category": "sales",
     "store": "餐廳",
-    "icon": "🥩",
-    "price": "$394",
+    "icon": "🛍️",
+    "price": null,
     "valid": "效期未標示",
     "notes": [],
     "codes": [],
-    "link": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxQcDZMZTJ3Ym9HTWMyUUsyVGxBdnFsMUxadU5Lbk5sUU9yYlFyQTJlVllNUjlITmdHclh1WGVnV3Jwcjc3ME1iQ044MTNXYVZVUzU2RFU5TFUyUWsxRnN1MDlWUVBsYkZQdzNPRF9SQ2F5RXlhWGZic2hOcWsxZkRaZWw4WTN6c1VxdU9wbUpBR25JTHJsY1pQdU5wNnZsTEI3T1BMNUZuaXU0ZTZMbENzNzZhbnBKZGJEanptaTZqMHVnczlQU0pvM3JBd1R0Sko0bTlvU0pSZFNqUWhxUG1GbVRKb3k0TmZheFVWN2Rlbkp3RF9pbm9FZHFSSV80R3B1R2tMNDd5QktOUmtSalgtXzhTMnAxOEJDSFlUZ3dzdXA0UGZEQkxsR0lRMDdVOGlwcWdzWVNmMTd6ci05WFlaaUFkdy1KeTJqTGJnazlUaU5GRnl0U0l6T2JPcVU1aFljX2NwdkVUaW0zREJ3bzhmc0swdEgxVjR2V3RqcmtGTmZhRkNGdW9OT2d0ZFJUSDl0Q3Q1V2t1NHdDN3FsUHNuMWhYNzkyMlBUR3ptLWQzbDlHR2RYcER0WV9Yd09RRElTRzdqeGtYb2lQYUFQb1BsUHEyS2pXNVJ5c3habTRGT1ZqaThPQThsM2tJVjljc2N5ZGZ4ZF80blRmdlJHUU0ydnBHcC11LVU4aDJwSjQ2RnFPblNTQXEwY3k0NWVraXpsdXd2QUdRVng4TnNxVTZPS05ibGtNVjVzY1VNdFZxd3Y4MV95SnBKSmtZY092NFlrTWhJdy1mS3YwakRwTmVXejRB?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNTTNXZkNrWm03a28wSGxrRVEtYXdQY1NKT2syb1JTMEZmYmZPOFU0amlUYUVNWGdpUzRZN1gwYnJsWEZVTUIzQ3g2WG1DUXJzZFRmVThCZlhKTWtEM0hzSjFtT21BTzg4NllQTWs0RzhnUk16TWpyYlpncklnaUo0OWQzY1NQT2J0c09oalVFSnRvbnM5U3FfbGpaeUcweGtFUllsemFPRmY4RnNCa2lkWUpYWHVjY0I3dXVPLVFxcGFZMFlYTEx2aTI0RnhLUzF4NGtPbXcyYTY2SXNfSUN6VXlHUW1iMzFubzdBZlM5bjFDcTNQT1hkMkJZZnYzT1hobWM0dF9PYjhYY1p6Q2tyUFF1ck5Ea0pXTTN6QWwzc0pYWnNUSEdjdHliQkJ6SUZKeXgyX3NLNlpNVUZJdEdXaDMwRXlkSU10WWZQT3lpakRXbFNPVlRnVC1RM1p6YVlVMUJkdTFBUG9HLTBhWDdXbTZoWFRuTEVzbmc?oc=5",
     "ptt": null,
     "push": 0,
     "board": "",
-    "posted": "11/27 14:12"
+    "posted": "11/27 15:47"
    },
    {
     "title": "黑五遇上旗艦首賣！小米18 Pro容量免費升級 三星S26+現賺近萬元",
@@ -980,5 +964,5 @@
   "creditcard",
   "fastfood"
  ],
- "generated_at": "2026-11-28T12:26:15+08:00"
+ "generated_at": "2026-11-28T12:28:47+08:00"
 }
