@@ -36,3 +36,34 @@
   [cat, amt, lv2].forEach(function (el) { el.addEventListener('input', calc); el.addEventListener('change', calc); });
   calc();
 })();
+
+// 蝦皮推廣連結轉換器
+(function () {
+  var C = window.SHOPEE_CFG; if (!C) return;
+  var src = document.getElementById('src'), sub = document.getElementById('sub'),
+      go = document.getElementById('go'), out = document.getElementById('out');
+  function clean(u) {
+    u = u.trim(); if (!u) return null;
+    if (!/^https?:\/\//.test(u)) u = 'https://' + u;
+    var x; try { x = new URL(u); } catch (e) { return { err: '不是有效網址' }; }
+    if (!/(^|\.)shopee\.tw$/.test(x.hostname) || x.hostname === 's.shopee.tw') {
+      if (/shp\.ee|s\.shopee\.tw/.test(x.hostname)) return { err: '短網址請先打開，再貼完整網址' };
+      return { err: '不是蝦皮網址' };
+    }
+    return { url: x.origin + x.pathname };
+  }
+  function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  go.addEventListener('click', function () {
+    var lines = src.value.split(/\s+/).filter(Boolean).slice(0, 20);
+    var s = (sub.value || '').replace(/[^\w-]/g, '').slice(0, 50);
+    out.innerHTML = lines.map(function (l) {
+      var c = clean(l); if (!c) return '';
+      if (c.err) return '<div class="rrow"><div class="rc"><b>' + esc(l) + '</b><small class="rn">' + c.err + '</small></div></div>';
+      var link = 'https://s.shopee.tw/an_redir?origin_link=' + encodeURIComponent(c.url) +
+                 '&affiliate_id=' + C.affiliate_id + (s ? '&sub_id=' + s : '');
+      return '<div class="rrow"><div class="rc" style="min-width:0"><small>' + esc(c.url) + '</small>' +
+             '<b style="word-break:break-all;font-size:.85rem">' + esc(link) + '</b></div>' +
+             '<span class="codebox"><button class="code" data-code="' + esc(link) + '">複製</button></span></div>';
+    }).join('') || '<p class="empty">請貼上蝦皮連結</p>';
+  });
+})();

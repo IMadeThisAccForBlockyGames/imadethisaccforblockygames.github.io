@@ -15,8 +15,6 @@ TOOLS = [
      "國泰 CUBE・台新 Richart・玉山 Unicard", "開始比較回饋", "#fff1d6"),
     ("pass", "旅行算帳", "旅行 Pass，買了真的有省嗎？", "選城市票券、勾選要去的景點，跟原價門票加總比一比，看划不划算。",
      "城市景點通票・交通周遊券", "選擇旅行 Pass", "#ffeef0"),
-    ("coupang", "低價雷達", "酷澎標錯價雷達", "定時掃描酷澎商品價格，找出疑似標錯價和歷史新低。",
-     "價格以酷澎頁面為準", "查看低價商品", "#f1ede4"),
     ("shopee", "連結工具", "蝦皮推廣連結轉換器", "貼上蝦皮商品連結，轉成推廣專屬連結。",
      "免費使用", "開始轉換網址", "#fff8e6"),
 ]
@@ -64,7 +62,31 @@ def card_page(head, foot, T) -> str:
 <script src="{rel}tools.js"></script>""" + foot(rel)
 
 
+def shopee_page(head, foot, T) -> str:
+    rel = "../../"
+    cfg = json.loads((DATA / "shopee.json").read_text(encoding="utf-8"))
+    return head("蝦皮推廣連結轉換器｜省錢工具", rel, "貼上蝦皮商品連結，轉成推廣連結") + f"""
+<nav class="pager"><a class="pg" href="../">‹ {T("省錢工具", "Money Tools")}</a><span></span><span></span></nav>
+<section class="page-h"><span class="ttag">連結工具</span><h1>{T("蝦皮推廣連結轉換器", "Shopee Link Converter")}</h1>
+<p>{T("貼上蝦皮商品連結（一行一個，最多 20 個），轉成推廣專屬連結。", "Paste Shopee links (one per line, up to 20) to convert them.")}</p></section>
+<div class="calc conv">
+<label>{T("蝦皮連結", "Shopee links")}<textarea id="src" rows="6" placeholder="https://shopee.tw/商品名稱-i.12345.67890"></textarea></label>
+<label>{T("追蹤代碼（選填）", "Sub ID (optional)")}<input id="sub" type="text" value="{e(cfg.get('default_sub_id', ''))}" maxlength="50"></label>
+<button id="go" class="tbtn" type="button">{T("開始轉換", "Convert")} ↗</button>
+</div>
+<div id="out" class="result"></div>
+<div class="fine"><h3>{T("說明", "Notes")}</h3><ul>
+<li>轉換在你的瀏覽器裡完成，不會上傳任何資料。</li>
+<li>會自動去掉網址後面的追蹤參數，只保留商品網址。</li>
+<li>短網址（s.shopee.tw／shp.ee）請先在瀏覽器打開，再複製完整網址貼上。</li>
+<li>分潤以蝦皮分潤計畫後台紀錄為準。</li></ul></div>
+<script>window.SHOPEE_CFG = {json.dumps(cfg)};</script>
+<script src="{rel}tools.js"></script>""" + foot(rel)
+
+
 def build(write, docs: pathlib.Path, head, foot, T):
     write(docs / "tools" / "index.html", hub_page(head, foot, T))
     if (DATA / "card.json").exists():
         write(docs / "tools" / "card" / "index.html", card_page(head, foot, T))
+    if (DATA / "shopee.json").exists():
+        write(docs / "tools" / "shopee" / "index.html", shopee_page(head, foot, T))
