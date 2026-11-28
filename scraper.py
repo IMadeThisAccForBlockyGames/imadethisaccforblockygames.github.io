@@ -1,0 +1,277 @@
+"""每日好康懶人包 — 抓取 PTT 省錢版 (Lifeismoney) 過去 24 小時的情報，整理成 JSON。
+
+用法：
+    python scraper.py              # 自動判斷期別（台北時間 17:00 後 = 今天，之前 = 昨天）
+    python scraper.py 2026-11-27   # 指定期別
+涵蓋區間：前一天 17:00 ~ 當天 17:00（台北時間）。
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import os
+import pathlib
+import re
+import sys
+import time
+
+import requests
+from bs4 import BeautifulSoup
+
+TZ = dt.timezone(dt.timedelta(hours=8))
+BASE = "https://www.ptt.cc"
+BOARD = os.environ.get("PTT_BOARD", "Lifeismoney")
+ROOT = pathlib.Path(__file__).resolve().parent
+DATA = ROOT / "docs" / "data"
+MAX_PAGES = 40          # 最多往回翻幾頁列表
+DELAY = 0.4             # 每次請求間隔（秒），對 PTT 客氣一點
+PICKS_N = 8             # 今日超值精選數量
+
+KEEP_TAGS = {"情報", "分享", "好康", "優惠", "限時", "抽獎", "免費"}
+
+S = requests.Session()
+S.headers["User-Agent"] = "Mozilla/5.0 (daily-deals-bot; +https://github.com/)"
+S.cookies.set("over18", "1", domain=".ptt.cc")
+
+
+def get(url: str, tries: int = 3) -> str:
+    for i in range(tries):
+        try:
+            r = S.get(url, timeout=20)
+            if r.status_code == 200:
+                time.sleep(DELAY)
+                return r.text
+            if r.status_code == 404:
+                return ""
+        except requests.RequestException:
+            pass
+        time.sleep(2 * (i + 1))
+    raise RuntimeError(f"抓取失敗：{url}")
+
+
+# ---------------------------------------------------------------- 列表頁
+def parse_push(txt: str) -> int:
+    txt = (txt or "").strip()
+    if txt == "爆":
+        return 100
+    if txt.startswith("X"):
+        return -10 if txt == "XX" else -int(txt[1:] or 0)
+    return int(txt) if txt.isdigit() else 0
+
+
+def list_posts(start: dt.datetime, end: dt.datetime) -> list[dict]:
+    url = f"{BASE}/bbs/{BOARD}/index.html"
+    seen, posts = set(), []
+    for _ in range(MAX_PAGES):
+        soup = BeautifulSoup(get(url), "html.parser")
+        oldest = None
+        for row in soup.select("div.r-ent"):
+            if row.find_previous_sibling("div", class_="r-list-sep"):
+                continue  # 置底公告
+            a = row.select_one("div.title a")
+            if not a:
+                continue  # 已刪除
+            href = a["href"]
+            m = re.search(r"M\.(\d+)\.A", href)
+            if not m or href in seen:
+                continue
+            ts = int(m.group(1))
+            oldest = ts if oldest is None else min(oldest, ts)
+            if start.timestamp() <= ts < end.timestamp():
+                seen.add(href)
+                nrec = row.select_one("div.nrec")
+                posts.append({
+                    "title_raw": a.get_text(strip=True),
+                    "url": BASE + href,
+                    "ts": ts,
+                    "push": parse_push(nrec.get_text() if nrec else ""),
+                })
+        if oldest is not None and oldest < start.timestamp():
+            break
+        prev = soup.find("a", string=re.compile("上頁"))
+        if not prev or not prev.get("href"):
+            break
+        url = BASE + prev["href"]
+    return posts
+
+
+# ---------------------------------------------------------------- 文章頁
+STORES = [
+    ("7-ELEVEN", r"7-?11|7-?ELEVEN|統一超商|小七"), ("全家", r"全家"), ("萊爾富", r"萊爾富"),
+    ("OK超商", r"OK超商|OKmart"), ("酷澎", r"酷澎|coupang"), ("蝦皮", r"蝦皮|shopee"),
+    ("momo", r"momo"), ("PChome", r"pchome"), ("Yahoo", r"yahoo|奇摩"), ("家樂福", r"家樂福"),
+    ("全聯", r"全聯"), ("好市多", r"好市多|costco"), ("麥當勞", r"麥當勞|麥麥"),
+    ("肯德基", r"肯德基|KFC"), ("摩斯", r"摩斯|MOS"), ("漢堡王", r"漢堡王"), ("頂呱呱", r"頂呱呱"),
+    ("必勝客", r"必勝客"), ("達美樂", r"達美樂"), ("星巴克", r"星巴克|starbucks"),
+    ("路易莎", r"路易莎"), ("85度C", r"85度C|85°C"), ("cama", r"cama"),
+    ("foodpanda", r"foodpanda|熊貓"), ("Uber Eats", r"uber ?eats"), ("LINE", r"LINE"),
+    ("街口", r"街口"), ("全支付", r"全支付"), ("悠遊付", r"悠遊付"), ("台灣Pay", r"台灣Pay"),
+    ("KKday", r"kkday"), ("Klook", r"klook"), ("Trip.com", r"trip\.com|攜程"),
+    ("康是美", r"康是美"), ("屈臣氏", r"屈臣氏"), ("寶雅", r"寶雅"), ("IKEA", r"ikea"),
+    ("大創", r"大創|daiso"), ("LOPIA", r"lopia"), ("迪卡儂", r"迪卡儂"),
+]
+DOMAINS = {
+    "coupa.ng": "酷澎", "coupang.com": "酷澎", "shopee": "蝦皮", "momoshop": "momo",
+    "pchome": "PChome", "yahoo": "Yahoo", "line.me": "LINE", "kkday": "KKday",
+    "klook": "Klook", "trip.com": "Trip.com", "foodpanda": "foodpanda", "7-11.com": "7-ELEVEN",
+    "family.com.tw": "全家", "costco": "好市多",
+}
+ICONS = [
+    (r"咖啡|拿鐵|美式|星巴克|路易莎|cama", "☕"), (r"飲料|茶|奶茶|手搖|珍奶", "🧋"),
+    (r"漢堡|炸雞|薯條|麥當勞|肯德基|頂呱呱|摩斯|漢堡王", "🍔"), (r"披薩|pizza|必勝客|達美樂", "🍕"),
+    (r"和牛|牛排|燒肉|火鍋|吃到飽", "🥩"), (r"甜點|蛋糕|冰淇淋|霜淇淋", "🍰"),
+    (r"機票|飯店|住宿|旅遊|旅行|kkday|klook|trip", "✈️"), (r"電影|影城|威秀|秀泰", "🎬"),
+    (r"手機|耳機|airpods|airtag|iphone|ipad|筆電|3C|switch|ps5", "📱"),
+    (r"洗衣|衛生紙|清潔|洗碗|日用", "🧴"), (r"加油|中油|台塑", "⛽"),
+    (r"信用卡|銀行|回饋|刷卡", "💳"), (r"LINE POINTS|點數|紅利", "🪙"),
+]
+DRAW_RE = r"抽獎|抽出|抽中|轉盤|刮刮樂|轉蛋|問卷|登錄抽|填.{0,6}送|搶先抽"
+COUPON_RE = r"券|優惠碼|折扣碼|序號|回饋|現折|折價|點數|紅利|LINE ?POINTS|免運|首購|新戶|折抵|免費領|兌換"
+PRICE_RE = re.compile(r"(?:NT\$|\$|＄)\s?([\d,]{1,7})|([\d,]{2,7})\s?元")
+RANGE_RE = re.compile(
+    r"(\d{1,2}/\d{1,2})\s*(?:[（(][一二三四五六日][)）])?\s*(?:\d{1,2}:\d{2})?\s*[-~～至到]\s*"
+    r"(\d{1,2}/\d{1,2})")
+CODE_RE = re.compile(r"(?:優惠碼|折扣碼|序號|代碼|折扣代碼|promo code)\s*[:：]?\s*([A-Za-z0-9]{4,20})", re.I)
+
+
+def find_store(text: str, link: str | None) -> str:
+    for name, pat in STORES:
+        if re.search(pat, text, re.I):
+            return name
+    if link:
+        for dom, name in DOMAINS.items():
+            if dom in link:
+                return name
+    return "其他"
+
+
+def find_icon(text: str, cat: str) -> str:
+    for pat, ic in ICONS:
+        if re.search(pat, text, re.I):
+            return ic
+    return {"draws": "🎟️", "coupons": "🧧"}.get(cat, "🛍️")
+
+
+def parse_article(html_text: str) -> dict:
+    soup = BeautifulSoup(html_text, "html.parser")
+    main = soup.select_one("#main-content")
+    if not main:
+        return {"body": "", "links": []}
+    for sel in ["div.article-metaline", "div.article-metaline-right", "div.push", "span.f2"]:
+        for el in main.select(sel):
+            el.decompose()
+    links = []
+    for a in main.select("a[href]"):
+        h = a["href"]
+        if h.startswith("http") and "ptt.cc" not in h and not re.search(r"imgur|\.(jpg|jpeg|png|gif)$", h, re.I):
+            links.append(h)
+    body = main.get_text("\n").split("\n--\n")[0]
+    return {"body": body, "links": links}
+
+
+def summarize(body: str, title: str) -> list[str]:
+    lines = []
+    for ln in body.splitlines():
+        ln = ln.strip(" 　\t※>")
+        if not ln or ln.startswith("http") or len(ln) < 4 or ln in title:
+            continue
+        if re.match(r"^(作者|看板|標題|時間|發信站|文章網址)", ln):
+            continue
+        lines.append(ln[:90] + ("…" if len(ln) > 90 else ""))
+        if len(lines) >= 3:
+            break
+    return lines
+
+
+def build_item(p: dict) -> dict | None:
+    m = re.match(r"\s*(Re:\s*|Fw:\s*)?\[(.+?)\]\s*(.*)", p["title_raw"])
+    if not m or m.group(1):
+        return None
+    tag, title = m.group(2).strip(), m.group(3).strip()
+    if tag not in KEEP_TAGS or not title:
+        return None
+    art = parse_article(get(p["url"]))
+    body = art["body"]
+    text = title + "\n" + body
+    link = art["links"][0] if art["links"] else None
+
+    cat = "draws" if re.search(DRAW_RE, title) else "coupons" if re.search(COUPON_RE, title) else "sales"
+    pm = PRICE_RE.search(title) or PRICE_RE.search(body)
+    price = None
+    if pm:
+        price = "$" + (pm.group(1) or pm.group(2)).replace(",", "")
+    rm = RANGE_RE.search(body) or RANGE_RE.search(title)
+    valid = f"{rm.group(1)}–{rm.group(2)}" if rm else "效期未標示"
+    codes = sorted(set(CODE_RE.findall(body)))[:4]
+    t = dt.datetime.fromtimestamp(p["ts"], TZ)
+    return {
+        "title": title,
+        "tag": tag,
+        "category": cat,
+        "store": find_store(title + " " + body[:300], link),
+        "icon": find_icon(text, cat),
+        "price": price,
+        "valid": valid,
+        "notes": summarize(body, title),
+        "codes": codes,
+        "link": link,
+        "ptt": p["url"],
+        "push": p["push"],
+        "posted": t.strftime("%m/%d %H:%M"),
+    }
+
+
+# ---------------------------------------------------------------- 主程式
+def edition_date(arg: str | None) -> dt.date:
+    if arg:
+        return dt.date.fromisoformat(arg)
+    now = dt.datetime.now(TZ)
+    return now.date() if now.hour >= 17 else now.date() - dt.timedelta(days=1)
+
+
+def run(day: dt.date) -> dict:
+    end = dt.datetime(day.year, day.month, day.day, 17, tzinfo=TZ)
+    start = end - dt.timedelta(days=1)
+    posts = list_posts(start, end)
+    items = []
+    for p in sorted(posts, key=lambda x: x["ts"]):
+        try:
+            it = build_item(p)
+        except Exception as e:  # 單篇失敗不影響整期
+            print("skip", p["url"], e, file=sys.stderr)
+            continue
+        if it:
+            items.append(it)
+
+    picks = sorted([i for i in items if i["push"] > 0], key=lambda i: -i["push"])[:PICKS_N]
+    pick_ids = {id(i) for i in picks}
+    rest = [i for i in items if id(i) not in pick_ids]
+    sections = {
+        "picks": picks,
+        "coupons": [i for i in rest if i["category"] == "coupons"],
+        "sales": [i for i in rest if i["category"] == "sales"],
+        "draws": [i for i in rest if i["category"] == "draws"],
+    }
+    return {
+        "date": day.isoformat(),
+        "start": start.strftime("%m/%d %H:%M"),
+        "end": end.strftime("%m/%d %H:%M"),
+        "scanned": len(posts),
+        "count": len(items),
+        "sections": sections,
+        "source": f"{BASE}/bbs/{BOARD}/index.html",
+        "generated_at": dt.datetime.now(TZ).isoformat(timespec="seconds"),
+    }
+
+
+def main():
+    day = edition_date(sys.argv[1] if len(sys.argv) > 1 else None)
+    data = run(day)
+    DATA.mkdir(parents=True, exist_ok=True)
+    out = DATA / f"{day.isoformat()}.json"
+    out.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{out.name}: 掃描 {data['scanned']} 篇，收錄 {data['count']} 則")
+
+
+if __name__ == "__main__":
+    main()
