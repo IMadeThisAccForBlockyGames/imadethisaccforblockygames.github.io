@@ -13,6 +13,7 @@ on:
       - "docs/app.js"
       - "docs/tools.js"
       - "tools_data/**"
+      - "pages_*.py"
       - ".github/workflows/**"
   workflow_dispatch:
     inputs:
