@@ -28,7 +28,7 @@ WEEK = "一二三四五六日"
 
 def _ver() -> str:
     h = hashlib.md5()
-    for f in ("style.css", "app.js"):
+    for f in ("style.css", "app.js", "tools.js"):
         p = DOCS / f
         if p.exists():
             h.update(p.read_bytes())
@@ -95,7 +95,7 @@ def head(title: str, rel: str, desc: str = "") -> str:
 </head><body>
 <header class="site"><div class="wrap">
 <a class="brand" href="{rel or './'}">{PIG}<span class="notranslate" data-en="Daily Deals Digest">{e(SITE_NAME)}</span></a>
-<nav><a href="{rel or './'}">{T("每日好康", "Today")}</a><a href="{rel}calendar/">{T("月曆總覽", "Calendar")}</a><a href="{rel}feed.xml">RSS</a>
+<nav><a href="{rel or './'}">{T("每日好康", "Today")}</a><a href="{rel}tools/">{T("省錢工具", "Tools")}</a><a href="{rel}calendar/">{T("月曆總覽", "Calendar")}</a><a href="{rel}feed.xml">RSS</a>
 <button id="lang" class="lang notranslate" type="button" aria-label="切換語言 / Switch language"><b data-l="zh">中</b>/<b data-l="en">En</b></button></nav>
 </div></header>
 <main class="wrap">"""
@@ -381,6 +381,8 @@ def main():
     shutil.rmtree(DOCS / "calendar", ignore_errors=True)
     write(DOCS / "calendar" / "index.html", calendar_page(eds))
     (DOCS / "archive.html").unlink(missing_ok=True)
+    import pages_tools
+    pages_tools.build(write, DOCS, head, foot, T)
     write(DOCS / "feed.xml", rss(eds))
     write(DOCS / ".nojekyll", "")
     print(f"產生 {len(eds)} 期頁面、{len(topics)} 個專題")

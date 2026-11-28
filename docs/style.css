@@ -128,7 +128,7 @@ footer .fl a{margin-right:18px;font-weight:700}
 
 @media (max-width:760px){
   header.site .wrap{height:56px}.brand{white-space:nowrap;gap:4px}.brand .pig{width:34px;height:30px}.brand span{font-size:1rem}
-  header nav{white-space:nowrap}header nav a{margin-left:10px;font-size:.82rem}header nav a[href$="feed.xml"]{display:none}
+  header nav{white-space:nowrap}header nav a{margin-left:10px;font-size:.82rem}header nav a[href$="feed.xml"],header nav a[href$="calendar/"]{display:none}
   .tabs-wrap{top:56px}
   .hero{flex-wrap:wrap;padding:20px;gap:16px}.hero .pig{position:absolute;right:12px;top:10px;width:80px;height:68px}
   .tear{width:118px}.tear .td{font-size:2.1rem}.hero h1{font-size:1.9rem}
@@ -194,3 +194,26 @@ footer .fl a{margin-right:18px;font-weight:700}
 body{top:0!important}
 .goog-text-highlight{background:none!important;box-shadow:none!important}
 @media (max-width:760px){.lang{margin-left:8px;padding:1px 7px;font-size:.78rem}}
+
+/* 省錢工具 */
+.page-h{margin:26px 0 18px}.page-h h1{font-size:2.6rem;margin:4px 0}.page-h p{margin:0;color:var(--sub);font-weight:700}
+.tools-list{display:grid;gap:22px;max-width:720px}
+.tool{background:var(--bg,#fff8e6);border:2px solid var(--ink);border-radius:14px;padding:18px 22px;box-shadow:5px 5px 0 var(--ink)}
+@media (prefers-color-scheme:dark){.tool{background:var(--paper)}}
+.ttag{display:inline-block;font-size:.75rem;font-weight:700;background:#ffd6d6;color:#3f2a22;border:1.5px solid var(--ink);border-radius:6px;padding:1px 8px}
+.tool h2{font-size:2rem;margin:8px 0 4px;line-height:1.25}
+.tool p{margin:0 0 4px;font-size:.9rem}.tool small{color:var(--sub);font-size:.78rem;display:block}
+.tbtn{display:inline-block;margin-top:14px;background:var(--gold);color:#3f2a22;border:2px solid var(--ink);border-radius:8px;padding:6px 14px;font-weight:700;font-size:.88rem;box-shadow:3px 3px 0 var(--ink)}
+.tbtn:hover{transform:translate(-1px,-1px);text-decoration:none}.tbtn.off{background:var(--line);box-shadow:none;color:var(--sub)}
+.calc{display:grid;grid-template-columns:2fr 1fr;gap:14px;background:var(--paper);border:2px solid var(--ink);border-radius:14px;padding:18px;box-shadow:5px 5px 0 var(--ink);max-width:760px}
+.calc label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:.9rem}
+.calc select,.calc input[type=number]{font:inherit;font-size:1.05rem;border:2px solid var(--line2);border-radius:10px;padding:8px 10px;background:var(--bg);color:var(--ink)}
+.calc .chk{grid-column:1/-1;flex-direction:row;align-items:center;font-weight:400;color:var(--sub);font-size:.85rem}
+.result{max-width:760px;margin:20px 0;display:grid;gap:10px}
+.rrow{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--paper);border:1.5px solid var(--line2);border-radius:12px;padding:12px 16px}
+.rrow.best{border:2px solid var(--accent);background:var(--t-picks)}
+.rc{display:flex;flex-direction:column}.rc small{color:var(--sub);font-size:.8rem}.rc .rn{color:#a85a3c}
+.rv{white-space:nowrap;font-size:.95rem}.rv b{font-size:1.5rem;color:var(--accent)}
+.crown{background:var(--accent);color:#fff;border-radius:6px;padding:0 6px;font-size:.75rem;margin-right:8px}
+.fine{max-width:760px;font-size:.85rem;color:var(--sub)}.fine h3{color:var(--ink);font-size:1rem}.fine li{margin:4px 0}
+@media (max-width:760px){.calc{grid-template-columns:1fr}.page-h h1{font-size:2rem}.tool h2{font-size:1.5rem}}

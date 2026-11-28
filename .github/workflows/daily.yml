@@ -11,6 +11,8 @@ on:
       - "requirements.txt"
       - "docs/style.css"
       - "docs/app.js"
+      - "docs/tools.js"
+      - "tools_data/**"
       - ".github/workflows/**"
   workflow_dispatch:
     inputs:
