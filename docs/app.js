@@ -92,3 +92,54 @@
   q.addEventListener('input', apply); sort.addEventListener('change', apply); hide.addEventListener('change', apply);
   apply();
 })();
+
+// 中 / En 切換：介面文字用 data-en 即時切換；卡片內容由 Google 翻譯外掛翻成英文
+(function () {
+  var KEY = 'lang', btn = document.getElementById('lang');
+  function get() { try { return localStorage.getItem(KEY) || 'zh'; } catch (e) { return 'zh'; } }
+  function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function setCookie(v) {
+    var exp = v ? '' : ';expires=Thu, 01 Jan 1970 00:00:00 GMT';
+    var val = v ? '/zh-TW/en' : '';
+    document.cookie = 'googtrans=' + val + ';path=/' + exp;
+    document.cookie = 'googtrans=' + val + ';path=/;domain=' + location.hostname + exp;
+  }
+  function swapUI(en) {
+    document.documentElement.lang = en ? 'en' : 'zh-Hant';
+    [].forEach.call(document.querySelectorAll('[data-en]'), function (el) {
+      if (!el.hasAttribute('data-zh')) el.setAttribute('data-zh', el.textContent);
+      el.textContent = en ? el.getAttribute('data-en') : el.getAttribute('data-zh');
+    });
+    [].forEach.call(document.querySelectorAll('[data-en-ph]'), function (el) {
+      if (!el.hasAttribute('data-zh-ph')) el.setAttribute('data-zh-ph', el.placeholder);
+      el.placeholder = en ? el.getAttribute('data-en-ph') : el.getAttribute('data-zh-ph');
+    });
+    if (btn) btn.setAttribute('data-cur', en ? 'en' : 'zh');
+  }
+  function loadTranslator() {
+    if (window.__gtLoaded) return; window.__gtLoaded = true;
+    var box = document.createElement('div'); box.id = 'gt'; box.style.display = 'none';
+    document.body.appendChild(box);
+    window.gtInit = function () {
+      /* global google */
+      new google.translate.TranslateElement({ pageLanguage: 'zh-TW', includedLanguages: 'en', autoDisplay: false }, 'gt');
+      var tries = 0, t = setInterval(function () {
+        var sel = document.querySelector('#gt select.goog-te-combo');
+        if (sel || ++tries > 40) {
+          clearInterval(t);
+          if (sel) { sel.value = 'en'; sel.dispatchEvent(new Event('change')); }
+        }
+      }, 250);
+    };
+    var s = document.createElement('script');
+    s.src = 'https://translate.google.com/translate_a/element.js?cb=gtInit';
+    document.body.appendChild(s);
+  }
+  // 中文介面的按鈕文字（複製）切換也一起處理
+  if (get() === 'en') { swapUI(true); setCookie(true); loadTranslator(); }
+  else { swapUI(false); }
+  if (btn) btn.addEventListener('click', function () {
+    if (get() === 'en') { set('zh'); setCookie(false); location.reload(); }
+    else { set('en'); swapUI(true); setCookie(true); loadTranslator(); }
+  });
+})();

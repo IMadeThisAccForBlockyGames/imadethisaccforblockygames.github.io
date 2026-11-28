@@ -43,6 +43,12 @@ SECTIONS = [
     ("draws", "🎟️", "每日抽獎區", "抽獎、轉盤、填問卷送"),
 ]
 TAB_NAMES = {"picks": "精選", "coupons": "優惠券", "sales": "限時特價", "draws": "每日抽獎"}
+EN = {
+    "picks": ("Picks", "Today's Top Picks", "Hottest deals of the day"),
+    "coupons": ("Coupons", "Coupons & Cashback", "Coupons, promo codes, points"),
+    "sales": ("Flash Sales", "Limited-Time Sales", "Online, retail and dining deals"),
+    "draws": ("Daily Draws", "Daily Draws", "Lucky draws, spins, surveys"),
+}
 e = html.escape
 
 PIG = """<svg class="pig" viewBox="0 0 120 100" aria-hidden="true">
@@ -57,6 +63,11 @@ PIG = """<svg class="pig" viewBox="0 0 120 100" aria-hidden="true">
 <circle cx="60" cy="8" r="7" fill="#ffd43b" stroke="#7a3b2e" stroke-width="2.5"/>
 <text x="60" y="11.5" font-size="9" text-anchor="middle" fill="#7a3b2e" font-weight="700">$</text>
 </svg>"""
+
+
+def T(zh: str, en: str) -> str:
+    """雙語文字：預設中文，切到 En 時由 app.js 換成英文。"""
+    return f'<span class="notranslate" data-en="{e(en)}">{zh}</span>'
 
 
 def load_all() -> list[dict]:
@@ -83,8 +94,9 @@ def head(title: str, rel: str, desc: str = "") -> str:
 <link rel="alternate" type="application/rss+xml" title="{e(SITE_NAME)}" href="{rel}feed.xml">
 </head><body>
 <header class="site"><div class="wrap">
-<a class="brand" href="{rel or './'}">{PIG}<span>{e(SITE_NAME)}</span></a>
-<nav><a href="{rel or './'}">每日好康</a><a href="{rel}calendar/">月曆總覽</a><a href="{rel}feed.xml">RSS</a></nav>
+<a class="brand" href="{rel or './'}">{PIG}<span class="notranslate" data-en="Daily Deals Digest">{e(SITE_NAME)}</span></a>
+<nav><a href="{rel or './'}">{T("每日好康", "Today")}</a><a href="{rel}calendar/">{T("月曆總覽", "Calendar")}</a><a href="{rel}feed.xml">RSS</a>
+<button id="lang" class="lang notranslate" type="button" aria-label="切換語言 / Switch language"><b data-l="zh">中</b>/<b data-l="en">En</b></button></nav>
 </div></header>
 <main class="wrap">"""
 
@@ -94,18 +106,18 @@ def foot(rel: str) -> str:
 <footer class="site"><div class="wrap">
 <p>🐷 資料每天台北時間 17:00 自動整理自 PTT 省錢、電子優惠券、超商、行動支付等看板的網友分享，以及各大賣場／通路的活動新聞。</p>
 <p>價格、數量與活動條款隨時可能變動，請以各店家官方公告為準。本站與各品牌、PTT、新聞媒體皆無關聯。</p>
-<p class="fl"><a href="{rel or './'}">最新一期</a><a href="{rel}calendar/">月曆總覽</a><a href="{rel}feed.xml">RSS 訂閱</a></p>
+<p class="fl"><a href="{rel or './'}">{T("最新一期", "Latest")}</a><a href="{rel}calendar/">{T("月曆總覽", "Calendar")}</a><a href="{rel}feed.xml">{T("RSS 訂閱", "RSS")}</a></p>
 </div></footer>
 <script src="{rel}app.js?v={V}"></script>
 </body></html>"""
 
 
 def pager(prev: str | None, nxt: str | None, rel: str, cur: str) -> str:
-    p = (f'<a class="pg" href="{rel}{prev}/">‹ 前一期 <small>{md(prev)}</small></a>' if prev
-         else '<span class="pg off">‹ 前一期</span>')
-    n = (f'<a class="pg" href="{rel}{nxt}/">下一期 <small>{md(nxt)}</small> ›</a>' if nxt
-         else '<span class="pg off">下一期 ›</span>')
-    return f'<nav class="pager">{p}<a class="cal-btn" href="{rel}calendar/#m{cur[:7]}">📅 月曆總覽</a>{n}</nav>'
+    p = (f'<a class="pg" href="{rel}{prev}/">‹ {T("前一期", "Previous")} <small>{md(prev)}</small></a>' if prev
+         else f'<span class="pg off">‹ {T("前一期", "Previous")}</span>')
+    n = (f'<a class="pg" href="{rel}{nxt}/">{T("下一期", "Next")} <small>{md(nxt)}</small> ›</a>' if nxt
+         else f'<span class="pg off">{T("下一期", "Next")} ›</span>')
+    return f'<nav class="pager">{p}<a class="cal-btn" href="{rel}calendar/#m{cur[:7]}">📅 {T("月曆總覽", "Calendar")}</a>{n}</nav>'
 
 
 HL_RULES = [
@@ -141,12 +153,12 @@ def headline(it: dict) -> str:
 def _links(it: dict) -> str:
     links = []
     if it.get("link"):
-        lab = "原連結" if it.get("ptt") else "活動新聞"
+        lab = T("原連結", "Source") if it.get("ptt") else T("活動新聞", "News")
         links.append(f'<a href="{e(it["link"])}" target="_blank" rel="noopener nofollow">{lab} ↗</a>')
     if it.get("ptt"):
         links.append(f'<a href="{e(it["ptt"])}" target="_blank" rel="noopener">PTT {e(it.get("board", ""))} ↗</a>')
     if not links:
-        links.append('<span class="nolink">現場／App 活動，未提供網址。</span>')
+        links.append(f'<span class="nolink">{T("現場／App 活動，未提供網址。", "In-store / in-app offer, no link.")}</span>')
     return "".join(links)
 
 
@@ -154,7 +166,7 @@ def card(it: dict, big: bool = False, row: bool = False) -> str:
     notes = [n for n in it.get("notes", []) if not n.startswith("來源：")]
     desc = f'<p class="desc">{e(notes[0])}</p>' if notes else ""
     more = "".join(f'<p class="more">{e(n)}</p>' for n in notes[1:])
-    codes = "".join(f'<span class="codebox"><code>{e(c)}</code><button class="code" data-code="{e(c)}">複製</button></span>'
+    codes = "".join(f'<span class="codebox"><code>{e(c)}</code><button class="code notranslate" data-code="{e(c)}" data-en="Copy">複製</button></span>'
                     for c in it.get("codes", []))
     hl = headline(it)
     heat = f'<span class="heat">🔥 {it["push"] if it["push"] < 100 else "爆"}</span>' if it.get("push", 0) >= 10 else ""
@@ -164,7 +176,7 @@ def card(it: dict, big: bool = False, row: bool = False) -> str:
     return f"""<article class="{cls}" data-valid="{e(it['valid'])}" data-src="{src}" data-q="{search}">
 <div class="ic">{it['icon']}</div>
 <div class="bd">
-<div class="meta"><b class="store">{e(it['store'])}</b><span class="valid">{e(it['valid'])}</span><span class="ended">已結束</span>{heat}</div>
+<div class="meta"><b class="store">{e(it['store'])}</b><span class="valid">{e(it['valid'])}</span><span class="ended">{T("已結束", "Ended")}</span>{heat}</div>
 <div class="hd"><h3>{e(it['title'])}</h3>{f'<span class="hl">{e(hl)}</span>' if hl else ''}</div>
 {desc}{more}{f'<div class="codes">{codes}</div>' if codes else ''}
 <p class="links">{_links(it)}<time>{e(it['posted'])}</time></p>
@@ -181,14 +193,14 @@ def daily_box() -> str:
                 if d.get("link") else '<span class="nolink">App 內</span>')
         rows.append(f'<li><span class="di">{d["icon"]}</span><b>{e(d["store"])}</b> {e(d["title"])}'
                     f'<small>{e(d["how"])}</small>{link}</li>')
-    return f'<div class="daily"><h3>📌 每日固定好康<small>每天都能做，別忘了</small></h3><ul>{"".join(rows)}</ul></div>'
+    return f'<div class="daily"><h3>📌 {T("每日固定好康", "Daily Freebies")}<small>{T("每天都能做，別忘了", "Do these every day")}</small></h3><ul>{"".join(rows)}</ul></div>'
 
 
 def edition_page(ed: dict, prev: str | None, nxt: str | None, rel: str, topics: list | None = None) -> str:
     d = dt.date.fromisoformat(ed["date"])
     secs = ed["sections"]
     tabs = "".join(
-        f'<a class="tab t-{k}" href="#{k}">{ic} {TAB_NAMES[k]}<b>{len(secs.get(k, []))}</b></a>'
+        f'<a class="tab t-{k}" href="#{k}">{ic} {T(TAB_NAMES[k], EN[k][0])}<b>{len(secs.get(k, []))}</b></a>'
         for k, ic, _, _ in SECTIONS)
     body = []
     for n, (k, ic, name, sub) in enumerate(SECTIONS, 1):
@@ -198,7 +210,7 @@ def edition_page(ed: dict, prev: str | None, nxt: str | None, rel: str, topics: 
         if k == "draws":
             cards = daily_box() + cards
         body.append(f"""<section id="{k}" class="sec s-{k}">
-<h2><span class="no">{n:02d}</span><span class="t">{ic} {name}</span><small>{sub}</small><em>{len(items)} 則</em></h2>
+<h2><span class="no">{n:02d}</span><span class="t">{ic} {T(name, EN[k][1])}</span><small>{T(sub, EN[k][2])}</small><em>{len(items)} {T("則", "items")}</em></h2>
 <div class="grid{' list' if k == 'coupons' else ''}">{cards}</div></section>""")
     title = f"{d.month}/{d.day} 好康懶人包"
     desc = "、".join(i["title"] for i in secs.get("picks", [])[:4])
@@ -207,15 +219,15 @@ def edition_page(ed: dict, prev: str | None, nxt: str | None, rel: str, topics: 
 <div class="tear"><div class="ty">{d.year} ／ 星期{WEEK[d.weekday()]}</div><div class="td">{d.month}.{d.day:02d}</div></div>
 <div class="ht">
 <p class="kicker">DAILY DEALS ／ 每日省錢情報</p>
-<h1>好康懶人包</h1>
+<h1>{T("好康懶人包", "Deals Digest")}</h1>
 <p class="line"><span class="issue">{d.month}/{d.day} 刊</span>資料區間 {e(ed['start'])} ～ {e(ed['end'])}</p>
 <p class="stat">掃描 PTT {ed['scanned']} 篇 · 本期收錄 <b>{ed['count']}</b> 則（PTT {ed.get('ptt_count', ed['count'])}・賣場 {ed.get('news_count', 0)}）</p>
 </div>{PIG}
 </section>
 {topics_strip(topics or [], rel)}
 <div class="tabs-wrap"><nav class="tabs">{tabs}</nav>
-<div class="tools"><input id="q" type="search" placeholder="🔍 搜尋店家或商品…">
-<label><input type="checkbox" id="hideEnded"> 隱藏已結束</label></div></div>
+<div class="tools"><input id="q" type="search" placeholder="🔍 搜尋店家或商品…" data-en-ph="🔍 Search stores or items…">
+<label><input type="checkbox" id="hideEnded"> {T("隱藏已結束", "Hide ended")}</label></div></div>
 {''.join(body)}
 """ + pager(prev, nxt, rel, ed["date"]) + foot(rel)
 
@@ -281,7 +293,7 @@ def topics_strip(topics: list[dict], rel: str) -> str:
         cards.append(f"""<a class="topic" href="{rel}topics/{tp['slug']}/">
 <div class="th">{thumbs}</div><div class="tt"><b>{e(tp['title'])}</b>
 <span>{tp['live_n']} 項特價中・最高省 {max((i.get('pct') or 0) for i in tp['list'])}%</span></div></a>""")
-    return f'<section class="hot"><h2 class="hot-h">🔥 熱門專題</h2><div class="topics">{"".join(cards)}</div></section>'
+    return f'<section class="hot"><h2 class="hot-h">🔥 {T("熱門專題", "Hot Topics")}</h2><div class="topics">{"".join(cards)}</div></section>'
 
 
 def pcard(i: dict) -> str:
@@ -316,15 +328,15 @@ def topic_page(tp: dict, all_topics: list[dict]) -> str:
     others = "".join(f'<a href="{rel}topics/{o["slug"]}/">{e(o["title"])}</a>'
                      for o in all_topics if o["slug"] != tp["slug"])
     return head(f"{tp['title']}｜{SITE_NAME}", rel, tp.get("desc", "")) + f"""
-<nav class="pager"><a class="pg" href="{rel}">‹ 回今日好康</a><a class="cal-btn" href="{rel}calendar/">📅 月曆總覽</a><span class="pg off"></span></nav>
+<nav class="pager"><a class="pg" href="{rel}">‹ {T("回今日好康", "Back to today")}</a><a class="cal-btn" href="{rel}calendar/">📅 月曆總覽</a><span class="pg off"></span></nav>
 <section class="hero small"><div class="ht"><p class="kicker">HOT TOPIC ／ 熱門專題</p><h1>{e(tp['title'])}</h1>
 <p class="line"><span class="issue">{tp['live_n']} 項特價中</span>最後更新 {e(upd)}・資料來源：好市多官網</p>
 <p class="stat">{e(tp.get('desc', ''))}</p></div>{PIG}</section>
 <div class="tabs-wrap topic-tools">
-<div class="dtabs"><button class="dt on" data-day="">全部<b>{len(items)}</b></button>{day_tabs}</div>
-<div class="tools"><input id="pq" type="search" placeholder="🔍 搜尋品名或商品編號，例如：衛生紙、152535">
-<select id="sort"><option value="pct">折扣最多</option><option value="save">省最多錢</option><option value="low">價格低→高</option><option value="high">價格高→低</option></select>
-<label><input type="checkbox" id="hideGone" checked> 隱藏已結束</label></div></div>
+<div class="dtabs"><button class="dt on" data-day="">{T("全部", "All")}<b>{len(items)}</b></button>{day_tabs}</div>
+<div class="tools"><input id="pq" type="search" placeholder="🔍 搜尋品名或商品編號，例如：衛生紙、152535" data-en-ph="🔍 Search name or item no., e.g. 152535">
+<select id="sort"><option value="pct" data-en="Biggest discount">折扣最多</option><option value="save" data-en="Most saved">省最多錢</option><option value="low" data-en="Price: low to high">價格低→高</option><option value="high" data-en="Price: high to low">價格高→低</option></select>
+<label><input type="checkbox" id="hideGone" checked> {T("隱藏已結束", "Hide ended")}</label></div></div>
 <p class="note">價格為好市多官網標示，賣場價格與數量以現場為準；點商品會開啟官網頁面。<span id="shown"></span></p>
 <div class="pgrid" id="pgrid">{''.join(pcard(i) for i in items)}</div>
 {f'<p class="others">其他專題：{others}</p>' if others else ''}

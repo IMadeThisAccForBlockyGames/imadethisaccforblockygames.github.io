@@ -128,7 +128,7 @@ footer .fl a{margin-right:18px;font-weight:700}
 
 @media (max-width:760px){
   header.site .wrap{height:56px}.brand{white-space:nowrap;gap:4px}.brand .pig{width:34px;height:30px}.brand span{font-size:1rem}
-  header nav{white-space:nowrap}header nav a{margin-left:10px;font-size:.82rem}header nav a:last-child{display:none}
+  header nav{white-space:nowrap}header nav a{margin-left:10px;font-size:.82rem}header nav a[href$="feed.xml"]{display:none}
   .tabs-wrap{top:56px}
   .hero{flex-wrap:wrap;padding:20px;gap:16px}.hero .pig{position:absolute;right:12px;top:10px;width:80px;height:68px}
   .tear{width:118px}.tear .td{font-size:2.1rem}.hero h1{font-size:1.9rem}
@@ -184,3 +184,13 @@ footer .fl a{margin-right:18px;font-weight:700}
 .daily li:first-child{border-top:none}
 .daily li b{color:var(--c)}.daily li small{color:var(--sub);flex:1;min-width:180px}
 .daily li a{font-weight:700}.di{font-size:1.2rem}
+
+/* 中 / En */
+.lang{margin-left:18px;font:inherit;font-size:.85rem;border:2px solid var(--ink);border-radius:999px;background:var(--paper);color:var(--sub);padding:2px 10px;cursor:pointer;box-shadow:2px 2px 0 var(--ink)}
+.lang b{font-weight:700;padding:0 3px}
+.lang[data-cur=zh] b[data-l=zh],.lang[data-cur=en] b[data-l=en]{color:var(--accent)}
+/* 隱藏 Google 翻譯的橫幅與提示 */
+.goog-te-banner-frame,.skiptranslate>iframe,#goog-gt-tt,.goog-te-balloon-frame,.VIpgJd-ZVi9od-ORHb-OEVmcd{display:none!important}
+body{top:0!important}
+.goog-text-highlight{background:none!important;box-shadow:none!important}
+@media (max-width:760px){.lang{margin-left:8px;padding:1px 7px;font-size:.78rem}}
