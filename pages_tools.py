@@ -9,6 +9,15 @@ e = html.escape
 ROOT = pathlib.Path(__file__).resolve().parent
 DATA = ROOT / "tools_data"
 
+
+def _v() -> str:
+    import hashlib
+    f = ROOT / "docs" / "tools.js"
+    return hashlib.md5(f.read_bytes()).hexdigest()[:8] if f.exists() else "0"
+
+
+V = _v()
+
 TOOLS = [
     # slug, 標籤, 標題, 說明, 小字, 按鈕, 背景色, 是否完成(檔案存在)
     ("card", "刷卡筆記", "這筆刷哪張？", "依消費通路和金額，比較熱門權益切換卡的回饋金額與該切哪個方案。",
@@ -59,7 +68,7 @@ def card_page(head, foot, T) -> str:
 <li>回饋為點數（小樹點、台新 Point、玉山 e point，1 點約 1 元）。未計入各家限時加碼活動與新戶優惠。</li>
 <li>本工具僅供試算比較，不構成理財建議。</li></ul></div>
 <script>window.CARD_DATA = {json.dumps(data, ensure_ascii=False)};</script>
-<script src="{rel}tools.js"></script>""" + foot(rel)
+<script src="{rel}tools.js?v={V}"></script>""" + foot(rel)
 
 
 def shopee_page(head, foot, T) -> str:
@@ -81,7 +90,7 @@ def shopee_page(head, foot, T) -> str:
 <li>短網址（s.shopee.tw／shp.ee）請先在瀏覽器打開，再複製完整網址貼上。</li>
 <li>分潤以蝦皮分潤計畫後台紀錄為準。</li></ul></div>
 <script>window.SHOPEE_CFG = {json.dumps(cfg)};</script>
-<script src="{rel}tools.js"></script>""" + foot(rel)
+<script src="{rel}tools.js?v={V}"></script>""" + foot(rel)
 
 
 def pass_page(head, foot, T) -> str:
@@ -104,7 +113,7 @@ def pass_page(head, foot, T) -> str:
 <li>景點原價依官方與旅遊平台公告整理（整理日 {e(data["updated"])}），票價、免費條件與營業時間可能調整，出發前請以官方網站為準。</li>
 <li>只列出常見熱門景點，不是完整清單。匯率可自行修改。</li></ul></div>
 <script>window.PASS_DATA = {json.dumps(data, ensure_ascii=False)};</script>
-<script src="{rel}tools.js"></script>""" + foot(rel)
+<script src="{rel}tools.js?v={V}"></script>""" + foot(rel)
 
 
 def build(write, docs: pathlib.Path, head, foot, T):

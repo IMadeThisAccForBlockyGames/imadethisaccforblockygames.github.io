@@ -258,3 +258,11 @@ body{top:0!important}
 .pt{flex-shrink:0;width:92px;font-weight:700;color:var(--accent);font-size:.88rem}
 .plan b{font-size:1rem}.plan p{margin:2px 0 0;font-size:.88rem;color:var(--sub)}
 .tips li{margin:6px 0}
+
+/* 手機版標題列：品牌名縮短、導覽可橫向捲動 */
+header.site nav{display:flex;align-items:center;overflow-x:auto;scrollbar-width:none}
+header.site nav::-webkit-scrollbar{display:none}
+@media (max-width:560px){
+  .brand span{display:none}.brand .pig{width:38px;height:32px}
+  header.site .wrap{gap:6px}header nav a{margin-left:12px;white-space:nowrap}
+}
