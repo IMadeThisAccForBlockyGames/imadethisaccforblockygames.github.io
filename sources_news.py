@@ -84,7 +84,7 @@ def _item(r: dict, name: str, cat: str, helpers) -> dict:
         "icon": helpers.find_icon(t, cat),
         "price": "$" + (pm.group(1) or pm.group(2)).replace(",", "") if pm else None,
         "valid": f"{rm.group(1)}–{rm.group(2)}" if rm else "效期未標示",
-        "notes": [f"來源：{r['source']}"] if r["source"] else [],
+        "notes": [],
         "codes": [], "link": r["link"], "ptt": None, "push": 0, "board": "",
         "posted": r["when"].astimezone(helpers.TZ).strftime("%m/%d %H:%M"),
     }

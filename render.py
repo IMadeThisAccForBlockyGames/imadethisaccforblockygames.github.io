@@ -151,7 +151,7 @@ def _links(it: dict) -> str:
 
 
 def card(it: dict, big: bool = False, row: bool = False) -> str:
-    notes = it.get("notes", [])
+    notes = [n for n in it.get("notes", []) if not n.startswith("來源：")]
     desc = f'<p class="desc">{e(notes[0])}</p>' if notes else ""
     more = "".join(f'<p class="more">{e(n)}</p>' for n in notes[1:])
     codes = "".join(f'<span class="codebox"><code>{e(c)}</code><button class="code" data-code="{e(c)}">複製</button></span>'
