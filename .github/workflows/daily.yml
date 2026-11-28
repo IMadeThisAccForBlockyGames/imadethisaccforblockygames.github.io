@@ -3,6 +3,15 @@ name: 每日好康懶人包
 on:
   schedule:
     - cron: "5 9 * * *"   # 每天台北時間 17:05
+  push:                    # 程式或設定一更新就自動重跑（機器人的 docs 提交不會觸發）
+    branches: [main]
+    paths:
+      - "*.py"
+      - "daily_tasks.json"
+      - "requirements.txt"
+      - "docs/style.css"
+      - "docs/app.js"
+      - ".github/workflows/**"
   workflow_dispatch:
     inputs:
       date:
@@ -41,4 +50,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs
           git diff --cached --quiet || git commit -m "每日更新 $(TZ=Asia/Taipei date +%F)"
+          git pull --rebase -X theirs origin main || true
+          python render.py
+          git add docs
+          git diff --cached --quiet || git commit -m "重新產生網頁"
           git push
