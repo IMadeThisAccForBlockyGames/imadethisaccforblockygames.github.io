@@ -2,19 +2,20 @@
  "date": "2026-11-27",
  "start": "11/26 17:00",
  "end": "11/27 17:00",
- "scanned": 12,
- "count": 27,
+ "scanned": 14,
+ "count": 58,
  "ptt_count": 6,
- "news_count": 21,
+ "news_count": 52,
  "sections": {
   "picks": [
    {
     "title": "Line逛逛領卷買美式咖啡$9",
     "tag": "情報",
     "category": "sales",
-    "store": "LINE",
+    "store": "LINE 逛逛",
     "icon": "☕",
     "price": "$9",
+    "orig": null,
     "valid": "效期未標示",
     "notes": [
      "13：00 美式咖啡再開放了 ~"
@@ -33,6 +34,7 @@
     "store": "酷澎",
     "icon": "🧋",
     "price": "$42",
+    "orig": null,
     "valid": "效期未標示",
     "notes": [
      "今天逛酷澎發現新東陽的盒裝鳳梨酥價格還滿便宜的，原價兩盒130元，目前特價84元，",
@@ -42,13 +44,13 @@
     "codes": [],
     "link": null,
     "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1795756955.A.48F.html",
-    "push": 35,
+    "push": 36,
     "board": "Lifeismoney",
     "posted": "11/27 13:22"
    },
    {
     "title": "大全聯投票日撒優惠！高麗菜65元、青江菜39元　羊肉爐特價209元",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "sales",
     "store": "全聯",
     "icon": "🛍️",
@@ -66,7 +68,7 @@
    },
    {
     "title": "大全聯「青江菜、小白菜」特價39元　鍋底、火鍋料新品優惠",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "sales",
     "store": "全聯",
     "icon": "🥩",
@@ -86,7 +88,7 @@
   "coupons": [
    {
     "title": "迎歲末備禮潮PChome 24h購物1212年終盛典登場電視、冰箱搜尋量週增雙位數聚焦「旗艦3C、家事救星、居家紓壓」三大尾牙選購提案超值優惠18折起領神券最高折1,212元、單筆滿12元登記送12% 聯名卡享最高9,500 P幣回饋- 消費新聞- PChome Online 新聞",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "coupons",
     "store": "PChome",
     "icon": "📱",
@@ -104,7 +106,7 @@
    },
    {
     "title": "2026蝦皮刷卡攻略》15張信用卡推薦，購物最高享10%回饋！",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "coupons",
     "store": "蝦皮",
     "icon": "💳",
@@ -119,6 +121,348 @@
     "push": 0,
     "board": "",
     "posted": "11/27 16:21"
+   },
+   {
+    "title": "蝦皮購物「12.12 狂歡生日慶」暖身開跑！「生日賓果」天天領號碼連線拿 999 元優惠券",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "蝦皮",
+    "icon": "🧧",
+    "price": "$999",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：T客邦"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSnJMSVF0NUdYNllVenpxUXZNWkRVWk1zUXR3VWNkTEN5a2tFekU5S3BaaVB2NGliUmlYUW5fNllzS0xHQ3B3RHpZNklQaEo1MFdjTFZndXZXYXEydjZYTThMVnVwMXAyT0lwX21EbnpiUjZ2dkxtRnEwUi1qVk1lNUlvWQ?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:45"
+   },
+   {
+    "title": "LINE Pay全支付輸了！台灣人最愛電子支付是它「738萬人都在用」：通路多好操作、 回饋很省錢",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "LINE Pay",
+    "icon": "💳",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：Storm.mg"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YVV9mQTFUbTZINEJRSzNnay14TVZTY0lUOUwtenIzTkFjMTM2UW9jd1RzcjZVcVIzcExGaTM2bllZdml2V2o0T2F2U2NJa0U5?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 12:58"
+   },
+   {
+    "title": "好市多黑五700項優惠開搶！85吋電視、日本A4和牛輪番特價，黑鑽會員早1小時入場、新會員再領500元",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "好市多",
+    "icon": "🥩",
+    "price": "$500",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：WalkerLand 窩客島"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OZGdPQnB4VmtIeldtVkRpY3g5T0Y5dWVrdGpfZTNvSWpIdmhZbHhvZFROQnNXMTB3czZBWUFkekZUWk44a2NRbC1FR3c0WUFUSDZnLUFGbks4WnF5WGc?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:54"
+   },
+   {
+    "title": "台灣角川「2026 偶像盛典感謝祭」松菸快閃店12/11 起限時四日開啟應援- 遊戲新聞",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "信用卡",
+    "icon": "🧧",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：PChome Online 新聞"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbW1QUFhBa2JGVm1PTHZLcmE2VFZjUlFyNlExd21mTDNfUUlaQjJxOWZ4Mk05YWxiVW5ra01odnZuY2I2cVdkMGVWY2JpampxbVBkbU8yQWVvN0lpTXVJV2x1RWJEV1E2czF6eWVzM09RblBXbjRhc3llaThWdjJ4djlCdUY?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 14:51"
+   },
+   {
+    "title": "Hotels.com黑五專屬 中信LINE Pay卡訂房最高20%回饋",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "LINE Pay",
+    "icon": "💳",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：卡優新聞網"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HUklRb2JMVC1JdDFUZW5JRjl5Z1BDOEJJNDg3LVdYSUVlREZKUnNxalg0N0JyWjItd2N3OU9rbFVwcDBKeDdoUkcybVpheWZTWVQxSjFHeFozRUN4dmc?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 14:29"
+   },
+   {
+    "title": "token免費領！合肥高新區聯合科大訊飛發放“高新星火卡”！",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "優惠碼",
+    "icon": "🧧",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：人民网－安徽频道"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pcEVOaFJXZVdlZ2p1NGRua3oyQ01ZR29mV3NYd1Rkd0NuTHdkaHJ2LURwc2ZpMnAxZHp1eUYtekdpbjNESUJVRzAtaEF3SkI0UWFhVFB6M09nXzBWWWtqQlNUdkg3OE1WSlRkR3RpaW0?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:03"
+   },
+   {
+    "title": "領完貼圖秒封鎖沒用了！LINE免費貼圖新制11/30上路",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "LINE",
+    "icon": "🧧",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：中天新聞網"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90X0lRVVI5dXk5TDRsUG1Yb3Byd1FsMW5KUkdTTE5mZi1QdURybHpUMjJVWGg3VVpwZGY0Y1hxaEo5ZnF2QS1zYVRLRm50MmcyUHU4?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:28"
+   },
+   {
+    "title": "多家連鎖零售商「黑五免費贈禮」 這5家值得早起排隊",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "優惠碼",
+    "icon": "🧧",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：世界新聞網"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00VFJxSWJqZ2QzQS03Tl93WmN4ZnUtam5xdHpuQ0ZWT2d3YXc3MjZiY2V2SUU3c3VGcDRHNjh3anFNenhBT21LcF9iek5vUHJSZEkzdFQzZW1KS2g5RjJadS1n0gFnQVVfeXFMTm42WnJWVXFiWXo2TVU4ODl6UzF2Y3BQOWQ1RHVyUTVsSkhYeUttWmhkQWc4Q1JEMkV1aVB4akVMM3Y2emtXdXdNRVl1U2M2c2VNRDhOYXpmbjY1WEZZNDVwOHpNQjYxdw?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 14:20"
+   },
+   {
+    "title": "LINE新制將上路！領完免費貼圖「封鎖帳號」就不能用",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "LINE",
+    "icon": "🧧",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：東森新聞"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fTndac3pUQnV0eVRzUW5kbnR0M3ZkdkMwbnJMSHFfTFV1NUhna1FQUEVNbklxWU03WG5Ga0xNTmt1cnVmeFdUSjJvYmZteWFFZ1VFNQ?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 13:35"
+   },
+   {
+    "title": "福容大飯店花蓮店16週年慶 身分證對中這三碼住房3折起",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "旅遊",
+    "icon": "✈️",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：卡優新聞網"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wYnlZYS16NXZld2VCbmZFNm9LaVFMSFRxRDdaZjhHQkFMNE9rS2VTSlhrWGgtaVM2MzA5aG0yY3lQQ3dxaXB2QkkzMWxtUU1VT0x5ZS10TENKSGVn?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:05"
+   },
+   {
+    "title": "名古屋日航尚格酒店 樂天卡友住宿最高現折15%",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "旅遊",
+    "icon": "✈️",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：卡優新聞網"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00emtMSS12Z1JKRWZldExfNDE4eWpEQlFsZEMzOHFNU1Rkak1yVERvaEtfS19vVW5nUW5WUWNTektnLUJITW1NdGZNQVpvcENxNko1V0NVdTMwbVZ0MFE?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 14:29"
+   },
+   {
+    "title": "KKday刷樂天樂虎卡 滿萬現折1050元",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "KKday",
+    "icon": "✈️",
+    "price": "$1050",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：卡優新聞網"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2aWtlWXpVSkIwRzRjMFpVSngwUEJUVEdsY2RyZDdkclpsZklnMEVnX2NVY1FvRERMV2dWN2NzOUhFWWthVk9HTndIcE1IS1lqWG1ZZWV6eFhKV3luUlE?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 14:29"
+   },
+   {
+    "title": "快訊／好市多黑五第6波優惠搶先看　金條省3萬、除濕機特價",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "好市多",
+    "icon": "🧧",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：ETtoday新聞雲"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Hbi1iVndFcjdFY0EtWnlKSl9KZXNVazBHSDRrcDFyMWtWRFlhWlpsbEZLdThUX0ptNWFZc09EazkzNm5FZWRQM0E5eVYzbXBORkhDN1h2RWM4TktDQnfSAUtBVV95cUxOekNiMVVsRVluUkg1ajdJaTVOckZTckxVYmk5bHBnV25wQWhmMDFQTVRxUTh2WXNBQmxPWDNlVi1iU2xrZjUyWXBhOEE?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:27"
+   },
+   {
+    "title": "好市多黑五Day6省3萬！LG除濕機、黃金特價等到了　11/28優惠清單",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "好市多",
+    "icon": "🧧",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：NOWnews今日新聞"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Ydi02M1JCd0NUX2E2WXZHOVNydk1TX0dSTE9fQTJuLTFMaHp3UXNJNlBMM0owSzRzX0V0bXZQUl9aYVNJYThzSFdRannSAVJBVV95cUxPNUpBQUxqUGk5THRHNl85TlVpaTdqU0c0OUJxYUVyYWc0aWMxMVlBSWdRVUpTVTdlMUNnaUYydkRxSHU5SXpDcmNLZ01KRENmWjhR?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:18"
+   },
+   {
+    "title": "好市多黑五11/27優惠！LG空氣清淨機省3400元、洗地機現折1800元",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "好市多",
+    "icon": "🧧",
+    "price": "$3400",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：NOWnews今日新聞"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01N2RINGlpRDFUQ2kwSEZpbGZ2YWljTTlUN3V1WUNDYUF0dTMyQTVjTzFoVU1CZnZUYnlWZHVqMTVtTHNrWmhoMTN1UmPSAVJBVV95cUxOSFVydjRTTVdjOU50WUZsTk12dlVrcUtFN2V3MFVhbUhERVI4X25XT2xDNDYtYzlQZUxhNXgzTVZoNEsyLVNrUGg2S3E4dHhxcDRB?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 14:48"
+   },
+   {
+    "title": "4大超商「咖啡買1送1」陪你返鄉投票！ 飯糰、茶葉蛋備貨量翻倍",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "電影",
+    "icon": "☕",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：Yahoo新聞"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNc1FyX1NjYzFSQlBIM19oeklaU0pTS0VUNWtDcE9FbXlwSGlrSDBOQ1E4cTZnT1NZTVdwVHNtVEoxSlJvMkI0c1VyQ2FhenBMNXZ2MmxOWnRNM1VEaHZ4NE5VOTBSd1NJLUI4Zzl4V09rcV9QbzNhLTVNNk1qZ2VVUmp1c3BNRC1hSmUwZjlJalNhMElfWTk2eEV6VFJubzVZUE5zbFI0ZWVZNUV3VHZmYkRyOW44QzRVX2FySDlrdTY5S2FfcU8zczA5MlRyVWhmV2J2eE91SGtpdTFrZkdfY3ZvNmhqLXVoVFZCSGhZeER0THIyb0xXUGV5NE03NTJqM1VnTUhqeXpyVXRQNXFHU0c5UzJwUnUyZVVhMWRUNm9qNjFFTzFROTVkR1ZWa0ltc3oySWpsTkR1SnpJVjEyRzBock1FZHBxYXRnNi1ja2NFMS1lcjM0RVpZejNEYXY2LXpaSWZtU2hNd2EzVFRpbQ?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 14:23"
+   },
+   {
+    "title": "老賴茶棧、紅茶老爹、成真咖啡買一送一！食尚玩家12月優惠18家，再抽住宿券",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "手搖飲",
+    "icon": "☕",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：食尚玩家"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EX0tqY2djLV96NkxwejhmYkplMWYwbnMzb003UDJoalpxRGw5TEl0M0s0UWprckxBMmhmb29FUkVxNkN1NHY4N202NFdFSFZzSUJCdg?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:00"
+   },
+   {
+    "title": "國旅住宿最高折2500元延至年底！12月加碼月月抽訂房折扣碼曝光- 生活新聞",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "抽獎",
+    "icon": "✈️",
+    "price": "$2500",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：PChome Online 新聞"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3hSTlFJWXFrTjUyM1hOYXVKRUlCZzNZd3JTazRxQlRtTEFSUWlyY3dpRmFYN0ljN2lrbzQ1RzJESnh1MkhMYnY1UlFXdFUwYTN0cllFRTRWX0l6cWJsdWNJb3hlWmI3cGM4cjc0NW11NTltWEZQYkQ3M1J5MG82M1liUl9ZNld2?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:37"
+   },
+   {
+    "title": "臺灣企銀線上信貸撥貸抽iPhone Duo　早鳥再享500元商品券",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "抽獎",
+    "icon": "📱",
+    "price": "$500",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：ETtoday新聞雲"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tdEFtSjFZeExfN1FKXzRtN2FZcmZoOXFUdjB3S2I2QnUzeFk5WUJTb0FKa3VINFF3eE00SHlIRi1IVWtMdFVVX3BkVdIBS0FVX3lxTE9tdEFtSjFZeExfN1FKXzRtN2FZcmZoOXFUdjB3S2I2QnUzeFk5WUJTb0FKa3VINFF3eE00SHlIRi1IVWtMdFVVX3BkVQ?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:04"
    }
   ],
   "sales": [
@@ -129,6 +473,7 @@
     "store": "LINE",
     "icon": "🛍️",
     "price": null,
+    "orig": null,
     "valid": "效期未標示",
     "notes": [
      "大樹藥局如果有加入Line會員的，可以免費拿2027月曆跟桌曆各一份。",
@@ -149,6 +494,7 @@
     "store": "全家",
     "icon": "🛍️",
     "price": null,
+    "orig": null,
     "valid": "效期未標示",
     "notes": [
      "三件699",
@@ -166,9 +512,10 @@
     "title": "line禮物12-10（分眾）",
     "tag": "情報",
     "category": "sales",
-    "store": "LINE",
+    "store": "LINE 禮物",
     "icon": "🛍️",
     "price": null,
+    "orig": null,
     "valid": "效期未標示",
     "notes": [
      "今天又看到line禮物多了張優惠券，12-10",
@@ -189,6 +536,7 @@
     "store": "蝦皮",
     "icon": "🛍️",
     "price": null,
+    "orig": null,
     "valid": "效期未標示",
     "notes": [
      "好韌真一百抽十二包90、小白兔手握十入70、貼式30入209，都是65折。",
@@ -198,13 +546,13 @@
     "codes": [],
     "link": null,
     "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1795755596.A.135.html",
-    "push": 9,
+    "push": 10,
     "board": "Lifeismoney",
     "posted": "11/27 12:59"
    },
    {
     "title": "王品集團外送火鍋季登場！Uber Eats、全聯聯手 指定鍋物買一送一、8折優惠",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "sales",
     "store": "全聯",
     "icon": "🥩",
@@ -222,7 +570,7 @@
    },
    {
     "title": "好市多黑五首個周末最高省3萬！LG除濕機折3400元優惠清單一次看- 生活",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "sales",
     "store": "好市多",
     "icon": "🛍️",
@@ -240,7 +588,7 @@
    },
    {
     "title": "好市多黑五第六波優惠出爐！金條現省3萬 除濕機、空氣清淨機都下殺",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "sales",
     "store": "好市多",
     "icon": "🛍️",
@@ -258,7 +606,7 @@
    },
    {
     "title": "【快訊／好市多黑五第6波優惠搶先看 金條省3萬、除濕機省3400元】 想去逛逛ㄌ！！！！ （#豬頭皮）",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "sales",
     "store": "好市多",
     "icon": "🛍️",
@@ -276,7 +624,7 @@
    },
    {
     "title": "1蚊掃貨咁抵？IKEA黑五激減低至4折",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "sales",
     "store": "IKEA",
     "icon": "🛍️",
@@ -294,7 +642,7 @@
    },
    {
     "title": "IKEA優惠︱IKEA限時5日Black Friday優惠！ 1蚊1隻碗傢俬/家品/易潔鑊低至4折",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "sales",
     "store": "IKEA",
     "icon": "🛍️",
@@ -312,7 +660,7 @@
    },
    {
     "title": "４大超商週末優惠！咖啡買11送11、霜淇淋第２支６元，7-11推潮牌聯名",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "sales",
     "store": "7-ELEVEN",
     "icon": "☕",
@@ -330,7 +678,7 @@
    },
    {
     "title": "7-Eleven x Sanrio「Re-Play經典回憶」懷舊復古系列第2彈率先開箱全系列公開+換購方法| 著數優惠",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "sales",
     "store": "7-ELEVEN",
     "icon": "🛍️",
@@ -348,7 +696,7 @@
    },
    {
     "title": "OKmart年終購物節 指定商品第2件6折",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "sales",
     "store": "OK超商",
     "icon": "🛍️",
@@ -366,7 +714,7 @@
    },
    {
     "title": "麥當勞霸牛堡169元回歸！藍莓雙餡派50元變色杯限時開賣- 生活新聞",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "sales",
     "store": "麥當勞",
     "icon": "🍔",
@@ -384,7 +732,7 @@
    },
    {
     "title": "麥當勞霸牛堡、藍莓雙餡派限時回歸！攜手台灣藝術家推4款限定變色杯",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "sales",
     "store": "麥當勞",
     "icon": "🍔",
@@ -402,7 +750,7 @@
    },
    {
     "title": "週末優惠TOP17！三商炸雞買５送５、小人國299元玩樂園，麥當勞買一送一",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "sales",
     "store": "麥當勞",
     "icon": "🍔",
@@ -420,7 +768,7 @@
    },
    {
     "title": "不用買肯德基！量販店15元平價蛋撻熱銷 60公分新品只要168元",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "sales",
     "store": "肯德基",
     "icon": "🍔",
@@ -438,7 +786,7 @@
    },
    {
     "title": "KFC12月「肯！抵DEAL」時間表！炸雞餐買一送一/$50六件雞/$52分享桶",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "sales",
     "store": "肯德基",
     "icon": "🍔",
@@ -456,7 +804,7 @@
    },
    {
     "title": "「星巴克買1送1」11/30今天快閃1天，週一好友分享日星巴克大杯飲料免費多一杯",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "sales",
     "store": "星巴克",
     "icon": "☕",
@@ -474,7 +822,7 @@
    },
    {
     "title": "綠緞帶造型萌度炸裂！星巴克 X Hello Kitty 第2波聖誕聯名12月2日甜美開搶，限量玩偶、托特包與多款隨行杯引爆粉絲暴動！",
-    "tag": "賣場",
+    "tag": "新聞",
     "category": "sales",
     "store": "星巴克",
     "icon": "☕",
@@ -491,31 +839,250 @@
     "posted": "11/27 14:58"
    },
    {
-    "title": "必勝客創辦人逝世享壽95歲！當年靠600元起家 1招打造全球披薩帝國",
-    "tag": "賣場",
+    "title": "買一送一！12月生日優惠餐廳：飯店吃到飽免費、西堤、夏慕尼、饗饗、島語都有壽星優惠",
+    "tag": "新聞",
     "category": "sales",
-    "store": "必勝客",
-    "icon": "🍕",
-    "price": "$600",
+    "store": "手搖飲",
+    "icon": "🥩",
+    "price": null,
     "valid": "效期未標示",
     "notes": [
-     "來源：鏡新聞"
+     "來源：BEAUTY美人圈"
     ],
     "codes": [],
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrU1BSRGpJdF9LSU9UVjhSaHF3bVAtMTNZb01MVVJHcHpVRTZvbm5VV1JkQXR5Z0E1aTg3R042ckI5R3VXdk40Y2oyWUJtNmdOR1QzaXRQemVHeEk?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sbzhfY0tTTEstMU1fLVBIeEVLcmZDQnRWZF93aFJBemtTcGZrTWxxQUdjN0xXcDF1YzZ2NFVLcWMxOGU0Q05sYmlzd2VNc2VFV3fSAVJBVV95cUxNbG84X2NLU0xLLTFNXy1QSHhFS3JmQ0J0VmRfd2hSQXprU3Bma01scUFHYzdMV3AxdWM2djRVS3FjMThlNENObGJpc3dlTXNlRVd3?oc=5",
     "ptt": null,
     "push": 0,
     "board": "",
-    "posted": "11/27 12:01"
+    "posted": "11/27 15:35"
+   },
+   {
+    "title": "帝都酒店自助餐買一送一！人均$199起任食生蠔／龍蝦／日本和牛鐵板燒",
+    "tag": "新聞",
+    "category": "sales",
+    "store": "咖啡",
+    "icon": "🥩",
+    "price": "$199",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：U Food"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQNm1JSEk3RmlGMHJvcUdEcXFVVUNHOTV3cTBwaDAyaXRjWEJDUkt1MzZLRW5Vb1Ffd1dYNXlHOExzMEs4SmhWRVl5WXh4MkpRbkI5QzhVSm1rVkU4Ylh2Qk8ydHpuMEJZbkViY0lQd045TTRyQW1icEFLYUo2RFhBM3lKUDd1azFTZ2w3U2x5ckMzQzVfNWlKVDdydnJFTzdYSDRCRG03VXB4SWpvbGhrekRaOXU1T0puUXdTamZsbFhrWXp5ZnlpODRjd2tMNEJ1RWJoVU5jRUFlVG0xZndORnByWXFGY0poYVhrQmVfTHdGZXM0eEJCYmh6bXVmd0dRaWJQb3U5aFAyMld3bGVLTzJmQTEtT1BJbFBENWhHWVdoSUJRZDJNYUZBVU9XdUZ6ckIyU21sbmF5cVVOODhITHQ1MVJQNTFKeHpkcDdVTDZHLXFrcWJ1WVFqUG56WHFBSnRfbmRDdkFBaHExdVNXRlA1NzhjSzlFZFRBLTRTNUptYV9RNlFOV0NVbGp6WkpFWUVidWpHMnZzRnlZZXR5OWNyWUFNeGZSODFaR1hHSWpVbk5tWWtpYzdDNnVxVTF4U0FUNmIyWWtfYzBTTjRldmxDRVV3NEl6bGhNMFFVaGE1bTNzYUxESmhScTFoLXlwRURxcDBydw?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:32"
+   },
+   {
+    "title": "著數優惠｜KFC 12 月蛋沙律貝果買一送一、$39 脆雞盒及 $52 分享桶…（30/11－31/12）",
+    "tag": "新聞",
+    "category": "sales",
+    "store": "肯德基",
+    "icon": "🛍️",
+    "price": "$39",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：KONGGOK"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lQ0FSU1hqeVcyVXg3Y1hkZWtFdmV6M01mNWNtbXFuMGJUOXhDbUlVN21sa1h1Mm9jdHdwNzktbXlrUF9JYUVmZ01oWUhaXzZMTXpJR3hDd1Fld2pfcjUyUkk4ajZKdU1LTzV5NGJZUQ?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:10"
+   },
+   {
+    "title": "黑五好康！三星S26+現賺近萬iPhone又降價",
+    "tag": "新聞",
+    "category": "sales",
+    "store": "咖啡",
+    "icon": "📱",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：鏡週刊Mirror Media"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYNDI5RDRZckY4NXBZX0RzUngwcXEyUjJtRHZmMmV4MG1NZ0FvWlgxMlJfdXBVdGoyN0lFcHVNWmotZ092UGhGTVV5bnBZOWZBbHk1NFdVUzluTmpD?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:53"
+   },
+   {
+    "title": "聖誕自助餐優惠丨九龍酒店倚窗閣蟹逅海洋買一送一！人均$455起食雪花蟹腳/三點蟹+北歐冬日聖誕除夕優惠",
+    "tag": "新聞",
+    "category": "sales",
+    "store": "咖啡",
+    "icon": "🛍️",
+    "price": "$455",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：Yahoo"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQVDBFNlhfV0dPUTNuMUdCTDEyY3UyTGRQdWIzb1JrWmFWNXE5UEl6RDZFVk96MmptNU4wWjhBUXlpaWVXOC02bWo4ZUtXS2JZRXAxUkM3MDZqcGJBODV3N3M3dnlfRXBVQzZRLUVJWFNtQ3l1b1F3S3pKWTVTc095WW1NWm5IWXZEb1BHa2p3NmdNMTM5OVJvb0VaR1NyY19ZMmQtTU1XaHdja3FsYVVDV1BpMTI0U0xIa0R2eklmcjNlUGtzYlZLS1gteFdZWnRwbnFxOXp4TWRZVTFmbVFVWHlKQzRsb0JuTnNGT1BLWUlxZktpc1N6M0hnb2NEY2RlSTVNV2xXSEpzaFNVb29vTkJlX1VicjZxYktlWUxjd3lhX0hQV2pvb0ptTWdTaGZHc29rem9Wd3FVbWhiVTRXZi1KRnhvR0lqbmYwV05RVjRBcGZvRDkzWlBuVElSMXZmLTlWbHh6a3c2UTNZTGxyNnZRNXRPd2IyTWtpTXQtMkk4dDVwVHBXNHlMcURYODNncHdnOHB6MUxaSG92ZFR4QjYyWjJlRlJLeHB1U29jR3pUcjZ3a2lRS25VNFJ2bGRTSWd1QldSX0tnSzdzSzZieUtUWkx0NnNDNVVZSA?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:36"
+   },
+   {
+    "title": "自助餐優惠丨利東集團點心片皮鴨放題HK$88起！PayMe週送鮑魚灌湯餃及大閘蟹",
+    "tag": "新聞",
+    "category": "sales",
+    "store": "餐廳",
+    "icon": "🛍️",
+    "price": "$88",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：Yahoo"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxOQWd1d2xFQ2dQOHQzbkxjMURua3JySWM5ZllRTlJ3cGR3OGk3dXpkVVdWMVdWQzA0NjNYVUFudnVUdkx6MXNfTHlsUWNPSHlCQXFDaGNkSGJ4N0RYOTl6ay00ZDA0MTJGcEoyMDUweEM4MnotM1JsTGFZclp1VEJhOEZZbjhDdi1FSWRhUGpUVW1ReFVoMUJjczhrZlpLcjVrWVdRUHRPd0FWbEpuUllhcmRQYTByaEcyRGVZSjZFM0pTZWZDaHVtN0plckZ0SFVNb0lKX1ZVTGR6dlBWWnhMaHpZamFpaUJqUlpQeHdvSFNObHR0ck1GSkM2MFktakxHdTNITEVDTG1rUzV1NWkzbjdHWERZUUJ4bGNqZXhMamV4azJ5UHRCNHcwbzJib3QyWnZfdjdFUmFpejVOajJtTDBjVlBsdmJ2VDgzTkxuZWpoSlhoQ3E5N3NzSGxrVHhrSmh3eGtnNWV6UkFaWlVXUjV1WVdhOFpyUF9oVHJnZXFVdTk1Y3JPRkNvWG9iN1FYS0FTbXlZQ0tqeUdxckg1MHAyeTExRHh2WFJmal9sZDJaR0VmR0tFSkd4MFA1Zw?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:10"
+   },
+   {
+    "title": "高雄冬季旅展郵輪優惠來了！探索星號寒假航程最低每人每晚3795元起",
+    "tag": "新聞",
+    "category": "sales",
+    "store": "餐廳",
+    "icon": "🛍️",
+    "price": "$3795",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：LIFE 生活網"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNekU2Nk5ka1VDc1VyNm1GTDNRV3ZMUDdnYk52RHVsZVhKYk1mTUZMX3ZYLWVjWUxBTkFDWFdPWTVvV3h6eXlGWXdOSHh6d1lSOEExRWowbVN6LU9qQ0t5T1BGTnVCaGZ1UEFjNkFQOEx1VzVyS1hId3RZWUFJZFJSVUt2Mk9kODJMWlFPeXE2UHhfSHhiWm1CN2gtUERKdnd5cEhBdHZUR3RQN2dhZTFadGRaaE50YjFsOGZkTWNfV2VEeURNN08xcnlHQm5ZNlZXOEpsUTRLMXJOZWFvVDBzMWpJRUhidzFfM1lKbFExcUFTS29qNkpYenpJR2FBN3FUaUVHYXhtYXkxXzRvQmpycGZjcm1udkFhQ0p5cTBSc2Z2aTFLb1FIV0NjdGswU2NSTVJ2SkNnenZkRWcxWFN0S3VKRVJ2Q2U2eG5XdWtndC1nT2pwenhXS1I4WjFWLVFuR0xJam9UWGUxNkVkcU5ZTl9jZVFFdG40SkV4c3ZSMmd0dHVp?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:05"
+   },
+   {
+    "title": "添好運「港點吃到飽」12月開放訂位！北中南５門市限定，699元起無限續點",
+    "tag": "新聞",
+    "category": "sales",
+    "store": "餐廳",
+    "icon": "🥩",
+    "price": "$699",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：食尚玩家"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hTWcyZnJqSWdWdkUwb2FWTEhGUFVpQldKSG02YkhmbE9vOTJCQ2tvd1Y5SE5Ud2F1a2V1YTlNcFJVdTJRWXh5aUJTa2FGNVh6U0R3Nw?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:00"
+   },
+   {
+    "title": "聖誕自助餐2026｜港島香格里拉cafe TOO快閃優惠低至買二送二！$394起歎魚子醬、大拖羅、鴨肝、龍蝦、和牛",
+    "tag": "新聞",
+    "category": "sales",
+    "store": "餐廳",
+    "icon": "🥩",
+    "price": "$394",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：etnet 經濟通"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxQcDZMZTJ3Ym9HTWMyUUsyVGxBdnFsMUxadU5Lbk5sUU9yYlFyQTJlVllNUjlITmdHclh1WGVnV3Jwcjc3ME1iQ044MTNXYVZVUzU2RFU5TFUyUWsxRnN1MDlWUVBsYkZQdzNPRF9SQ2F5RXlhWGZic2hOcWsxZkRaZWw4WTN6c1VxdU9wbUpBR25JTHJsY1pQdU5wNnZsTEI3T1BMNUZuaXU0ZTZMbENzNzZhbnBKZGJEanptaTZqMHVnczlQU0pvM3JBd1R0Sko0bTlvU0pSZFNqUWhxUG1GbVRKb3k0TmZheFVWN2Rlbkp3RF9pbm9FZHFSSV80R3B1R2tMNDd5QktOUmtSalgtXzhTMnAxOEJDSFlUZ3dzdXA0UGZEQkxsR0lRMDdVOGlwcWdzWVNmMTd6ci05WFlaaUFkdy1KeTJqTGJnazlUaU5GRnl0U0l6T2JPcVU1aFljX2NwdkVUaW0zREJ3bzhmc0swdEgxVjR2V3RqcmtGTmZhRkNGdW9OT2d0ZFJUSDl0Q3Q1V2t1NHdDN3FsUHNuMWhYNzkyMlBUR3ptLWQzbDlHR2RYcER0WV9Yd09RRElTRzdqeGtYb2lQYUFQb1BsUHEyS2pXNVJ5c3habTRGT1ZqaThPQThsM2tJVjljc2N5ZGZ4ZF80blRmdlJHUU0ydnBHcC11LVU4aDJwSjQ2RnFPblNTQXEwY3k0NWVraXpsdXd2QUdRVng4TnNxVTZPS05ibGtNVjVzY1VNdFZxd3Y4MV95SnBKSmtZY092NFlrTWhJdy1mS3YwakRwTmVXejRB?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 14:12"
+   },
+   {
+    "title": "黑五遇上旗艦首賣！小米18 Pro容量免費升級 三星S26+現賺近萬元",
+    "tag": "新聞",
+    "category": "sales",
+    "store": "網購",
+    "icon": "🛍️",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：ePrice.TW"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xUEo4TkxESlloTFRFdUlINkh3c3NrbG1PZGRwaE42TVE2eHZucEJjeUxxU1JtemREcXNuUUxOcFE2YUhIWHFVQWkyU256SWRjcVRBZG1UMGlHRFpsMFRrVDJ3?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:18"
+   },
+   {
+    "title": "惠康優惠｜冬日火鍋食材限時特價！安格斯肥牛／北海道急凍帶子限時一星期",
+    "tag": "新聞",
+    "category": "sales",
+    "store": "網購",
+    "icon": "🥩",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：U Food"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxNbUtTV3lTTl9GSl83cVM5MDN1bVpUV042ci1ONW9SbkJLSFdIODg2VnVrMTBPU3ZiT2hWQXo0b2lsQTdnLTR4QzZxcDNjeUJjQjRYY0JGUkJnQjR6eFFINS11Z05taVJlWkRIUUlZUDU0NDZaa0VybnBKRkt1VXJWdWhZeVJXNHI5ZzcxSndid2l0TUttdzdnaVloUzY4Y0FGd2Z1ZHpGN1NqMlFYTDdsYXNQVFJZU09BOENOMndoZGxmVGtDcHZ5UVI1RFRsSUdPaE1mY1lrcHBvck82d1hOVmU4V0t6cGxFWjN2T3lDT3lTWGVQVWtHSXVPazlLSUdzdWZvTHYtcDM4U1FRR2xGeXdoY01LZDNRNm4wbzR4dlJRTGxBXzhZSnR2eXRZcHBGcXlrZUNRYzU2R18tc01HZnFqZ3loNW1vd252Y2tpTVJraWlTVVBfdHdVNnF5VzZiQ211VWU4WlZCQVYwSXozU1lHVFJwLUt3c0M4TVRVeDIzZnJqS3hpY1VzdENRbkxialQyb29mT3RReS00WUdRMEhXNldRbDQyT1NMS2xmbXM4M2lqQVRfTjZGQW9BTEg0SHRQZjA5alc0cWdDdnRzOFNkeloxME9zZlE?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 14:14"
    }
   ],
-  "draws": []
+  "draws": [
+   {
+    "title": "維爾滋歲末祭12月開跑 買寵糧登錄發票抽首爾機票 | 楊艾喬 | 地方新聞",
+    "tag": "新聞",
+    "category": "draws",
+    "store": "抽獎",
+    "icon": "✈️",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：Storm.mg"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1URGtMSlFONFpJWmpMQ1ljSDF4S1RzZDhJemlzcEp5TTg4LUdsU1R6WklpWHVady1Mc3NFTW0wUkl4NF9LZHBva013R2hqUQ?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 16:50"
+   },
+   {
+    "title": "參山處跑水求財線套票 新款金雞喔熊免費扭",
+    "tag": "新聞",
+    "category": "draws",
+    "store": "抽獎",
+    "icon": "🎟️",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "來源：台灣好新聞"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPN2NWaVNpSWtDb2FTV2dQaHJrNDgwVURNR3NqMUNPbkxDaUpXYU50Z2wwcUZzX1FVU3NCYnEyZklMV2dyR3dCdzJhdzRjTjROdnB0X1R5NkJQczhudFVDdE93QmFMUlh2TWQteVBWOGM0aVBvQkEzc2gxSmIzcDZtUEprc0ZoTDVLQXFQOTRqSHE0YzZrNG5Ibl9CZU9xVTRUUmR3aUdLbUpma0RyRWVCMWRXUkZtQ1JnQUI1OW1CY0NvZ0s0ZDBNQ3FKcGFaMGRPRXdoWjl2eHZZSjlFZmNPdGE4ajRJRldfR2lPenpHVWVpMGZYd1gxSDcyRHU3NWNHa3ctY0Y0UGRHU1pVaEowSUJ1VHo3b2JWVnM5VHpkcDV6N0JRd29iOUszblBPVWNDdXJBMTZn?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:29"
+   }
+  ]
  },
  "boards": [
   "Lifeismoney",
   "e-coupon",
   "CVS",
-  "MobilePay"
+  "MobilePay",
+  "creditcard",
+  "fastfood"
  ],
- "generated_at": "2026-11-28T10:46:41+08:00"
+ "generated_at": "2026-11-28T12:22:31+08:00"
 }
