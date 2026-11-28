@@ -22,7 +22,7 @@ from bs4 import BeautifulSoup
 
 TZ = dt.timezone(dt.timedelta(hours=8))
 BASE = "https://www.ptt.cc"
-BOARDS = [b.strip() for b in os.environ.get("PTT_BOARDS", "Lifeismoney,e-coupon,CVS,MobilePay").split(",") if b.strip()]
+BOARDS = [b.strip() for b in os.environ.get("PTT_BOARDS", "Lifeismoney,e-coupon,CVS,MobilePay,creditcard,fastfood").split(",") if b.strip()]
 ROOT = pathlib.Path(__file__).resolve().parent
 DATA = ROOT / "docs" / "data"
 MAX_PAGES = 40          # 最多往回翻幾頁列表
@@ -115,11 +115,14 @@ STORES = [
     ("必勝客", r"必勝客"), ("達美樂", r"達美樂"), ("星巴克", r"星巴克|starbucks"),
     ("路易莎", r"路易莎"), ("85度C", r"85度C|85°C"), ("cama", r"cama"),
     ("foodpanda", r"foodpanda|熊貓"), ("Uber Eats", r"uber ?eats"), ("LINE", r"LINE"),
-    ("街口", r"街口"), ("全支付", r"全支付"), ("悠遊付", r"悠遊付"), ("台灣Pay", r"台灣Pay"),
+    ("全支付", r"全支付"), ("悠遊付", r"悠遊付"), ("台灣Pay", r"台灣Pay"),
     ("KKday", r"kkday"), ("Klook", r"klook"), ("Trip.com", r"trip\.com|攜程"),
     ("康是美", r"康是美"), ("屈臣氏", r"屈臣氏"), ("寶雅", r"寶雅"), ("IKEA", r"ikea"),
     ("大創", r"大創|daiso"), ("LOPIA", r"lopia"), ("迪卡儂", r"迪卡儂"),
-    ("大潤發", r"大潤發"), ("愛買", r"愛買"), ("美廉社", r"美廉社"),
+    ("大潤發", r"大潤發"), ("街口", r"街口"), ("全盈支付", r"全盈"), ("LINE Pay", r"LINE ?Pay"),
+    ("Agoda", r"agoda"), ("威秀", r"威秀"), ("秀泰", r"秀泰"), ("國賓", r"國賓影城"),
+    ("50嵐", r"50嵐"), ("清心", r"清心福全"), ("可不可", r"可不可"), ("迷客夏", r"迷客夏"), ("CoCo", r"CoCo都可"),
+    ("先喝道", r"先喝道"), ("拿坡里", r"拿坡里"), ("21世紀", r"21世紀|21Plus"), ("丹丹", r"丹丹"), ("愛買", r"愛買"), ("美廉社", r"美廉社"),
 ]
 DOMAINS = {
     "coupa.ng": "酷澎", "coupang.com": "酷澎", "shopee": "蝦皮", "momoshop": "momo",

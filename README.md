@@ -27,4 +27,6 @@
 ## 調整
 - `scraper.py` 的 `STORES`／`ICONS`／`DRAW_RE`／`COUPON_RE` 可自行增加店家、圖示與分類關鍵字。
 - `sources_news.py` 的 `RETAILERS` 可增減賣場；`NEWS_PER_STORE` 控制每家最多幾則（預設 3）；`NEWS=0` 可關閉。
+- `sources_news.py` 的 `TOPIC_QUERIES` 是主題搜尋（行動支付、信用卡、旅遊、外送、手搖飲、抽獎、問卷…），可自行增減；`NEWS_PER_TOPIC` 控制每個主題最多幾則（預設 4）。
+- `daily_tasks.json` 是「📌 每日固定好康」清單（顯示在抽獎區最上方），可自行增減。
 - 環境變數 `PTT_BOARDS`（逗號分隔）可增減看板，例如 `Lifeismoney,e-coupon,CVS`。

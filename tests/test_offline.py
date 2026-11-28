@@ -57,6 +57,9 @@ def rss_xml(url):
                  f"<pubDate>{pub}</pubDate><source url='x'>經濟日報</source></item>"
                  f"<item><title>全聯舊活動特價 - 某報</title><link>https://news.example/4</link>"
                  f"<pubDate>{old}</pubDate><source url='x'>某報</source></item>")
+    if "街口 回饋" in q:
+        items = (f"<item><title>街口支付 週末加碼回饋10% - 數位時代</title><link>https://news.example/6</link>"
+                 f"<pubDate>{pub}</pubDate><source url='x'>數位時代</source></item>")
     if "麥當勞" in q:
         items = (f"<item><title>麥當勞App抽獎送大麥克 - 自由時報</title><link>https://news.example/5</link>"
                  f"<pubDate>{pub}</pubDate><source url='x'>自由時報</source></item>")
@@ -81,7 +84,7 @@ def main():
     s = data["sections"]
     assert data["scanned"] == 6, data["scanned"]          # 太舊的、置底的不算
     assert data["ptt_count"] == 5, data["ptt_count"]      # [問題] 被排除
-    assert data["news_count"] == 2, data["news_count"]    # 重複、非優惠、過期的新聞被排除
+    assert data["news_count"] == 3, data["news_count"]    # 重複、非優惠、過期的新聞被排除
     allitems = sum(s.values(), [])
     top = s["picks"][0]
     assert top["store"] == "頂呱呱" and top["price"] == "$449" and top["valid"] == "11/26–11/30", top
@@ -93,6 +96,8 @@ def main():
     assert px["price"] == "$199" and px["valid"] == "11/27–12/3" and px["ptt"] is None, px
     md = next(i for i in allitems if i["store"] == "麥當勞")
     assert md["category"] == "draws", md
+    jk = next(i for i in allitems if i["store"] == "街口")
+    assert jk["category"] == "coupons", jk
     cp = next(i for i in allitems if i["store"] == "酷澎")
     assert cp["link"].startswith("https://www.coupang.com") and cp["icon"] == "📱", cp
 
@@ -104,7 +109,7 @@ def main():
         (render.DATA / "2026-11-27.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
         render.main()
         page = (render.DOCS / "index.html").read_text(encoding="utf-8")
-        assert "11/27 好康懶人包" in page and "BF2026TW" in page and "活動新聞" in page
+        assert "每日固定好康" in page and "11/27 好康懶人包" in page and "BF2026TW" in page and "活動新聞" in page
         assert "2026-11-27/" in (render.DOCS / "calendar" / "index.html").read_text(encoding="utf-8")
         (pathlib.Path(__file__).parent / "preview.html").write_text(
             page, encoding="utf-8")

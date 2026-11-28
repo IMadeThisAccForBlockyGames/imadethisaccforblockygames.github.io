@@ -20,8 +20,30 @@ RETAILERS = [
     ("必勝客", "必勝客"), ("達美樂", "達美樂"), ("摩斯", "摩斯漢堡"), ("漢堡王", "漢堡王"),
 ]
 DEAL_WORDS = "優惠 OR 特價 OR 買一送一 OR 折扣 OR 限時 OR 免費"
+
+# 主題搜尋：(顯示標籤, 搜尋字串, 預設分類)。標籤只在標題認不出店家時使用。
+TOPIC_QUERIES = [
+    # 🧧 優惠券／回饋
+    ("LINE", "LINE POINTS 回饋 OR LINE禮物 優惠券 OR LINE購物 回饋", "coupons"),
+    ("行動支付", "街口 回饋 OR 全支付 回饋 OR 悠遊付 回饋 OR 台灣Pay 優惠 OR LINE Pay 優惠 OR 全盈支付 回饋", "coupons"),
+    ("信用卡", "信用卡 回饋 活動 OR 刷卡 回饋 加碼 OR 登錄 回饋", "coupons"),
+    ("優惠碼", "優惠碼 OR 折扣碼 OR 折價券 免費領", "coupons"),
+    ("旅遊", "KKday 優惠 OR Klook 優惠 OR Trip.com 優惠 OR Agoda 優惠 OR 機票 特價 OR 訂房 優惠", "coupons"),
+    ("外送", "foodpanda 優惠 OR Uber Eats 優惠 OR 外送 優惠碼", "coupons"),
+    ("電影", "電影 優惠 OR 影城 優惠 OR 電影票 特價", "coupons"),
+    # 🛍️ 限時特價
+    ("手搖飲", "手搖飲 買一送一 OR 飲料 買一送一 OR 第二杯半價", "sales"),
+    ("咖啡", "咖啡 買一送一 OR 咖啡 優惠 OR 拿鐵 買一送一", "sales"),
+    ("速食", "速食 優惠 OR 炸雞 買一送一 OR 披薩 優惠", "sales"),
+    ("餐廳", "吃到飽 優惠 OR 餐廳 優惠 OR 火鍋 優惠", "sales"),
+    ("網購", "網購 下殺 OR 限時 下殺 OR 雙12 優惠 OR 黑五 優惠", "sales"),
+    # 🎟️ 抽獎
+    ("抽獎", "抽獎 活動 OR 登錄 抽 OR 天天抽 OR 幸運轉盤", "draws"),
+    ("問卷", "填問卷 送 OR 問卷 抽", "draws"),
+]
 DEAL_RE = re.compile(r"優惠|特價|折|買.{0,2}送|免費|限時|券|回饋|下殺|半價|週年慶|黑五|福袋|抽|搶|好康|\$\d|\d+元")
 PER_STORE = int(os.environ.get("NEWS_PER_STORE", "3"))
+PER_TOPIC = int(os.environ.get("NEWS_PER_TOPIC", "4"))
 
 
 def rss_url(q: str) -> str:
@@ -51,6 +73,29 @@ def parse_rss(xml_text: str) -> list[dict]:
     return out
 
 
+def _item(r: dict, name: str, cat: str, helpers) -> dict:
+    t = r["title"]
+    pm = helpers.PRICE_RE.search(t)
+    rm = helpers.RANGE_RE.search(t)
+    return {
+        "title": t, "tag": "新聞", "category": cat, "store": name,
+        "icon": helpers.find_icon(t, cat),
+        "price": "$" + (pm.group(1) or pm.group(2)).replace(",", "") if pm else None,
+        "valid": f"{rm.group(1)}–{rm.group(2)}" if rm else "效期未標示",
+        "notes": [f"來源：{r['source']}"] if r["source"] else [],
+        "codes": [], "link": r["link"], "ptt": None, "push": 0, "board": "",
+        "posted": r["when"].astimezone(helpers.TZ).strftime("%m/%d %H:%M"),
+    }
+
+
+def classify(t: str, helpers, hint: str | None = None) -> str:
+    if re.search(helpers.DRAW_RE, t):
+        return "draws"
+    if re.search(helpers.COUPON_RE, t):
+        return "coupons"
+    return hint or "sales"
+
+
 def collect(get, start: dt.datetime, end: dt.datetime, helpers) -> list[dict]:
     """get: 抓網頁的函式；helpers: scraper 模組（共用分類、價格、圖示規則）。"""
     items, seen = [], set()
@@ -68,21 +113,27 @@ def collect(get, start: dt.datetime, end: dt.datetime, helpers) -> list[dict]:
             if not re.search(helpers.store_pattern(name), r["title"], re.I):
                 continue  # 標題沒提到這家，多半不相關
             seen.add(key)
-            t = r["title"]
-            cat = ("draws" if re.search(helpers.DRAW_RE, t)
-                   else "coupons" if re.search(helpers.COUPON_RE, t) else "sales")
-            pm = helpers.PRICE_RE.search(t)
-            rm = helpers.RANGE_RE.search(t)
-            items.append({
-                "title": t, "tag": "賣場", "category": cat, "store": name,
-                "icon": helpers.find_icon(t, cat),
-                "price": "$" + (pm.group(1) or pm.group(2)).replace(",", "") if pm else None,
-                "valid": f"{rm.group(1)}–{rm.group(2)}" if rm else "效期未標示",
-                "notes": [f"來源：{r['source']}"] if r["source"] else [],
-                "codes": [], "link": r["link"], "ptt": None, "push": 0, "board": "",
-                "posted": r["when"].astimezone(helpers.TZ).strftime("%m/%d %H:%M"),
-            })
+            items.append(_item(r, name, classify(r["title"], helpers), helpers))
             n += 1
             if n >= PER_STORE:
+                break
+
+    # 主題搜尋（行動支付、信用卡、旅遊、抽獎…）
+    for label, q, hint in TOPIC_QUERIES:
+        try:
+            rows = parse_rss(get(rss_url(q)))
+        except Exception as err:
+            print(f"news {label}: {err}", file=sys.stderr)
+            continue
+        n = 0
+        for r in sorted(rows, key=lambda r: r["when"], reverse=True):
+            key = re.sub(r"\W", "", r["title"])[:30]
+            if key in seen or not (start <= r["when"] < end) or not DEAL_RE.search(r["title"]):
+                continue
+            seen.add(key)
+            store = helpers.find_store(r["title"], None)
+            items.append(_item(r, label if store == "其他" else store, classify(r["title"], helpers, hint), helpers))
+            n += 1
+            if n >= PER_TOPIC:
                 break
     return items

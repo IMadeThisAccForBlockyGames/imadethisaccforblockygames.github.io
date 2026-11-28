@@ -133,6 +133,19 @@ def card(it: dict, big: bool = False) -> str:
 </div></article>"""
 
 
+def daily_box() -> str:
+    p = ROOT / "daily_tasks.json"
+    if not p.exists():
+        return ""
+    rows = []
+    for d in json.loads(p.read_text(encoding="utf-8")):
+        link = (f'<a href="{e(d["link"])}" target="_blank" rel="noopener nofollow">前往 ↗</a>'
+                if d.get("link") else '<span class="nolink">App 內</span>')
+        rows.append(f'<li><span class="di">{d["icon"]}</span><b>{e(d["store"])}</b> {e(d["title"])}'
+                    f'<small>{e(d["how"])}</small>{link}</li>')
+    return f'<div class="daily"><h3>📌 每日固定好康<small>每天都能做，別忘了</small></h3><ul>{"".join(rows)}</ul></div>'
+
+
 def edition_page(ed: dict, prev: str | None, nxt: str | None, rel: str, topics: list | None = None) -> str:
     d = dt.date.fromisoformat(ed["date"])
     secs = ed["sections"]
@@ -144,6 +157,8 @@ def edition_page(ed: dict, prev: str | None, nxt: str | None, rel: str, topics: 
         items = secs.get(k, [])
         cards = "".join(card(i, big=(k == "picks" and j == 0)) for j, i in enumerate(items)) \
             or '<p class="empty">這一區今天沒有新情報，明天再來看看 🐷</p>'
+        if k == "draws":
+            cards = daily_box() + cards
         body.append(f"""<section id="{k}" class="sec s-{k}">
 <h2><span class="no">{n:02d}</span><span class="t">{ic} {name}</span><small>{sub}</small><em>{len(items)} 則</em></h2>
 <div class="grid">{cards}</div></section>""")
