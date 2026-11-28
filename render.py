@@ -14,6 +14,7 @@ import html
 import json
 import os
 import pathlib
+import re
 import hashlib
 import shutil
 
@@ -107,10 +108,37 @@ def pager(prev: str | None, nxt: str | None, rel: str, cur: str) -> str:
     return f'<nav class="pager">{p}<a class="cal-btn" href="{rel}calendar/#m{cur[:7]}">📅 月曆總覽</a>{n}</nav>'
 
 
-def card(it: dict, big: bool = False) -> str:
-    notes = "".join(f"<li>{e(n)}</li>" for n in it.get("notes", []))
-    codes = "".join(f'<button class="code" data-code="{e(c)}" title="點一下複製">{e(c)}</button>'
-                    for c in it.get("codes", []))
+HL_RULES = [
+    (r"滿\s*\$?\s*([\d,]+)\s*(?:元)?\s*折\s*\$?\s*([\d,]+)", lambda m: f"滿 ${m[1]} 折 ${m[2]}"),
+    (r"買\s*(\d+)\s*送\s*(\d+)", lambda m: f"買 {m[1]} 送 {m[2]}"),
+    (r"(\d+)\s*個月\s*(\d+(?:\.\d)?)\s*折", lambda m: f"{m[1]} 個月 {m[2]} 折"),
+    (r"最高\s*(\d+(?:\.\d+)?)\s*%", lambda m: f"最高 {m[1]}%"),
+    (r"\$\s*([\d,]+)\s*(?:元)?\s*券", lambda m: f"${m[1]} 券"),
+    (r"(\d+(?:\.\d+)?)\s*%\s*(?:回饋|蝦幣|LINE POINTS)", lambda m: f"回饋 {m[1]}%"),
+    (r"(?<![\d.])(\d(?:\.\d)?)\s*折", lambda m: f"{m[1]} 折"),
+    (r"第二(?:件|杯)\s*(半價|\d+元)", lambda m: f"第二件{m[1]}"),
+    (r"半價", lambda m: "半價"),
+    (r"免費|0元|\$0\b", lambda m: "免費"),
+]
+
+
+def headline(it: dict) -> str:
+    """標題右邊的大字重點：有價格優先顯示價格（含原價），否則抓「買1送1」「最高7%」等。"""
+    def match(rules):
+        for pat, fmt in rules:
+            m = re.search(pat, it["title"])
+            if m:
+                return fmt(m)
+        return ""
+    strong = match(HL_RULES[:5])          # 滿折、買送、N個月折、最高%、$券
+    if strong:
+        return strong
+    if it.get("price"):
+        return it["price"] + (f"（原價 {it['orig']}）" if it.get("orig") else "")
+    return match(HL_RULES[5:])
+
+
+def _links(it: dict) -> str:
     links = []
     if it.get("link"):
         lab = "原連結" if it.get("ptt") else "活動新聞"
@@ -118,18 +146,28 @@ def card(it: dict, big: bool = False) -> str:
     if it.get("ptt"):
         links.append(f'<a href="{e(it["ptt"])}" target="_blank" rel="noopener">PTT {e(it.get("board", ""))} ↗</a>')
     if not links:
-        links.append('<span class="nolink">現場／App 活動，無網址</span>')
-    price = f'<p class="price">{e(it["price"])}</p>' if it.get("price") else ""
+        links.append('<span class="nolink">現場／App 活動，未提供網址。</span>')
+    return "".join(links)
+
+
+def card(it: dict, big: bool = False, row: bool = False) -> str:
+    notes = it.get("notes", [])
+    desc = f'<p class="desc">{e(notes[0])}</p>' if notes else ""
+    more = "".join(f'<p class="more">{e(n)}</p>' for n in notes[1:])
+    codes = "".join(f'<span class="codebox"><code>{e(c)}</code><button class="code" data-code="{e(c)}">複製</button></span>'
+                    for c in it.get("codes", []))
+    hl = headline(it)
     heat = f'<span class="heat">🔥 {it["push"] if it["push"] < 100 else "爆"}</span>' if it.get("push", 0) >= 10 else ""
     src = "ptt" if it.get("ptt") else "news"
-    search = e((it["title"] + " " + it["store"] + " " + " ".join(it.get("notes", []))).lower())
-    return f"""<article class="card{' big' if big else ''}" data-valid="{e(it['valid'])}" data-src="{src}" data-q="{search}">
+    search = e((it["title"] + " " + it["store"] + " " + " ".join(notes)).lower())
+    cls = "card" + (" big" if big else "") + (" row" if row else "")
+    return f"""<article class="{cls}" data-valid="{e(it['valid'])}" data-src="{src}" data-q="{search}">
 <div class="ic">{it['icon']}</div>
 <div class="bd">
 <div class="meta"><b class="store">{e(it['store'])}</b><span class="valid">{e(it['valid'])}</span><span class="ended">已結束</span>{heat}</div>
-<h3>{e(it['title'])}</h3>{price}
-{f'<ul>{notes}</ul>' if notes else ''}{f'<div class="codes">代碼 {codes}</div>' if codes else ''}
-<p class="links">{''.join(links)}<time>{e(it['posted'])}</time></p>
+<div class="hd"><h3>{e(it['title'])}</h3>{f'<span class="hl">{e(hl)}</span>' if hl else ''}</div>
+{desc}{more}{f'<div class="codes">{codes}</div>' if codes else ''}
+<p class="links">{_links(it)}<time>{e(it['posted'])}</time></p>
 </div></article>"""
 
 
@@ -155,13 +193,13 @@ def edition_page(ed: dict, prev: str | None, nxt: str | None, rel: str, topics: 
     body = []
     for n, (k, ic, name, sub) in enumerate(SECTIONS, 1):
         items = secs.get(k, [])
-        cards = "".join(card(i, big=(k == "picks" and j == 0)) for j, i in enumerate(items)) \
+        cards = "".join(card(i, big=(k == "picks" and j == 0), row=(k == "coupons")) for j, i in enumerate(items)) \
             or '<p class="empty">這一區今天沒有新情報，明天再來看看 🐷</p>'
         if k == "draws":
             cards = daily_box() + cards
         body.append(f"""<section id="{k}" class="sec s-{k}">
 <h2><span class="no">{n:02d}</span><span class="t">{ic} {name}</span><small>{sub}</small><em>{len(items)} 則</em></h2>
-<div class="grid">{cards}</div></section>""")
+<div class="grid{' list' if k == 'coupons' else ''}">{cards}</div></section>""")
     title = f"{d.month}/{d.day} 好康懶人包"
     desc = "、".join(i["title"] for i in secs.get("picks", [])[:4])
     return head(f"{title}｜{SITE_NAME}", rel, desc) + pager(prev, nxt, rel, ed["date"]) + f"""

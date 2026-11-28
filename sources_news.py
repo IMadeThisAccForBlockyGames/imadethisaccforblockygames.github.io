@@ -30,6 +30,8 @@ TOPIC_QUERIES = [
     ("優惠碼", "優惠碼 OR 折扣碼 OR 折價券 免費領", "coupons"),
     ("旅遊", "KKday 優惠 OR Klook 優惠 OR Trip.com 優惠 OR Agoda 優惠 OR 機票 特價 OR 訂房 優惠", "coupons"),
     ("外送", "foodpanda 優惠 OR Uber Eats 優惠 OR 外送 優惠碼", "coupons"),
+    ("會員日", "會員日 優惠 OR 會員日 回饋 OR 會員日 折扣", "coupons"),
+    ("訂閱", "Google One 優惠 OR YouTube Premium 優惠 OR Netflix 優惠 OR Spotify 優惠 OR ChatGPT 優惠 OR Claude 優惠", "coupons"),
     ("電影", "電影 優惠 OR 影城 優惠 OR 電影票 特價", "coupons"),
     # 🛍️ 限時特價
     ("手搖飲", "手搖飲 買一送一 OR 飲料 買一送一 OR 第二杯半價", "sales"),

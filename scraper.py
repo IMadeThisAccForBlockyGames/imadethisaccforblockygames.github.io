@@ -107,6 +107,13 @@ def list_posts(board: str, start: dt.datetime, end: dt.datetime) -> list[dict]:
 
 # ---------------------------------------------------------------- 文章頁
 STORES = [
+    ("LINE 逛逛", r"LINE ?逛逛|逛逛"), ("LINE 旅遊", r"LINE ?旅遊"), ("LINE 購物", r"LINE ?購物"),
+    ("LINE Pay", r"LINE ?Pay"), ("LINE 禮物", r"LINE ?禮物"), ("foodomo", r"foodomo"),
+    ("Google One", r"Google ?One|Google AI"), ("Claude", r"Claude"), ("ChatGPT", r"ChatGPT|OpenAI"),
+    ("Netflix", r"netflix"), ("Spotify", r"spotify"), ("YouTube Premium", r"YouTube ?Premium"),
+    ("玉山 Wallet", r"玉山 ?Wallet"), ("玉山銀行", r"玉山"), ("國泰世華", r"國泰"), ("中國信託", r"中信|中國信託"),
+    ("台新", r"台新"), ("富邦", r"富邦"), ("永豐", r"永豐"), ("聯邦", r"聯邦銀行|聯邦"),
+    ("21世紀", r"21世紀|21 ?Plus|PRO 21"), ("福勝亭", r"福勝亭"), ("先喝道", r"先喝道"),
     ("7-ELEVEN", r"7-?11|7-?ELEVEN|統一超商|小七"), ("全家", r"全家"), ("萊爾富", r"萊爾富"),
     ("OK超商", r"OK超商|OKmart"), ("酷澎", r"酷澎|coupang"), ("蝦皮", r"蝦皮|shopee"),
     ("momo", r"momo"), ("PChome", r"pchome"), ("Yahoo", r"yahoo|奇摩"), ("家樂福", r"家樂福"),
@@ -116,13 +123,12 @@ STORES = [
     ("路易莎", r"路易莎"), ("85度C", r"85度C|85°C"), ("cama", r"cama"),
     ("foodpanda", r"foodpanda|熊貓"), ("Uber Eats", r"uber ?eats"), ("LINE", r"LINE"),
     ("全支付", r"全支付"), ("悠遊付", r"悠遊付"), ("台灣Pay", r"台灣Pay"),
-    ("KKday", r"kkday"), ("Klook", r"klook"), ("Trip.com", r"trip\.com|攜程"),
+    ("KKday", r"kkday"), ("Klook", r"klook"), ("Trip.com", r"\btrip(\.com)?\b|攜程"),
     ("康是美", r"康是美"), ("屈臣氏", r"屈臣氏"), ("寶雅", r"寶雅"), ("IKEA", r"ikea"),
     ("大創", r"大創|daiso"), ("LOPIA", r"lopia"), ("迪卡儂", r"迪卡儂"),
-    ("大潤發", r"大潤發"), ("街口", r"街口"), ("全盈支付", r"全盈"), ("LINE Pay", r"LINE ?Pay"),
-    ("Agoda", r"agoda"), ("威秀", r"威秀"), ("秀泰", r"秀泰"), ("國賓", r"國賓影城"),
+    ("大潤發", r"大潤發"), ("街口", r"街口"), ("全盈支付", r"全盈"), ("Agoda", r"agoda"), ("威秀", r"威秀"), ("秀泰", r"秀泰"), ("國賓", r"國賓影城"),
     ("50嵐", r"50嵐"), ("清心", r"清心福全"), ("可不可", r"可不可"), ("迷客夏", r"迷客夏"), ("CoCo", r"CoCo都可"),
-    ("先喝道", r"先喝道"), ("拿坡里", r"拿坡里"), ("21世紀", r"21世紀|21Plus"), ("丹丹", r"丹丹"), ("愛買", r"愛買"), ("美廉社", r"美廉社"),
+    ("拿坡里", r"拿坡里"), ("丹丹", r"丹丹"), ("愛買", r"愛買"), ("美廉社", r"美廉社"),
 ]
 DOMAINS = {
     "coupa.ng": "酷澎", "coupang.com": "酷澎", "shopee": "蝦皮", "momoshop": "momo",
@@ -145,6 +151,7 @@ PRICE_RE = re.compile(r"(?:NT\$|\$|＄)\s?([\d,]{1,7})|([\d,]{2,7})\s?元")
 RANGE_RE = re.compile(
     r"(\d{1,2}/\d{1,2})\s*(?:[（(][一二三四五六日][)）])?\s*(?:\d{1,2}:\d{2})?\s*[-~～至到]\s*"
     r"(\d{1,2}/\d{1,2})")
+ORIG_RE = re.compile(r"原價\s*(?:NT)?\$?\s*([\d,]{2,7})")
 CODE_RE = re.compile(r"(?:優惠碼|折扣碼|序號|代碼|折扣代碼|promo code)\s*[:：]?\s*([A-Za-z0-9]{4,20})", re.I)
 
 
@@ -221,6 +228,8 @@ def build_item(p: dict) -> dict | None:
     price = None
     if pm:
         price = "$" + (pm.group(1) or pm.group(2)).replace(",", "")
+    om = ORIG_RE.search(title + " " + body)
+    orig = "$" + om.group(1).replace(",", "") if om else None
     rm = RANGE_RE.search(body) or RANGE_RE.search(title)
     valid = f"{rm.group(1)}–{rm.group(2)}" if rm else "效期未標示"
     codes = sorted(set(CODE_RE.findall(body)))[:4]
@@ -232,6 +241,7 @@ def build_item(p: dict) -> dict | None:
         "store": find_store(title + " " + body[:300], link),
         "icon": find_icon(text, cat),
         "price": price,
+        "orig": orig,
         "valid": valid,
         "notes": summarize(body, title),
         "codes": codes,

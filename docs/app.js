@@ -35,10 +35,10 @@
   document.addEventListener('click', function (ev) {
     var b = ev.target.closest && ev.target.closest('.code');
     if (!b) return;
-    var t = b.dataset.code;
+    var t = b.dataset.code, label = b.textContent;
     (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () {
       b.classList.add('ok'); b.textContent = '已複製 ✓';
-      setTimeout(function () { b.classList.remove('ok'); b.textContent = t; }, 1400);
+      setTimeout(function () { b.classList.remove('ok'); b.textContent = label; }, 1400);
     }).catch(function () {});
   });
 

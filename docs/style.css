@@ -72,33 +72,42 @@ a.pg:hover{color:var(--accent)}
 .sec h2 em{margin-left:auto;font-style:normal;font-size:.85rem;color:var(--c)}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 
-/* card — 剪角優惠券 */
-.card{position:relative;display:flex;gap:14px;padding:16px 18px;background:var(--paper);border:2px solid var(--line2);border-radius:var(--radius);box-shadow:var(--shadow);transition:.15s;
-  -webkit-mask:radial-gradient(circle 9px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 9px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat;
-          mask:radial-gradient(circle 9px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 9px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat}
-.card:hover{transform:translateY(-3px);border-color:var(--c)}
+/* card */
+.card{position:relative;display:flex;gap:14px;padding:16px 18px;background:#fffbf2;border:1.5px solid #5b4034;border-radius:14px;transition:.15s;color:var(--ink)}
+@media (prefers-color-scheme:dark){.card{background:var(--paper);border-color:var(--line2)}}
+.card:hover{transform:translateY(-2px);box-shadow:0 6px 18px -10px rgba(90,50,30,.35)}
 .card.big{grid-column:1/-1;background:var(--t);border-color:var(--c)}
 .card.big h3{font-size:1.3rem}
-.ic{flex-shrink:0;width:46px;height:46px;border-radius:12px;background:var(--t);display:grid;place-items:center;font-size:1.5rem;border:2px solid var(--line)}
-.card.big .ic{background:var(--paper)}
+.ic{flex-shrink:0;width:40px;height:40px;border-radius:10px;background:#fbe9d7;display:grid;place-items:center;font-size:1.35rem}
+@media (prefers-color-scheme:dark){.ic{background:var(--line)}}
 .bd{flex:1;min-width:0;display:flex;flex-direction:column}
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.78rem;color:var(--sub)}
-.store{color:var(--c);font-weight:700}
-.ended{display:none;border:1.5px solid var(--sub);border-radius:6px;padding:0 6px;font-size:.72rem}
-.card.is-ended{opacity:.55}.card.is-ended .ended{display:inline}
+.store{color:#8a3b23;font-weight:700}
+@media (prefers-color-scheme:dark){.store{color:var(--accent2)}}
+.ended{display:none;border:1.5px solid #c0846a;color:#a85a3c;border-radius:6px;padding:0 6px;font-size:.72rem}
+.card.is-ended{opacity:.6}.card.is-ended .ended{display:inline}
 .heat{margin-left:auto;color:var(--accent);font-weight:700}
-.card h3{margin:4px 0 2px;font-size:1.08rem;line-height:1.45;word-break:break-word}
-.price{margin:2px 0;font-size:1.35rem;font-weight:700;color:var(--c)}
-.card ul{margin:4px 0;padding-left:18px;font-size:.86rem;color:var(--sub)}
-.card li{margin:2px 0}
-.codes{font-size:.8rem;color:var(--sub);margin:4px 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.code{font:600 .85rem ui-monospace,Menlo,monospace;border:2px dashed var(--c);background:var(--t);color:var(--ink);border-radius:8px;padding:2px 10px;cursor:pointer}
-.code.ok{border-style:solid;background:var(--c);color:#fff}
-.links{margin:auto 0 0;padding-top:10px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:.86rem;border-top:1px dashed var(--line2)}
-.links a{font-weight:700}.links a:hover{text-decoration:underline}
-.nolink{color:var(--sub);font-size:.8rem}
+.hd{display:flex;align-items:flex-start;gap:12px;margin:4px 0 4px}
+.card h3{flex:1;margin:0;font-size:1.1rem;font-weight:500;line-height:1.45;word-break:break-word}
+.hl{flex-shrink:0;max-width:48%;text-align:right;font-size:1.15rem;font-weight:700;color:#8a3b23;line-height:1.4}
+@media (prefers-color-scheme:dark){.hl{color:var(--accent2)}}
+.desc{margin:2px 0;font-size:.9rem;line-height:1.7}
+.more{margin:2px 0 2px 1.4em;font-size:.88rem;line-height:1.7;color:var(--sub)}
+.codes{margin:6px 0 2px;display:flex;flex-wrap:wrap;gap:8px}
+.codebox{display:inline-flex;align-items:stretch;border:1.5px dashed #c0846a;border-radius:8px;overflow:hidden;background:#fff}
+.codebox code{font:600 .85rem ui-monospace,Menlo,monospace;padding:4px 10px;color:var(--ink);background:transparent}
+.code{font:inherit;font-size:.82rem;font-weight:700;border:0;border-left:1.5px dashed #c0846a;background:#fbe9d7;color:#8a3b23;padding:0 10px;cursor:pointer}
+.code.ok{background:#8a3b23;color:#fff}
+.links{margin:auto 0 0;padding-top:8px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:.86rem}
+.links a{font-weight:700;color:#8a3b23}.links a:hover{text-decoration:underline}
+.nolink{color:var(--sub);font-size:.86rem}
 .links time{margin-left:auto;color:var(--sub);font-size:.75rem}
 .card.hide{display:none}
+/* 優惠券：清單式 */
+.grid.list{grid-template-columns:1fr;gap:0}
+.card.row{background:transparent;border:0;border-bottom:1.5px dashed var(--line2);border-radius:0;padding:16px 4px}
+.card.row:hover{transform:none;box-shadow:none;background:color-mix(in srgb,var(--t) 50%,transparent)}
+.card.row .hl{font-size:1.2rem}
 .empty{color:var(--sub);padding:20px;text-align:center;border:2px dashed var(--line2);border-radius:var(--radius);grid-column:1/-1}
 
 /* calendar */
