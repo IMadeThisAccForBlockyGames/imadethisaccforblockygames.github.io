@@ -16,6 +16,8 @@ import sys
 import time
 
 import requests
+
+import sources_news
 from bs4 import BeautifulSoup
 
 TZ = dt.timezone(dt.timedelta(hours=8))
@@ -117,6 +119,7 @@ STORES = [
     ("KKday", r"kkday"), ("Klook", r"klook"), ("Trip.com", r"trip\.com|攜程"),
     ("康是美", r"康是美"), ("屈臣氏", r"屈臣氏"), ("寶雅", r"寶雅"), ("IKEA", r"ikea"),
     ("大創", r"大創|daiso"), ("LOPIA", r"lopia"), ("迪卡儂", r"迪卡儂"),
+    ("大潤發", r"大潤發"), ("愛買", r"愛買"), ("美廉社", r"美廉社"),
 ]
 DOMAINS = {
     "coupa.ng": "酷澎", "coupang.com": "酷澎", "shopee": "蝦皮", "momoshop": "momo",
@@ -151,6 +154,13 @@ def find_store(text: str, link: str | None) -> str:
             if dom in link:
                 return name
     return "其他"
+
+
+def store_pattern(name: str) -> str:
+    for n, pat in STORES:
+        if n == name:
+            return pat
+    return re.escape(name)
 
 
 def find_icon(text: str, cat: str) -> str:
@@ -258,6 +268,14 @@ def run(day: dt.date) -> dict:
 
     # 精選最多拿 1/3，避免其他區塊被掏空
     n = min(PICKS_N, max(1, len(items) // 3)) if items else 0
+    # 各大賣場／通路活動（Google 新聞）
+    news = []
+    if os.environ.get("NEWS", "1") != "0":
+        news = sources_news.collect(get, start, end, sys.modules[__name__])
+        print(f"賣場新聞: {len(news)} 則", file=sys.stderr)
+    ptt_n = len(items)
+    items += news
+
     picks = sorted([i for i in items if i["push"] > 0], key=lambda i: -i["push"])[:n]
     pick_ids = {id(i) for i in picks}
     rest = [i for i in items if id(i) not in pick_ids]
@@ -273,6 +291,8 @@ def run(day: dt.date) -> dict:
         "end": end.strftime("%m/%d %H:%M"),
         "scanned": len(posts),
         "count": len(items),
+        "ptt_count": ptt_n,
+        "news_count": len(news),
         "sections": sections,
         "boards": BOARDS,
         "generated_at": dt.datetime.now(TZ).isoformat(timespec="seconds"),

@@ -47,7 +47,7 @@ def head(title: str) -> str:
 
 
 FOOT = """</main>
-<footer><p>資料自動整理自 PTT 省錢、電子優惠券、超商、行動支付等看板的網友分享，每日台北時間 17:00 更新。
+<footer><p>資料自動整理自 PTT 省錢、電子優惠券、超商、行動支付等看板的網友分享，以及各大賣場／通路的活動新聞（Google 新聞），每日台北時間 17:00 更新。
 價格與活動以各店家官方公告為準，購買前請再次確認。本站與各品牌、PTT 無關。</p>
 <p><a href="archive.html">月曆總覽</a> · <a href="feed.xml">RSS</a></p></footer>
 </body></html>"""
@@ -58,8 +58,10 @@ def card(it: dict) -> str:
     codes = " ".join(f"<code>{e(c)}</code>" for c in it.get("codes", []))
     links = []
     if it.get("link"):
-        links.append(f'<a href="{e(it["link"])}" target="_blank" rel="noopener nofollow">原連結 ↗</a>')
-    links.append(f'<a href="{e(it["ptt"])}" target="_blank" rel="noopener">PTT {e(it.get("board", ""))} 原文 ↗</a>')
+        lab = "原連結 ↗" if it.get("ptt") else "活動新聞 ↗"
+        links.append(f'<a href="{e(it["link"])}" target="_blank" rel="noopener nofollow">{lab}</a>')
+    if it.get("ptt"):
+        links.append(f'<a href="{e(it["ptt"])}" target="_blank" rel="noopener">PTT {e(it.get("board", ""))} 原文 ↗</a>')
     price = f'<span class="price">{e(it["price"])}</span>' if it.get("price") else ""
     push = f'<span class="push">推 {it["push"]}</span>' if it.get("push", 0) > 0 else ""
     return f"""<article class="card">
@@ -89,7 +91,7 @@ def edition_page(ed: dict, prev: str | None, nxt: str | None) -> str:
     return head(f"{title}｜{SITE_NAME}") + f"""
 <div class="banner"><h1>{e(title)}</h1>
 <p>{d.year}/{d.month:02d}/{d.day:02d}（{WEEK[d.weekday()]}）· 涵蓋 {e(ed['start'])} ~ {e(ed['end'])}
-· 掃描 {ed['scanned']} 篇 · 精選 {ed['count']} 則</p></div>
+· 掃描 PTT {ed['scanned']} 篇 · 收錄 {ed['count']} 則（PTT {ed.get('ptt_count', ed['count'])}、賣場 {ed.get('news_count', 0)}）</p></div>
 <nav class="jump">{jump}</nav>
 {''.join(body)}
 <nav class="pager">{nav}</nav>""" + FOOT

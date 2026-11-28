@@ -42,7 +42,30 @@ def article_html(body):
             f'\n--\n<span class="f2">※ 發信站</span><div class="push">推 好</div></div>')
 
 
+def rss_xml(url):
+    import urllib.parse
+    q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)["q"][0]
+    pub = "Fri, 27 Nov 2026 03:00:00 GMT"   # 台北 11:00，在區間內
+    old = "Mon, 23 Nov 2026 03:00:00 GMT"
+    items = ""
+    if "全聯" in q:
+        items = (f"<item><title>全聯週年慶 衛生紙下殺199元 11/27-12/3 - ETtoday</title><link>https://news.example/1</link>"
+                 f"<pubDate>{pub}</pubDate><source url='x'>ETtoday</source></item>"
+                 f"<item><title>全聯週年慶 衛生紙下殺199元 11/27-12/3 - 聯合新聞網</title><link>https://news.example/2</link>"
+                 f"<pubDate>{pub}</pubDate><source url='x'>聯合新聞網</source></item>"
+                 f"<item><title>全聯營收創新高 - 經濟日報</title><link>https://news.example/3</link>"
+                 f"<pubDate>{pub}</pubDate><source url='x'>經濟日報</source></item>"
+                 f"<item><title>全聯舊活動特價 - 某報</title><link>https://news.example/4</link>"
+                 f"<pubDate>{old}</pubDate><source url='x'>某報</source></item>")
+    if "麥當勞" in q:
+        items = (f"<item><title>麥當勞App抽獎送大麥克 - 自由時報</title><link>https://news.example/5</link>"
+                 f"<pubDate>{pub}</pubDate><source url='x'>自由時報</source></item>")
+    return f"<?xml version='1.0'?><rss><channel>{items}</channel></rss>"
+
+
 def fake_get(url, tries=3):
+    if "news.google.com" in url:
+        return rss_xml(url)
     if url.endswith("index.html"):
         return index_html()
     for ts, _, _, body in POSTS:
@@ -57,7 +80,8 @@ def main():
     data = scraper.run(END.date())
     s = data["sections"]
     assert data["scanned"] == 6, data["scanned"]          # 太舊的、置底的不算
-    assert data["count"] == 5, data["count"]              # [問題] 被排除
+    assert data["ptt_count"] == 5, data["ptt_count"]      # [問題] 被排除
+    assert data["news_count"] == 2, data["news_count"]    # 重複、非優惠、過期的新聞被排除
     allitems = sum(s.values(), [])
     top = s["picks"][0]
     assert top["store"] == "頂呱呱" and top["price"] == "$449" and top["valid"] == "11/26–11/30", top
@@ -65,6 +89,10 @@ def main():
     assert kk["codes"] == ["BF2026TW"] and kk["category"] == "coupons", kk
     fm = next(i for i in allitems if i["store"] == "全家")
     assert fm["category"] == "draws", fm
+    px = next(i for i in allitems if i["store"] == "全聯")
+    assert px["price"] == "$199" and px["valid"] == "11/27–12/3" and px["ptt"] is None, px
+    md = next(i for i in allitems if i["store"] == "麥當勞")
+    assert md["category"] == "draws", md
     cp = next(i for i in allitems if i["store"] == "酷澎")
     assert cp["link"].startswith("https://www.coupang.com") and cp["icon"] == "📱", cp
 
@@ -76,7 +104,7 @@ def main():
         (render.DATA / "2026-11-27.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
         render.main()
         page = (render.DOCS / "index.html").read_text(encoding="utf-8")
-        assert "11/27 好康懶人包" in page and "BF2026TW" in page
+        assert "11/27 好康懶人包" in page and "BF2026TW" in page and "活動新聞" in page
         assert "2026-11-27.html" in (render.DOCS / "archive.html").read_text(encoding="utf-8")
         (pathlib.Path(__file__).parent / "preview.html").write_text(
             page.replace('href="style.css"', 'href="../docs/style.css"'), encoding="utf-8")
