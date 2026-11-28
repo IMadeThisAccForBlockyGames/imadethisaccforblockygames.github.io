@@ -14,22 +14,10 @@
 每則會整理：店家、效期、價格、內文重點、優惠碼、原連結、PTT 原文連結、推文數。
 
 ## 網址
-- 最新一期：`https://<帳號>.github.io/deals/`
-- 指定日期：`https://<帳號>.github.io/deals/2026-11-27/`
+- 最新一期：
+- 指定日期：
 - 月曆總覽：`/calendar/`，RSS：`/feed.xml`
 
-## 第一次設定
-1. Settings → Pages → Source 選 **Deploy from a branch**，Branch 選 `main`、資料夾選 `/docs`。
-2. Actions → 「每日好康懶人包」→ **Run workflow**，先手動跑一次產生第一期（可填日期補抓過去幾天）。
-3. 之後每天自動更新。
-
-## 本機執行
-```bash
-pip install -r requirements.txt
-python scraper.py            # 或 python scraper.py 2026-11-27
-python render.py
-python tests/test_offline.py # 離線測試
-```
 
 ## 調整
 - `scraper.py` 的 `STORES`／`ICONS`／`DRAW_RE`／`COUPON_RE` 可自行增加店家、圖示與分類關鍵字。
