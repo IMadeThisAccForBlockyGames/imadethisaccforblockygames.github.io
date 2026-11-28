@@ -3,9 +3,9 @@
  "start": "11/26 17:00",
  "end": "11/27 17:00",
  "scanned": 12,
- "count": 28,
+ "count": 27,
  "ptt_count": 6,
- "news_count": 22,
+ "news_count": 21,
  "sections": {
   "picks": [
    {
@@ -42,9 +42,45 @@
     "codes": [],
     "link": null,
     "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1795756955.A.48F.html",
-    "push": 34,
+    "push": 35,
     "board": "Lifeismoney",
     "posted": "11/27 13:22"
+   },
+   {
+    "title": "大全聯投票日撒優惠！高麗菜65元、青江菜39元　羊肉爐特價209元",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "全聯",
+    "icon": "🛍️",
+    "price": "$65",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：NOWnews今日新聞"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNRDcxYVowVWJBbkp6ZUUwbkZHNU9zSXJCMF9oY295UUtBWVlHMnlzUC1tVERWRFlSQlF2dUt4VFp2NjR3Y09BWUJQREvSAVJBVV95cUxOSnlvdkp5WnJ2c3ozRFdaTFNpNEZHVjd6YUNPSWNUVnhUV2IxNS16ZVMwLWxMdEZyLWF1RjJRdDFEcmoybjh4bno1cXJTY3pFc3ln?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:59"
+   },
+   {
+    "title": "大全聯「青江菜、小白菜」特價39元　鍋底、火鍋料新品優惠",
+    "tag": "賣場",
+    "category": "sales",
+    "store": "全聯",
+    "icon": "🥩",
+    "price": "$39",
+    "valid": "效期未標示",
+    "notes": [
+     "來源：ETtoday新聞雲"
+    ],
+    "codes": [],
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SbkZPYk9xM3BKS2VLM3N1RHp2bDJNOGtMT19DTjhyLW5NSFpMQjBSV3E3V1RFMzQ2OUpjQWNhRjZ0eG1OQzhicWRtbEx0Z01PNzN1Q3NMbGR6RFczSlHSAUtBVV95cUxNOHE4SkZja2R4M2tWd1NCZmRwcmhjbUxWb2FxNWxQbkdORmdod3V2S25Wc3JNQlQ4a1I0YkFSeXFJTGI1MWdhR3RzQk0?oc=5",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "11/27 15:10"
    }
   ],
   "coupons": [
@@ -83,24 +119,6 @@
     "push": 0,
     "board": "",
     "posted": "11/27 16:21"
-   },
-   {
-    "title": "蝦皮購物「12.12 狂歡生日慶」暖身開跑！「生日賓果」天天領號碼連線拿 999 元優惠券",
-    "tag": "賣場",
-    "category": "coupons",
-    "store": "蝦皮",
-    "icon": "🧧",
-    "price": "$999",
-    "valid": "效期未標示",
-    "notes": [
-     "來源：T客邦"
-    ],
-    "codes": [],
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSnJMSVF0NUdYNllVenpxUXZNWkRVWk1zUXR3VWNkTEN5a2tFekU5S3BaaVB2NGliUmlYUW5fNllzS0xHQ3B3RHpZNklQaEo1MFdjTFZndXZXYXEydjZYTThMVnVwMXAyT0lwX21EbnpiUjZ2dkxtRnEwUi1qVk1lNUlvWQ?oc=5",
-    "ptt": null,
-    "push": 0,
-    "board": "",
-    "posted": "11/27 15:45"
    }
   ],
   "sales": [
@@ -203,24 +221,6 @@
     "posted": "11/27 16:07"
    },
    {
-    "title": "不出門也能吃火鍋！王品買一送一、石二鍋８折，全聯指定湯底也免費多１份",
-    "tag": "賣場",
-    "category": "sales",
-    "store": "全聯",
-    "icon": "🥩",
-    "price": null,
-    "valid": "效期未標示",
-    "notes": [
-     "來源：食尚玩家"
-    ],
-    "codes": [],
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EeEh3Vml1dW5odmFMVzRNa3pERkNlMTBDRkJVOThYazZzUVBmNXBZc2ZyVnVhMWJJcmFDX09HekQxbE9JX3dkdnRrMTBwQThZSkpJMg?oc=5",
-    "ptt": null,
-    "push": 0,
-    "board": "",
-    "posted": "11/27 12:01"
-   },
-   {
     "title": "好市多黑五首個周末最高省3萬！LG除濕機折3400元優惠清單一次看- 生活",
     "tag": "賣場",
     "category": "sales",
@@ -304,7 +304,7 @@
      "來源：香港經濟日報HKET"
     ],
     "codes": [],
-    "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxNN0Y5VzJaQV91dWpJS1VzcHhidzhhdlFFV3lURHd0b1gwdVVBZDU0OHc5QkZsUnpBM01ERjhPLVgzTmtnT3RnUHBMOWdqbkE3SXVnWFk5bS02NHE1ZVIzcjNxZXhSUXdTcWpQQUprdXlCaS1sQTk1ZDUxZjBZRjY0MHc0THNiRW0wSlQ0YlBEVnFielNLcWpYUWxxaUFhNnp1UXRubFVEZEtjS21iOEJBWnExQTJEOHRqMkRnSWZ3SDZYb1VEWDFkVG05RTR2Q2NYWnVpRGJEdWFVckFaZW12VlNoY21xYmNXSldielVsV3N0MkJYSGcxQ1JPOWhPTDJoSFhwdXJCZmUxQ083N2VhendvOVhQbm82aU1OSmRHSDZoSmZidHVQUVFwSVpycTZwcy1mT0t4NGViUVRDNUthZzMzY1BuOE4tYjU4SWZKUXZJUDZQQl9yWndRTDVjQlktYTBZNjE3dXN4VGVvMDJWNDlnTzUyYkpTSng4VFZwbXQzM3lya0RtMS12cW0tQ05QX25sNmU1OEE?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOdmFjeU4yZkpfTmZBenZPUlpicndqUWFxRkhMbDF4VWpFallPdmJfV0tkZWJvNXFBa0U5a0VtY2xKdFE5X0txYTZNclkzUGI1bXRzUUkta1QtVGxCQU8xZ1NIVlljRjBCeTY0SkdGTTZ3dEJFUjd0LW9WRExCWDJqVFJtMzdJbktYbmxoNlRqM2YzSHBITkt4dVRsb2pDdENkZlVCY2FsWlpTbXoxTE1rOGtOUEhyZURrbGdKU2FXX1MtcGVVSWY1eUQ4cENwUDFObnFURzFwYWpYRWJfWmZWUWJIUW0wQ2hiZTI4TjE1ajFuYVVxTS1KQTl2MXV4Ny04dFJjNDQtT0VYOER3X3hEbk5rcVdjZGI5b1FfRTN6ekFMME14QlRsbmpzdmhsc1lqUDJEUUFfUFZzY2FjZlZ3U3BsLVVUT1RoRXF1a1R5eXk5d2JMNHJqTmtVSkhxZmdYVkthbXdSajVqMklKSjZiMmx0TFNaek5RLVlZOUR6amRRamtXMWdveDVydw?oc=5",
     "ptt": null,
     "push": 0,
     "board": "",
@@ -345,24 +345,6 @@
     "push": 0,
     "board": "",
     "posted": "11/27 13:06"
-   },
-   {
-    "title": "投票日咖啡優惠！全家特大拿鐵39元、一杯就特價　7-11寄杯買7送7",
-    "tag": "賣場",
-    "category": "sales",
-    "store": "7-ELEVEN",
-    "icon": "☕",
-    "price": "$39",
-    "valid": "效期未標示",
-    "notes": [
-     "來源：NOWnews今日新聞"
-    ],
-    "codes": [],
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1EQVY1Vm9CMzRmNDJCUGlRM1c2d0lEdXUyOGFCODhXelNyYnFnZU5wQTRkWmlSYnRSb1hJT3lJTzFHNDZGQmpkWktkLWbSAVJBVV95cUxOMDFJRVVkTURROXg5a09ObjVCbjRtVU1KaU5BdFVONEk3WE91amNSUkRUdEpSZUJISnljRHdDREJlSzNVTjlKZ0lTeHFSQ2c0b2xR?oc=5",
-    "ptt": null,
-    "push": 0,
-    "board": "",
-    "posted": "11/27 10:43"
    },
    {
     "title": "OKmart年終購物節 指定商品第2件6折",
@@ -535,5 +517,5 @@
   "CVS",
   "MobilePay"
  ],
- "generated_at": "2026-11-28T10:12:38+08:00"
+ "generated_at": "2026-11-28T10:46:41+08:00"
 }
