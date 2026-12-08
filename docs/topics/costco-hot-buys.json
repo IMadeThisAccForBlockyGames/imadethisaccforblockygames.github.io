@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-08T06:41+08:00",
+ "updated": "2026-12-09T05:16+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3475,7 +3475,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/Jezebel-Ladies-Tiered-Dress/p/1982075",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "160176@": {
    "code": "160176",
@@ -14984,7 +14984,7 @@
   "419054@": {
    "code": "419054",
    "name": "Hamlet 聖誕造型含餡巧克力禮盒 390公克",
-   "price": 377,
+   "price": 297,
    "base": null,
    "save": null,
    "pct": null,
@@ -15059,7 +15059,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Storage-Organization/Storage-Containers-Hooks/3-Tier-Hudson-Bar-Cart/p/172241",
    "online": true,
    "first_seen": "2026-12-02T14:44+08:00",
-   "live": true
+   "live": false
   },
   "1862009@": {
    "code": "1862009",
@@ -15075,7 +15075,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Dining-Sets/Bayside-Furnishings-Gas-Lift-Barstool/p/1862009",
    "online": true,
    "first_seen": "2026-12-02T14:44+08:00",
-   "live": true
+   "live": false
   },
   "7771648@": {
    "code": "7771648",
@@ -16467,6 +16467,38 @@
    "url": "https://www.costco.com.tw/c/Cats-Best-Sensitive-Clumping-Cat-Litter-25-kg-X-4-Count/p/130494",
    "online": true,
    "first_seen": "2026-12-08T06:41+08:00",
+   "live": true
+  },
+  "1813253@2026-12-08": {
+   "code": "1813253",
+   "name": "Lole 瑜珈墊含彈力帶",
+   "price": 519,
+   "base": 649,
+   "save": 130,
+   "pct": 20,
+   "limit": null,
+   "start": "2026-12-08T00:00+08:00",
+   "end": "2026-12-20T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h94/h59/417417249652766.jpg",
+   "url": "https://www.costco.com.tw/Sports-Lifestyle/Sports-Fitness/Fitness-Equipment-Accessories/Lole-Prima-Yoga-Mat-with-Strap/p/1813253",
+   "online": true,
+   "first_seen": "2026-12-09T05:16+08:00",
+   "live": true
+  },
+  "2032777@": {
+   "code": "2032777",
+   "name": "淡水珍珠項鍊 14K黃K金 7公釐-7.5公釐",
+   "price": 16399,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h13/hd8/436453826789406.jpg",
+   "url": "https://www.costco.com.tw/Jewelry-Gold/Pearl/Pearl-Necklaces/Freshwater-Pearl-Pendant-14K-Yellow-Gold-7-mm-75-mm/p/2032777",
+   "online": true,
+   "first_seen": "2026-12-09T05:16+08:00",
    "live": true
   }
  }
