@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-09T05:16+08:00",
+ "updated": "2026-12-10T07:58+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3347,7 +3347,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Cheetos-Shots-Multi-Pack-28-g-X-25-Pack/p/558988",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "437561@": {
    "code": "437561",
@@ -3379,7 +3379,7 @@
    "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-Ceramic-Heater-HP12202R/p/146876",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "1767102@": {
    "code": "1767102",
@@ -3715,7 +3715,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/Glacier-Mens-Woven-Jogger/p/158209",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "152245@2026-11-23": {
    "code": "152245",
@@ -3936,7 +3936,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h31/hdd/315743918555166.jpg",
-   "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/Video-Games-Consoles/Sony-PlayStation-Portal-PULSE-Explore-Wireless-Earbuds-White/p/150376",
+   "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/p/150376",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
    "live": true
@@ -3987,7 +3987,7 @@
    "url": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Wine-Cellars/Electrolux-Single-Zone-Wine-Cellar-41-Bottle-EWS820SCB-X/p/156079",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "135736@": {
    "code": "135736",
@@ -4035,7 +4035,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Clothing-Sets-Accessories/Smiley-World-Kids-Top-2-Pack-Set/p/1977016",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "1807288@": {
    "code": "1807288",
@@ -4083,7 +4083,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/C-WEED-SNACK-Yemat-Shinan-Seasoned-Seaweed-5-g-X-30-Pack-X-72-Case/p/1675645",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "161387@": {
    "code": "161387",
@@ -4243,7 +4243,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Water-Beverages/Kirkland-Signature-Instant-Coffee-454-g-x-288-Count/p/470825",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "440592@": {
    "code": "440592",
@@ -4291,7 +4291,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Grains-Nuts-Snacks/PaMi-Zeng-Noodles-Scallion-Sichuan-Pepper-116-g-X-12-Pack-X-135-Case/p/3108994",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "254461@": {
    "code": "254461",
@@ -4307,7 +4307,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Water-Beverages/KOH-COCONUT-100-Coconut-Water-250-ml-X-24-Count-X-144-Unit/p/254461",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "240770@": {
    "code": "240770",
@@ -4323,7 +4323,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Water-Beverages/Tree-Top-Apple-Juice-320-ml-X-24-Count-X-100-Unit/p/240770",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "228782@": {
    "code": "228782",
@@ -4355,7 +4355,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Water-Beverages/Barista-2-In-1-Instant-Coffee-Latte-21-g-X-100-Count-X-120-Unit/p/209399",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "201940@": {
    "code": "201940",
@@ -4371,7 +4371,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Water-Beverages/Barista-Premium-Roast-Drip-Coffee-12-g-X-50-Count-X-144-Unit/p/201940",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "1973134@": {
    "code": "1973134",
@@ -4387,7 +4387,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Water-Beverages/AGV-100-Oat-Soy-Drink-340-ml-X-12-Count-X-154-Case/p/1973134",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "197313@": {
    "code": "197313",
@@ -4403,7 +4403,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Water-Beverages/AGV-100-Oatmeal-Drink-340-ml-X-12-Count-X-154-Unit/p/197313",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "1807357@": {
    "code": "1807357",
@@ -4515,7 +4515,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Water-Beverages/Fernleaf-Milk-Powder-Full-Cream-26-kg-X-150-Unit/p/179922",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "175130@": {
    "code": "175130",
@@ -4531,7 +4531,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Water-Beverages/KOH-COCOUNT-100-Pure-Coconut-Water-1-L-X-6-Count-X-120-Unit/p/175130",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "1744110@": {
    "code": "1744110",
@@ -4595,7 +4595,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Water-Beverages/Barista-3-in-1-Latte-21-g-X-100-Count-X-120-Unit/p/156879",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "156877@": {
    "code": "156877",
@@ -4611,7 +4611,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Water-Beverages/Barista-Yorkshire-Milk-Tea-25-g-X-100-Count-X-120-Unit/p/156877",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "152487@": {
    "code": "152487",
@@ -4643,7 +4643,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Janitorial-Supplies/Household/ARM-HAMMER-Pure-Baking-Soda-612-kg-X-160-Unit/p/1488431",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "125269@": {
    "code": "125269",
@@ -4659,7 +4659,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Grains-Nuts-Snacks/Calbee-Fruit-Granola-1-kg-X-216-Unit/p/125269",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "121593@": {
    "code": "121593",
@@ -5875,7 +5875,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/MARC-JACOBS-Sunglasses-MARC-698S-8079O-Black/p/260301",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "1976255@": {
    "code": "1976255",
@@ -5891,7 +5891,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Clothing-Sets-Accessories/Huggies-Baby-Bodysuit-5-Piece-Set/p/1976255",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "8526607@": {
    "code": "8526607",
@@ -5907,7 +5907,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Clothing-Sets-Accessories/IKALI-Kids-Short-Sleeve-Top-Shorts-Set/p/8526607",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "502287@": {
    "code": "502287",
@@ -5923,7 +5923,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Calvin-Klein-Mens-Woven-Boxer-3-Pack-Set-S/p/502287",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "491428@": {
    "code": "491428",
@@ -15000,7 +15000,7 @@
   "165320@": {
    "code": "165320",
    "name": "李錦記 勁麻青花椒油 300毫升",
-   "price": 259,
+   "price": 197,
    "base": null,
    "save": null,
    "pct": null,
@@ -15219,7 +15219,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Hardbite-Mango-Habanero-Pepper-Chips-624-g/p/3359535",
    "online": true,
    "first_seen": "2026-12-02T14:44+08:00",
-   "live": true
+   "live": false
   },
   "156857@": {
    "code": "156857",
@@ -15251,7 +15251,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/32-Degrees-Mens-Stretch-Jogger/p/1956423",
    "online": false,
    "first_seen": "2026-12-02T14:44+08:00",
-   "live": true
+   "live": false
   },
   "1860014@": {
    "code": "1860014",
@@ -15379,7 +15379,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/MrBaked-Mini-Potato-Chips-Salted-Seaweed-Flavor-50-g-X-18-Pack/p/154985",
    "online": true,
    "first_seen": "2026-12-03T19:09+08:00",
-   "live": true
+   "live": false
   },
   "178618@2026-12-04": {
    "code": "178618",
@@ -15875,7 +15875,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Weatherproof-Vintage-Womens-Corduroy-Vest/p/159690",
    "online": false,
    "first_seen": "2026-12-07T01:44+08:00",
-   "live": true
+   "live": false
   },
   "7771775@2026-12-07": {
    "code": "7771775",
@@ -16451,7 +16451,7 @@
    "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Prepared-Canned-Food/Kewpie-Roasted-Sesame-Dressing-1-L-X-432-Count/p/3536022",
    "online": true,
    "first_seen": "2026-12-08T06:41+08:00",
-   "live": true
+   "live": false
   },
   "130494@2026-12-07": {
    "code": "130494",
@@ -16499,6 +16499,70 @@
    "url": "https://www.costco.com.tw/Jewelry-Gold/Pearl/Pearl-Necklaces/Freshwater-Pearl-Pendant-14K-Yellow-Gold-7-mm-75-mm/p/2032777",
    "online": true,
    "first_seen": "2026-12-09T05:16+08:00",
+   "live": true
+  },
+  "131467@2026-12-09": {
+   "code": "131467",
+   "name": "五木 擔仔麵 144公克 X 6入",
+   "price": 289,
+   "base": 359,
+   "save": 70,
+   "pct": 19,
+   "limit": null,
+   "start": "2026-12-09T00:00+08:00",
+   "end": "2026-12-13T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h91/hb5/325606188417054.jpg",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Rice-Noodles/Wu-Mu-Danzai-Noodles-144-g-X-6-Pack/p/131467",
+   "online": true,
+   "first_seen": "2026-12-10T07:58+08:00",
+   "live": true
+  },
+  "155144@2026-12-09": {
+   "code": "155144",
+   "name": "Insta360 GO Ultra 運動攝影機套裝組",
+   "price": 11669,
+   "base": 12699,
+   "save": 1030,
+   "pct": 8,
+   "limit": null,
+   "start": "2026-12-09T00:00+08:00",
+   "end": "2026-12-25T23:59+08:00",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h90/hda/467458634088478.jpg",
+   "url": "https://www.costco.com.tw/Digital-Mobile/Cameras/Security-Cameras-Drones/Insta360-GO-Ultra-Action-Camera-Set/p/155144",
+   "online": true,
+   "first_seen": "2026-12-10T07:58+08:00",
+   "live": true
+  },
+  "158219@": {
+   "code": "158219",
+   "name": "空運日本島根縣柿餅 1.2公斤",
+   "price": 1749,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h71/h06/415043993075742.jpg",
+   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Chilled-Fresh-Food/Air-Freighted-Japanese-Shimane-Dried-Persimmon-12-kg/p/158219",
+   "online": true,
+   "first_seen": "2026-12-10T07:58+08:00",
+   "live": true
+  },
+  "1763817@": {
+   "code": "1763817",
+   "name": "BURBERRY 男長版風衣外套",
+   "price": 29997,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h3b/h48/260516998873118.jpg",
+   "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/BURBERRY-Mens-Kensington-Heritage-Trench-Coat/p/1763817",
+   "online": false,
+   "first_seen": "2026-12-10T07:58+08:00",
    "live": true
   }
  }
