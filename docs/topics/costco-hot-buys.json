@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-16T12:14+08:00",
+ "updated": "2026-12-17T03:23+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3939,7 +3939,7 @@
    "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/Video-Games-Consoles/Sony-PlayStation-Portal-PULSE-Explore-Wireless-Earbuds-White/p/150376",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "147521@": {
    "code": "147521",
@@ -13328,7 +13328,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-20T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h37/h96/397423337504798.jpg",
-   "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Multi-Letter-Vitamins/Stresstabs-Plus-Zinc-200-Tablet/p/976575",
+   "url": "https://www.costco.com.tw/p/976575",
    "online": true,
    "first_seen": "2026-11-30T01:35+08:00",
    "live": true
@@ -13344,7 +13344,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-20T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h03/h07/397423343173662.jpg",
-   "url": "https://www.costco.com.tw/p/976577",
+   "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Multi-Letter-Vitamins/Stresstabs-Plus-Iron-200-Tablet/p/976577",
    "online": true,
    "first_seen": "2026-11-30T01:35+08:00",
    "live": true
@@ -13374,7 +13374,7 @@
    "pct": 18,
    "limit": null,
    "start": "2026-11-30T00:00+08:00",
-   "end": "2026-12-20T23:59+08:00",
+   "end": "2026-12-27T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hdb/h3d/325606366904350.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/MY-MOTTO-Tiramisu-Flavor-30-g-X-20-Pack/p/163941",
    "online": true,
@@ -13520,7 +13520,7 @@
    "start": "2026-11-30T00:00+08:00",
    "end": "2026-12-20T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h1a/h33/434451453739038.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Canned-Prepared-Food/Chun-Shui-Selection-Soy-Milk-Hot-Pot-Base-with-Spicy-Sesame-Sauce-1200-g-X-2-Pack/p/157719",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Canned-Prepared-Food/p/157719",
    "online": true,
    "first_seen": "2026-11-30T01:35+08:00",
    "live": true
@@ -15587,7 +15587,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/New-Choice-Crispiroll-Mocha-Flavor-1-kg/p/67643",
    "online": true,
    "first_seen": "2026-12-07T01:44+08:00",
-   "live": true
+   "live": false
   },
   "138245@2026-12-07": {
    "code": "138245",
@@ -15598,7 +15598,7 @@
    "pct": 17,
    "limit": null,
    "start": "2026-12-07T00:00+08:00",
-   "end": "2026-12-20T23:59+08:00",
+   "end": "2026-12-27T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h94/hbc/138087514734622.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Cadina-Popped-Green-Pea-Chips-Original-Flavor-80-g-X-10-Pack/p/138245",
    "online": true,
@@ -15678,7 +15678,7 @@
    "pct": 19,
    "limit": null,
    "start": "2026-12-07T00:00+08:00",
-   "end": "2026-12-20T23:59+08:00",
+   "end": "2026-12-25T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h99/hd1/29596038463518.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/KF-Goods-Organic-Sesame-Cluster-25-g-X-20-Pack/p/116754",
    "online": true,
@@ -15696,7 +15696,7 @@
    "start": "2026-12-07T00:00+08:00",
    "end": "2026-12-20T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hb8/hf6/185159079493662.jpg",
-   "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/trunature-Maca-750mg-Capsule-180-Capsule/p/225605",
+   "url": "https://www.costco.com.tw/p/225605",
    "online": true,
    "first_seen": "2026-12-07T01:44+08:00",
    "live": true
@@ -15760,7 +15760,7 @@
    "start": "2026-12-07T00:00+08:00",
    "end": "2026-12-20T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h7a/h7b/223144088469534.jpg",
-   "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Cleaning-Tools/Scotch-Brite-Disposable-Toilet-Scrubber-Set-1-Handle-1-Caddy-24-Refill/p/1131115",
+   "url": "https://www.costco.com.tw/Household-Baby-Toys/Cleaning-Tools/p/1131115",
    "online": true,
    "first_seen": "2026-12-07T01:44+08:00",
    "live": true
@@ -16147,7 +16147,7 @@
    "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Air-Purifiers-Filters-Accessories/LG-PuriCare-360-Air-Purifier-AS651DWH0/p/136662",
    "online": true,
    "first_seen": "2026-12-07T01:44+08:00",
-   "live": true
+   "live": false
   },
   "2536022@2026-12-07": {
    "code": "2536022",
@@ -16158,7 +16158,7 @@
    "pct": 26,
    "limit": 10,
    "start": "2026-12-07T00:00+08:00",
-   "end": "2026-12-16T23:59+08:00",
+   "end": "2026-12-27T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hea/h1e/434799000879134.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kewpie-Roasted-Sesame-Dressing-1-L/p/2536022",
    "online": true,
@@ -16286,7 +16286,7 @@
    "pct": 18,
    "limit": 2,
    "start": "2026-12-07T00:00+08:00",
-   "end": "2026-12-16T23:59+08:00",
+   "end": "2026-12-27T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h5e/h40/401755895496734.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Rice-Noodles/Weilih-Cilantro-Beef-Flavor-Instant-Noodle-110-g-X-12-Pack/p/157231",
    "online": true,
@@ -16350,7 +16350,7 @@
    "pct": 19,
    "limit": null,
    "start": "2026-12-07T00:00+08:00",
-   "end": "2026-12-20T23:59+08:00",
+   "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h46/h73/502266564050974.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/Chocovia-Cookie-Butter-Filled-Nutcrackers-Milk-Dark-Chocolate-630-g/p/2058076",
    "online": true,
@@ -16382,7 +16382,7 @@
    "pct": 20,
    "limit": null,
    "start": "2026-12-07T00:00+08:00",
-   "end": "2026-12-20T23:59+08:00",
+   "end": "2026-12-27T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h29/h36/380917977514014.jpg",
    "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/32-Degrees-Mens-Down-Vest/p/1789710",
    "online": false,
@@ -16419,7 +16419,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Converse-Unisex-Platform-Shoe/p/157417",
    "online": false,
    "first_seen": "2026-12-08T06:41+08:00",
-   "live": true
+   "live": false
   },
   "161730@": {
    "code": "161730",
@@ -16595,7 +16595,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/137-cm-45-ft-Pre-Lit-LED-Potted-Tree/p/1785046",
    "online": true,
    "first_seen": "2026-12-11T10:28+08:00",
-   "live": true
+   "live": false
   },
   "1851686@2026-12-10": {
    "code": "1851686",
@@ -16675,7 +16675,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Wooden-Holiday-Icons-with-Light-Up-Festive-Winter-Scenes-2-Piece-Set/p/1851592",
    "online": false,
    "first_seen": "2026-12-11T10:28+08:00",
-   "live": true
+   "live": false
   },
   "693793@2026-12-10": {
    "code": "693793",
@@ -16867,7 +16867,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Snowy-Woodland-Village/p/1851480",
    "online": true,
    "first_seen": "2026-12-11T10:28+08:00",
-   "live": true
+   "live": false
   },
   "154891@": {
    "code": "154891",
@@ -17232,7 +17232,7 @@
    "start": "2026-12-14T00:00+08:00",
    "end": "2026-12-27T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h48/h78/80975828221982.webp",
-   "url": "https://www.costco.com.tw/Health-Beauty/Home-Health-Care/First-Aid-Supplies/CSD-Medical-Mask-200-Piece/p/133133",
+   "url": "https://www.costco.com.tw/Home-Health-Care/p/133133",
    "online": true,
    "first_seen": "2026-12-14T08:42+08:00",
    "live": true
@@ -17280,7 +17280,7 @@
    "start": "2026-12-14T00:00+08:00",
    "end": "2026-12-20T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h08/h0b/30056564293662.jpg",
-   "url": "https://www.costco.com.tw/p/126581",
+   "url": "https://www.costco.com.tw/Ocean-Spray/Ocean-Spray-100-Cranberry-Juice-250-ml-X-18-Pack/p/126581",
    "online": true,
    "first_seen": "2026-12-14T08:42+08:00",
    "live": true
@@ -18032,7 +18032,7 @@
    "start": "2026-12-16T00:00+08:00",
    "end": "2026-12-27T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h21/h9f/523569712627742.jpg",
-   "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/0-23-L-Air-Purifying-Dehumidifier-XQJ-DC020/p/160787",
+   "url": "https://www.costco.com.tw/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/p/160787",
    "online": true,
    "first_seen": "2026-12-16T12:14+08:00",
    "live": true
@@ -18195,6 +18195,22 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Socks-Intimates/Tommy-Hilfiger-Ladies-Low-Cut-Socks-5-Pack/p/157487",
    "online": false,
    "first_seen": "2026-12-16T12:14+08:00",
+   "live": true
+  },
+  "67643@": {
+   "code": "67643",
+   "name": "New Choice 摩卡咖啡脆捲 1公斤",
+   "price": 289,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h36/h38/79975393886238.webp",
+   "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/New-Choice-Crispiroll-Mocha-Flavor-1-kg/p/67643",
+   "online": true,
+   "first_seen": "2026-12-17T03:23+08:00",
    "live": true
   }
  }
