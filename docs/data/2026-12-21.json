@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-21",
+ "start": "12/20 17:00",
+ "end": "12/21 17:00",
+ "scanned": 19,
+ "count": 16,
+ "ptt_count": 13,
+ "news_count": 3,
+ "sections": {
+  "picks": [
+   {
+    "title": "蝦皮今天簽到加送5蝦幣",
+    "tag": "情報",
+    "category": "sales",
+    "store": "蝦皮",
+    "icon": "📱",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "不知道有沒有限量",
+     "有需要的人可以簽到5蝦幣加減賺",
+     "-----"
+    ],
+    "codes": [],
+    "link": null,
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1797784995.A.7F6.html",
+    "push": 55,
+    "board": "Lifeismoney",
+    "posted": "12/21 00:43"
+   },
+   {
+    "title": "金錢豹 餐點半價(七點半前進場",
+    "tag": "情報",
+    "category": "sales",
+    "store": "其他",
+    "icon": "🛍️",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "官網的早場優惠跟貼文的不一樣",
+     "有興趣自己搜",
+     "有考慮去金錢豹吃東西的朋友可以參考早場優惠"
+    ],
+    "codes": [],
+    "link": "https://www.threads.com/share/EFF4RLVhO",
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1797783259.A.98F.html",
+    "push": 25,
+    "board": "Lifeismoney",
+    "posted": "12/21 00:14"
+   },
+   {
+    "title": "露得清洗面乳49元",
+    "tag": "情報",
+    "category": "sales",
+    "store": "全聯",
+    "icon": "🛍️",
+    "price": "$49",
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "露得清洗面乳平常特價129，",
+     "剛才逛全聯發現標價49元以為標錯，",
+     "馬上請店員刷條碼，真的是49元！"
+    ],
+    "codes": [],
+    "link": null,
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1797775795.A.58A.html",
+    "push": 18,
+    "board": "Lifeismoney",
+    "posted": "12/20 22:09"
+   },
+   {
+    "title": "限時兌換1+1【麥當勞】薯條(大)好禮即享",
+    "tag": "情報",
+    "category": "coupons",
+    "store": "麥當勞",
+    "icon": "🍔",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "上次有看到但是沒買到",
+     "這次剛好又有了",
+     "沒有買到的可以去點點看"
+    ],
+    "codes": [],
+    "link": null,
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1797821998.A.73A.html",
+    "push": 18,
+    "board": "Lifeismoney",
+    "posted": "12/21 10:59"
+   }
+  ],
+  "coupons": [
+   {
+    "title": "12月第三輪JCB悠遊聯名卡自動加值10%回饋",
+    "tag": "情報",
+    "category": "coupons",
+    "store": "其他",
+    "icon": "💳",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "同一卡號限登錄三次",
+     "活動期間：",
+     "2026年1月1日起至2026年12月31日"
+    ],
+    "codes": [],
+    "link": "https://ezweb.easycard.com.tw/Event01/JCBMainServlet",
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1797817377.A.794.html",
+    "push": 11,
+    "board": "Lifeismoney",
+    "posted": "12/21 09:42"
+   },
+   {
+    "title": "虛構限制性股票年利率60％ 台新證券前協理吸金17.2億元判刑8年半",
+    "tag": "新聞",
+    "category": "coupons",
+    "store": "台新",
+    "icon": "🧧",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "曾任職於大眾綜合證券、後併入台新綜合證券並擔任協理的女營業員陳筱薇，被控自2009年起，對外謊稱手中有低於市價的現金增資股、員工股東認購股等限制性股票，年利率高…"
+    ],
+    "codes": [],
+    "link": "https://ec.ltn.com.tw/article/breakingnews/5678923",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "12/21 09:09"
+   }
+  ],
+  "sales": [
+   {
+    "title": "Klook esim優惠(多國適用)",
+    "tag": "情報",
+    "category": "sales",
+    "store": "Klook",
+    "icon": "✈️",
+    "price": "$10",
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "輸入優惠碼:LASES10",
+     "( 日本 / 韓國 / 泰國 / 香港 / 中國 / 越南)",
+     "7天總流量1GB方案，輸入優惠碼享 NT$10 起優惠價"
+    ],
+    "codes": [
+     "LASES10"
+    ],
+    "link": null,
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1797828215.A.5D4.html",
+    "push": 17,
+    "board": "Lifeismoney",
+    "posted": "12/21 12:43"
+   },
+   {
+    "title": "去哪吃app註冊送150美食金",
+    "tag": "情報",
+    "category": "sales",
+    "store": "21世紀",
+    "icon": "🛍️",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "註冊送50美食金x3",
+     "實測過買21 plus 蜂蜜綠跟地瓜球",
+     "沒有低消全額折抵"
+    ],
+    "codes": [],
+    "link": "https://bely.cc/Hz0K9u",
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1797838803.A.AD5.html",
+    "push": 12,
+    "board": "Lifeismoney",
+    "posted": "12/21 15:40"
+   },
+   {
+    "title": "全家即期 Fami!ce霜淇林2支$55",
+    "tag": "情報",
+    "category": "sales",
+    "store": "全家",
+    "icon": "🛍️",
+    "price": "$55",
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)",
+     "A:no",
+     "全家APP隨買跨店取到明天(12/22)"
+    ],
+    "codes": [],
+    "link": null,
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1797833965.A.288.html",
+    "push": 11,
+    "board": "Lifeismoney",
+    "posted": "12/21 14:19"
+   },
+   {
+    "title": "黑松聖誕老人實習生/line社群集章",
+    "tag": "情報",
+    "category": "sales",
+    "store": "LINE",
+    "icon": "🛍️",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)",
+     "A: 否",
+     "加入黑松line 抽扭蛋"
+    ],
+    "codes": [],
+    "link": "https://bely.cc/d9aBL7",
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1797821437.A.F07.html",
+    "push": 9,
+    "board": "Lifeismoney",
+    "posted": "12/21 10:50"
+   },
+   {
+    "title": "加好友免費7-11中熱拿（重複待刪）",
+    "tag": "情報",
+    "category": "sales",
+    "store": "7-ELEVEN",
+    "icon": "☕",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)",
+     "加好友送7-ELEVEN拿鐵咖啡！",
+     "聖誕愛分享！首次加入愛．Sharing LINE 官方帳號，立即送中杯熱拿鐵咖啡"
+    ],
+    "codes": [],
+    "link": "https://i-sharing-holiday-2026-part4.prod.linebot-tech.com/line-auth?from=app",
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1797824197.A.B5F.html",
+    "push": 6,
+    "board": "Lifeismoney",
+    "posted": "12/21 11:36"
+   },
+   {
+    "title": "台版vivo X300 已支援Google錢包一卡通",
+    "tag": "情報",
+    "category": "sales",
+    "store": "其他",
+    "icon": "📱",
+    "price": null,
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "台版 vivo X300 / X300 Pro",
+     "更新後已支援 Google 錢包 iPASS一卡通",
+     "目前 X300/X500全系列都支援了！"
+    ],
+    "codes": [],
+    "link": "https://www.i-pass.com.tw/page/nfccard",
+    "ptt": "https://www.ptt.cc/bbs/MobilePay/M.1797822657.A.9EB.html",
+    "push": 1,
+    "board": "MobilePay",
+    "posted": "12/21 11:10"
+   },
+   {
+    "title": "丸龜製套 年終白金御賞",
+    "tag": "情報",
+    "category": "sales",
+    "store": "其他",
+    "icon": "🛍️",
+    "price": "$2100",
+    "orig": "$2100",
+    "valid": "效期未標示",
+    "notes": [
+     "丸龜製套的白金御賞現在有優惠",
+     "7盒共42片，原價$2,100，現在只要$1,090免運，算下來一片不到26元，是覺得還滿划算的",
+     "另外還有滿額贈可以送另一半哈"
+    ],
+    "codes": [],
+    "link": "https://marugame.com.tw",
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1797774847.A.94C.html",
+    "push": 0,
+    "board": "Lifeismoney",
+    "posted": "12/20 21:54"
+   },
+   {
+    "title": "中信ATM夢幻好禮揭曉！集氣按愛心「加碼抽iPhone Duo」",
+    "tag": "新聞",
+    "category": "sales",
+    "store": "中國信託",
+    "icon": "📱",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "還記得日前引起討論的「手機派」與「筆電派」夢幻大獎票選嗎？"
+    ],
+    "codes": [],
+    "link": "https://finance.ettoday.net/news/3289183",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "12/21 13:57"
+   },
+   {
+    "title": "搶搭星巴克進駐熱潮 羅東林場百年場長宿舍標租招商打造新亮點",
+    "tag": "新聞",
+    "category": "sales",
+    "store": "星巴克",
+    "icon": "☕",
+    "price": null,
+    "valid": "效期未標示",
+    "notes": [
+     "超過百年歷史的羅東林業文化園區（羅東林場）日式場長宿舍，是園區唯一全檜木打造的老屋，完成修復後，林業及自然保育署宜蘭分署今天（21日）公告標租，盼引進民間創意與…"
+    ],
+    "codes": [],
+    "link": "https://news.ltn.com.tw/news/life/breakingnews/5679280",
+    "ptt": null,
+    "push": 0,
+    "board": "",
+    "posted": "12/21 13:48"
+   }
+  ],
+  "draws": [
+   {
+    "title": "學術問卷(工作價值觀) 抽現金 超商禮券",
+    "tag": "情報",
+    "category": "draws",
+    "store": "其他",
+    "icon": "📱",
+    "price": "$1000",
+    "orig": null,
+    "valid": "效期未標示",
+    "notes": [
+     "Lifeismoney 各位大大好，",
+     "我是國立台灣大學心理學系的博士生，正在執行一個與「工作價值觀」相關的研究。",
+     "你覺得一份工作最重要的是什麼？對每個人來說，答案都一樣嗎？"
+    ],
+    "codes": [],
+    "link": "https://tassel.syd1.qualtrics.com/jfe/form/SV_0ezrE4DWrOUV5yK",
+    "ptt": "https://www.ptt.cc/bbs/Lifeismoney/M.1797765460.A.C8E.html",
+    "push": 1,
+    "board": "Lifeismoney",
+    "posted": "12/20 19:17"
+   }
+  ]
+ },
+ "boards": [
+  "Lifeismoney",
+  "e-coupon",
+  "CVS",
+  "MobilePay",
+  "creditcard",
+  "fastfood"
+ ],
+ "generated_at": "2026-12-22T03:11:48+08:00"
+}
