@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-26T23:36+08:00",
+ "updated": "2026-12-27T23:58+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -21875,7 +21875,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Magnum-Blue-Mountain-Blend-Coffee-907-g/p/468577",
    "online": true,
    "first_seen": "2026-12-24T00:26+08:00",
-   "live": true
+   "live": false
   },
   "692731@": {
    "code": "692731",
