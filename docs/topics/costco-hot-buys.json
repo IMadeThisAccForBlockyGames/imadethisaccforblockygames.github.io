@@ -3,7 +3,7 @@
  "category": "hot-buys",
  "title": "好市多本期優惠商品",
  "desc": "好市多官網「優惠商品」全部品項，含折扣金額與優惠期限。",
- "updated": "2026-12-29T04:02+08:00",
+ "updated": "2026-12-30T01:02+08:00",
  "items": {
   "117416@": {
    "code": "117416",
@@ -3283,7 +3283,7 @@
    "url": "https://www.costco.com.tw/c/Kirkland-Signature-3-Ply-Interfold-Bath-Tissue-120-Sheet-X-72-Count/p/189999",
    "online": true,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "145690@": {
    "code": "145690",
@@ -3411,7 +3411,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Nautica-Ladies-Crew-Neck-Short-Sleeve-Logo-T-Shirt/p/155246",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "142531@": {
    "code": "142531",
@@ -3443,7 +3443,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Kirkland-Signature-Ladies-Hoodie-Jacket/p/7771776",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "160518@": {
    "code": "160518",
@@ -3507,7 +3507,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/DKNY-Jeans-Ladies-Short-Sleeve-Sweater/p/2010448",
    "online": false,
    "first_seen": "2026-11-28T10:46+08:00",
-   "live": true
+   "live": false
   },
   "125480@": {
    "code": "125480",
@@ -17200,7 +17200,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/hcb/ha6/139437316833310.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Groceries/p/551230",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Rice-Noodles/Karakida-Soba-Noodles-200-g-X-5-Pack/p/551230",
    "online": true,
    "first_seen": "2026-12-12T10:20+08:00",
    "live": true
@@ -17667,7 +17667,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Skechers-Ladies-Swift-Fit-Shoes-US-75/p/7482109",
    "online": false,
    "first_seen": "2026-12-15T14:25+08:00",
-   "live": true
+   "live": false
   },
   "7482110@": {
    "code": "7482110",
@@ -17715,7 +17715,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Skechers-Ladies-Swift-Fit-Shoes-US-7/p/7482108",
    "online": false,
    "first_seen": "2026-12-15T14:25+08:00",
-   "live": true
+   "live": false
   },
   "260304@": {
    "code": "260304",
@@ -17763,7 +17763,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Socks-Intimates/Puma-Ladies-Sport-Bra-X-2-Pack-S/p/2588670",
    "online": false,
    "first_seen": "2026-12-15T14:25+08:00",
-   "live": true
+   "live": false
   },
   "251678@": {
    "code": "251678",
@@ -17792,7 +17792,7 @@
    "start": null,
    "end": null,
    "img": "https://www.costco.com.tw/medias/sys_master/images/h65/h61/403085719765022.jpg",
-   "url": "https://www.costco.com.tw/Office-Supplies-School-Electronics/p/216068",
+   "url": "https://www.costco.com.tw/Business-Delivery/Office-Supplies-School-Electronics/Office-Equipment/PE-Plastic-Wrap-500-m-X-15-X-128-Count/p/216068",
    "online": true,
    "first_seen": "2026-12-15T14:25+08:00",
    "live": true
@@ -18976,7 +18976,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h93/h42/466199224778782.jpg",
-   "url": "https://www.costco.com.tw/Household-Baby-Toys/p/246570",
+   "url": "https://www.costco.com.tw/Household-Baby-Toys/Baby/Baby-Diapers-Wipes/Pampers-Ichiban-Tape-Size-M-186-Piece/p/246570",
    "online": true,
    "first_seen": "2026-12-22T03:11+08:00",
    "live": true
@@ -20112,7 +20112,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hbb/hc0/17200146513950.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Chilled-Fresh-Food/p/1123321",
+   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Chilled-Fresh-Food/Yumei-Farm-Organic-Baby-Leaf-500-g-X-2-Pack/p/1123321",
    "online": true,
    "first_seen": "2026-12-22T03:11+08:00",
    "live": true
@@ -20131,7 +20131,7 @@
    "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/Knorr-Corn-Soup-Mix-563-g-X-10-Pack/p/215918",
    "online": true,
    "first_seen": "2026-12-22T03:11+08:00",
-   "live": true
+   "live": false
   },
   "2007566@2026-12-21": {
    "code": "2007566",
@@ -20350,7 +20350,7 @@
    "pct": 18,
    "limit": null,
    "start": "2026-12-21T00:00+08:00",
-   "end": "2027-01-03T23:59+08:00",
+   "end": "2027-01-10T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd7/hea/14323127975966.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Virtues-Worship-Malt-Drink-500-ml-X-18-Can/p/206346",
    "online": true,
@@ -20595,7 +20595,7 @@
    "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Hotel-Suite-Goose-Down-Fiber-Comforter-180-cm-X-210-cm/p/136305",
    "online": true,
    "first_seen": "2026-12-22T03:11+08:00",
-   "live": true
+   "live": false
   },
   "178618@2026-12-21": {
    "code": "178618",
@@ -20752,7 +20752,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h25/hd1/343414014803998.jpg",
-   "url": "https://www.costco.com.tw/p/1881606",
+   "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Food-Preservation/Kirkland-Signature-Freezer-Bag-Large-32-Bag-X-6-Count/p/1881606",
    "online": true,
    "first_seen": "2026-12-22T03:11+08:00",
    "live": true
@@ -20880,7 +20880,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h9d/h03/298414610186270.jpg",
-   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Seafood-Meat/p/338256",
+   "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Seafood-Meat/Frozen-Crab-Meat-500-g-X-4-Count/p/338256",
    "online": true,
    "first_seen": "2026-12-22T03:11+08:00",
    "live": true
@@ -21070,7 +21070,7 @@
    "pct": 4,
    "limit": 1,
    "start": "2026-12-21T00:00+08:00",
-   "end": "2027-01-03T23:59+08:00",
+   "end": "2027-01-10T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd1/hca/507674886504478.jpg",
    "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/Video-Games-Consoles/Nintendo-Switch-2-Bundle-Pokemon-Legends-Z-A-Pokemon-Pokopia/p/163907",
    "online": true,
@@ -21184,7 +21184,7 @@
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-03T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hd4/h83/455933388849182.jpg",
-   "url": "https://www.costco.com.tw/p/160329",
+   "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/KOSE-Sekkisei-MYV-Actirise-Emulsion-140-ml-X-2-Pack/p/160329",
    "online": true,
    "first_seen": "2026-12-22T03:11+08:00",
    "live": true
@@ -21262,7 +21262,7 @@
    "pct": 20,
    "limit": null,
    "start": "2026-12-21T00:00+08:00",
-   "end": "2027-01-03T23:59+08:00",
+   "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/h3c/h64/487711258738718.jpg",
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/Teddi-Rose-Ladies-Casual-Pant/p/2009094",
    "online": false,
@@ -21278,7 +21278,7 @@
    "pct": 27,
    "limit": null,
    "start": "2026-12-21T00:00+08:00",
-   "end": "2027-01-03T23:59+08:00",
+   "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/hfd/hb7/506668665733150.jpg",
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Well-Worn-Ladies-Faux-Mink-Crew-Neck-Sweater/p/159711",
    "online": false,
@@ -21427,7 +21427,7 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Puma-Ladies-Running-Sneaker/p/1957334",
    "online": false,
    "first_seen": "2026-12-22T03:11+08:00",
-   "live": false
+   "live": true
   },
   "140444@": {
    "code": "140444",
@@ -21711,7 +21711,7 @@
    "limit": 1,
    "start": "2026-12-21T00:00+08:00",
    "end": "2027-01-17T23:59+08:00",
-   "img": "https://www.costco.com.tw/medias/sys_master/images/h36/hab/32200998682654.jpg",
+   "img": "https://www.costco.com.tw/medias/sys_master/images/hde/h14/539398886293534.jpg",
    "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Hanwha-Korean-Roasted-Seaweed-5-g-X-36-Pack/p/98701",
    "online": true,
    "first_seen": "2026-12-22T03:11+08:00",
@@ -21774,7 +21774,7 @@
    "pct": 21,
    "limit": null,
    "start": "2026-12-22T00:00+08:00",
-   "end": "2027-01-03T23:59+08:00",
+   "end": "2027-01-17T23:59+08:00",
    "img": "https://www.costco.com.tw/medias/sys_master/images/ha7/h4d/508719913304094.jpg",
    "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/32-Degrees-Ladies-Quilted-Hooded-Jacket/p/2010460",
    "online": false,
@@ -22808,10 +22808,10 @@
   "2189436@2026-12-28": {
    "code": "2189436",
    "name": "Clorox 高樂氏 萬用清潔擦拭濕巾 85張 X 5入",
-   "price": 579,
-   "base": 719,
-   "save": 140,
-   "pct": 19,
+   "price": 719,
+   "base": null,
+   "save": null,
+   "pct": null,
    "limit": null,
    "start": "2026-12-28T00:00+08:00",
    "end": "2027-01-10T23:59+08:00",
@@ -22835,6 +22835,38 @@
    "url": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Socks-Underwear/Puma-Boys-Boxer-Brief-6-Pack-Set-Size-XL/p/1405363",
    "online": false,
    "first_seen": "2026-12-29T04:02+08:00",
+   "live": true
+  },
+  "215918@": {
+   "code": "215918",
+   "name": "康寶 金黃玉米濃湯 56.3公克 X 10包",
+   "price": 349,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h7f/he7/383052825853982.jpg",
+   "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/Knorr-Corn-Soup-Mix-563-g-X-10-Pack/p/215918",
+   "online": true,
+   "first_seen": "2026-12-30T01:02+08:00",
+   "live": true
+  },
+  "2768085@": {
+   "code": "2768085",
+   "name": "科克蘭 兩層隨意撕特級廚房紙巾 160張 X 12捲 X 24入",
+   "price": 14889,
+   "base": null,
+   "save": null,
+   "pct": null,
+   "limit": null,
+   "start": null,
+   "end": null,
+   "img": "https://www.costco.com.tw/medias/sys_master/images/h7a/h71/261466021199902.jpg",
+   "url": "https://www.costco.com.tw/Business-Delivery/Janitorial-Supplies/Household/Kirkland-Signature-Premium-Big-Roll-Create-A-Size-Kitchen-Towel-160-Sheet-X-12-Roll-X-24-Count/p/2768085",
+   "online": true,
+   "first_seen": "2026-12-30T01:02+08:00",
    "live": true
   }
  }
